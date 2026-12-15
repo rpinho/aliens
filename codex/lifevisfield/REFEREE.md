@@ -30,7 +30,7 @@ Left out of the staged copy the referee saw (sha256 where a file):
 - `.gitignore`: type excluded (noext) 35 f518c13d0002be614b9f9019ec25637efb4d8a826d7c09db85da438ac9699417
 - `f.cache.npy`: array over limit 58720384 267cd91b8c5da069e936324f545daa2504294ce495cc6a4295543d066fa1949d
 
-Seen by the referee but not in this repository (over 2 MB; they belong in the next Zenodo version of the archive):
+Seen by the referee but not in this repository (over 2 MB; they are in Zenodo version 1.1, doi:10.5281/zenodo.25249752):
 
 * `m.cache.npy` (5493840 bytes) sha256 94e6c704c71cdc371f47bcb8dfcd55d51d335162a8aefd99c754b4bb3e5d6ee4
 

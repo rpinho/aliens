@@ -30,7 +30,7 @@ Left out of the staged copy the referee saw (sha256 where a file):
 - `post2.tbl`: type excluded (.tbl) 8945 c0bed1c76ca5fb0766cc8b3b6b356989b8232f54309ec2a424e3bf5c21ee9d79
 - `unwise.csv`: over 500 KB 2056042 12082b7551b07960832de86766e74b2a7039dd13a4cce5ce839f3561727cf1d6
 
-Seen by the referee but not in this repository (over 2 MB; they belong in the next Zenodo version of the archive):
+Seen by the referee but not in this repository (over 2 MB; they are in Zenodo version 1.1, doi:10.5281/zenodo.25249752):
 
 * `field1.npz` (17090082 bytes) sha256 f9a55694503e0f2f7eab2b28f34174476186b5b059a1ce3ac3f1127043864682
 * `field2.npz` (17406471 bytes) sha256 b47d20291049dbc85375ebfa0277b97eb46a2ad77de778508bd2d0ada0af03c3

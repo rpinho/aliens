@@ -26,7 +26,7 @@ Left out of the staged copy the referee saw (sha256 where a file):
 - `standards.csv`: over 500 KB 527549 7e6bbf97752fdcdf94fdba459f944a77a6b935e64996abb80afd82d4249ba10f
 - `vega.fits`: type excluded (.fits) 288000 60aebf5c193223f69061cd176d6309730c3210051fffad0dd6ad44475199ceaa
 
-Seen by the referee but not in this repository (over 2 MB; they belong in the next Zenodo version of the archive):
+Seen by the referee but not in this repository (over 2 MB; they are in Zenodo version 1.1, doi:10.5281/zenodo.25249752):
 
 * `allwise.csv` (2912178 bytes) sha256 3e419c92b68f15c7d439685c654529ee4b11d30aff629b25e04bc26df8a32c5a
 * `stamps.npz` (4443237 bytes) sha256 ccdb38e8f4a23bd93bfe979e6d9b6d73b9a211416ab27b096b570b1f393031bf

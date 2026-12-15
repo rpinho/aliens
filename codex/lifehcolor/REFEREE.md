@@ -35,7 +35,7 @@ Left out of the staged copy the referee saw (sha256 where a file):
 - `motioncheck/fourierindiv2.csv`: over 500 KB 1529541 a276dbb4c66cf5567a89fcf8aa9800d25151f10f38e5d490e84715065a89029b
 - `motioncheck/unwise.csv`: over 500 KB 2056042 12082b7551b07960832de86766e74b2a7039dd13a4cce5ce839f3561727cf1d6
 
-Seen by the referee but not in this repository (over 2 MB; they belong in the next Zenodo version of the archive):
+Seen by the referee but not in this repository (over 2 MB; they are in Zenodo version 1.1, doi:10.5281/zenodo.25249752):
 
 * `allwise.csv` (2912178 bytes) sha256 3e419c92b68f15c7d439685c654529ee4b11d30aff629b25e04bc26df8a32c5a
 * `motioncheck/field2.npz` (17406471 bytes) sha256 b47d20291049dbc85375ebfa0277b97eb46a2ad77de778508bd2d0ada0af03c3

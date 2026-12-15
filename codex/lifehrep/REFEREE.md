@@ -41,7 +41,7 @@ Left out of the staged copy the referee saw (sha256 where a file):
 - `pass/g.xml`: type excluded (.xml) 21201 a12e92c519f4d5c078a0d235ad5e0ec8f2c5ee0a677e3b90ce290c9d551c0b2a
 - `pass/r.xml`: type excluded (.xml) 21584 7ad21faca8bfee5d7d9c82a1aac51c2b1bbdd0ce23e57e17d5abc539823b4b6c
 
-Seen by the referee but not in this repository (over 2 MB; they belong in the next Zenodo version of the archive):
+Seen by the referee but not in this repository (over 2 MB; they are in Zenodo version 1.1, doi:10.5281/zenodo.25249752):
 
 * `controls.npz` (2138198 bytes) sha256 c1d3d99eccbb035b66433c64a5126d673f88a84703de8ea122c700424516810d
 * `validation.npz` (9140472 bytes) sha256 8807f8664c488df13c28f8d3cbda26094706d0edf529e7cdd417e7d6565042d5
