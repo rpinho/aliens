@@ -25,6 +25,6 @@ Kept out for data terms (individual AAVSO measurements; Codex's README asks not 
 * `photo.csv` (25253 bytes) sha256 1ae039fe750ce5472f6aaa9cf428fbd09e514af62a0405425eb3e20a7fd7d76e
 * `targeted.csv` (24445 bytes) sha256 1f2a88baba93028da63ec80a6e449615c6b6720234bd2c3ce6d84d337d2a1529
 
-`SHA256SUMS`: 4 lines removed for files not published here, 1 lines updated for files changed by the path scrub.
+`SHA256SUMS`: 4 lines removed for files not published here, 0 lines updated for files changed by the path scrub.
 
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-15. Not peer reviewed.

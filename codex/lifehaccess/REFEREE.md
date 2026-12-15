@@ -22,6 +22,6 @@ Left out of the staged copy the referee saw (sha256 where a file):
 
 - `.git/`: excluded dir (vendored/cache/git/raw)
 
-`SHA256SUMS`: 58 lines removed for files not published here, 0 lines updated for files changed by the path scrub.
+`SHA256SUMS`: all 58 lines name raw archive responses not published here, so the file was left out.
 
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-15. Not peer reviewed.
