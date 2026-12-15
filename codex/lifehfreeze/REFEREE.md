@@ -22,7 +22,7 @@ Left out of the staged copy the referee saw (sha256 where a file):
 - `.git/`: excluded dir (vendored/cache/git/raw)  
 - `inputs/ckp00_4500.fits`: type excluded (.fits) 69120 a1b405f4ddbbfaa76bce9d72262df75a1d39a25dc48c2769f46f4fe0b4c725af
 
-Seen by the referee but not in this repository (over 2 MB; they are in Zenodo version 1.1, doi:10.5281/zenodo.25249752):
+Seen by the referee but not in this repository (over 2 MB; they are in the Zenodo archive, doi:10.5281/zenodo.25259899):
 
 * `inputs/lab.npz` (2300497 bytes) sha256 90d90a5b767852e2b5e2b19d165bf29c2e4b9ea01efcf73d76f754e74deb7076
 

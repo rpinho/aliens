@@ -36,7 +36,7 @@ Left out of the staged copy the referee saw (sha256 where a file):
 - `first4_field.csv`: over 500 KB 2812400 a286a13d68c41f95ca37af6e26d6dce4642efe173161bae3e35bfea9c444107d
 - `first_field.csv`: over 500 KB 1425608 7f5a403d29c5e774ad4336657e9d691795bf059acc1e46564207f4571e2a2486
 
-Seen by the referee but not in this repository (over 2 MB; they are in Zenodo version 1.1, doi:10.5281/zenodo.25249752):
+Seen by the referee but not in this repository (over 2 MB; they are in the Zenodo archive, doi:10.5281/zenodo.25259899):
 
 * `field.csv` (2770672 bytes) sha256 40bbd9bf4df94ed149cb06c60e0eec9a8029b1b8cf56f0f38abecc35c858b148
 * `lab.npz` (2300497 bytes) sha256 90d90a5b767852e2b5e2b19d165bf29c2e4b9ea01efcf73d76f754e74deb7076

@@ -1,6 +1,6 @@
 # Codex alien-life studies, refereed (2026-12-15)
 
-Archived on Zenodo: doi:[10.5281/zenodo.25249752](https://doi.org/10.5281/zenodo.25249752) (version 1.1, all 112 studies). Version 1.0, with the first 80, is doi:10.5281/zenodo.25218656.
+Archived on Zenodo: doi:[10.5281/zenodo.25259899](https://doi.org/10.5281/zenodo.25259899) (version 1.2: one archive with all 112 studies, every file over 2 MB, and MANIFEST.sha256; checksum files are Codex's originals). Earlier versions: 1.1 doi:10.5281/zenodo.25249752, 1.0 doi:10.5281/zenodo.25218656.
 
 Codex (OpenAI) ran these 80 checks on alien-life and technosignature candidates for me in December 2026: Tabby's Star, the infrared source near Hestia-2 and Hephaistos F, a DESI emission line, and narrowband radio lines near HIP 62207 (MLc8), HIP 100064 and HIP 1444. Before publishing them I had each one refereed blind: Claude (Anthropic) worked in a clean room, with no access to our other reviews, and checked the claims against the code and results in the folder. Where it could, it reran the scripts. Each study has its own `REFEREE.md`, and the batch reports are in [`referee/`](referee/).
 
@@ -100,7 +100,7 @@ An audit of the release found 32 Codex alien-life studies that had been left out
 
 The open Hestia-2 feature in plain words: one compact 10.7 µm source shows up in both halves of a single VISIR night (16.805 and 16.999 mJy; 16.902 combined). The referee notes this was a pointed observation of the star, so a source near the pointing is what you'd expect. But no acquisition image was archived and the three held-out astrometric standards miss by 0.63″, 0.77″ and 1.35″, so it can't be tied to the star's sky position. Its identity is unresolved.
 
-Files over 2 MB from these 32 (28 files, 183 MB) are in the Zenodo version 1.1 archive, in `codex_alien_studies_added_2026-12-15.zip`, and listed in [`ZENODO_ONLY.tsv`](ZENODO_ONLY.tsv). Six of the Tabby's Star studies used individual AAVSO measurements; those tables are left out (Codex's notes ask not to redistribute them) and can be downloaded from the AAVSO International Database.
+Files over 2 MB from these 32 (28 files, 183 MB) are in the Zenodo archive (version 1.2) and listed in [`ZENODO_ONLY.tsv`](ZENODO_ONLY.tsv). Six of the Tabby's Star studies used individual AAVSO measurements; those tables are left out (Codex's notes ask not to redistribute them) and can be downloaded from the AAVSO International Database.
 
 | study | question | headline | referee verdict | target | outcome |
 |---|---|---|---|---|---|

@@ -15,7 +15,7 @@ Left out of the staged copy the referee saw (sha256 where a file):
 
 - `.git/`: excluded dir (vendored/cache/git/raw)
 
-Seen by the referee but not in this repository (over 2 MB; they are in Zenodo version 1.1, doi:10.5281/zenodo.25249752):
+Seen by the referee but not in this repository (over 2 MB; they are in the Zenodo archive, doi:10.5281/zenodo.25259899):
 
 * `ap.npz` (5699054 bytes) sha256 67789e028eb8490da763c67290e8d08e6efef3e9be5bdb53599bc9a84eb533cb
 
