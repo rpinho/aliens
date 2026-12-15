@@ -1,6 +1,6 @@
 # aliens: Open-Science Alien-Life, Technosignature & Biosignature Audits
 
-This repository is the central hub indexing **43 reproducible open-science releases** on alien-life claims, technosignature searches, Solar System and exoplanet biosignature reanalyses, and blind NASA Earth-flyby positive controls.
+This repository is the central hub indexing **45 reproducible public open-science releases** — plus a transparent summary of unreleased/unrefereed local checks — across all three research harnesses (**Antigravity/Gemini**, **Claude**, and **Codex**), covering alien-life claims, technosignature searches, Solar System and exoplanet biosignature reanalyses, and blind NASA Earth-flyby positive controls.
 
 Existing standalone public repositories stay live at their original URLs so published links and Zenodo DOIs remain intact. Going forward, new alien-life and SETI studies will be added as subfolders inside this hub repository.
 
@@ -8,14 +8,14 @@ Existing standalone public repositories stay live at their original URLs so publ
 
 ## Summary of Verified Totals
 
-Across all 43 indexed releases (December 2026), **0 extraterrestrial life or technology signals were confirmed**:
+Across all **45** indexed public releases (December 2026) and all unreleased local checks, **0 extraterrestrial life or technology signals were confirmed**:
 
 - **1,001,833** single-exposure DESI DR1 spectra searched for continuous-laser lines (`236,840` stars; `0` compelling technosignatures).
-- **7,568,652,529** ZTF DR23 rows searched for deep, long fades (`1` new fading-star candidate, nature undetermined — astrophysical, not an alien claim).
+- **7,568,652,529** ZTF DR23 rows and **403,061,676** Gaia DR4 `VariSummary` sources searched for deep, long fades (`2` new fading-star candidates, nature undetermined — astrophysical, not alien claims).
 - **210,477** GALAH DR4 dwarfs (`27,097` with sufficient heavy-element coverage) searched for nuclear fission-product "salted star" patterns (`0` candidates).
 - **60,518** ESA Gaia DR3 Solar System Object reflectance spectra checked for spacecraft materials (`0` surviving candidates) and **24,264** Gaia DR3 SSO transits (`608` asteroids) checked for specular glints (`0` consensus candidates).
 - **19,804** clean FGK main-sequence stars within 100 pc searched for partial Dyson-sphere waste heat (`0` unvetoed survivors; 95% CL upper limit `< 1.51–1.54e-4`), plus **3,309** non-Bulge 100 pc solar analogs tracked over 24.75 years between Hipparcos and Gaia DR3 (`0` slow faders).
-- **14,545** joined Gaia DR3 + NEOWISE + Nesvorny V3.0 asteroids tested for metal-rich family mining depletion (calibrated null, `BF_01 = 5.6–7.1`), plus **642** JPL SBDB asteroids with non-gravitational fits (`0` compelling artificial objects).
+- **14,545** joined Gaia DR3 + NEOWISE + Nesvorny V3.0 asteroids tested for metal-rich family mining depletion (calibrated null, `BF_01 = 5.6–7.1`), plus **642** JPL SBDB asteroids with non-gravitational fits (`0` compelling artificial objects) and a forensic WISE outburst check on asteroid `(516809) 2010 LC119` (active-asteroid dust outburst; constant-color technosignature rejected).
 - **8,119** Gaia DR3 stars within 30 pc cross-matched with Fermi-LAT 4FGL-DR4 for antimatter pion-bump gamma-ray sources (`0` surviving candidates).
 - **698** Breakthrough Listen Exotica sidereal targets audited across Gaia DR3 + AllWISE/2MASS (`0` unexplained Galactic technosignatures).
 - **67** published alien-life claims and signals audited in the 12–13 Dec synthesis (`59` Breakthrough Listen radio SOIs with `37` scorable, `24` infrared-excess claims, `3I/ATLAS` & `1I/'Oumuamua`), plus **107,875** 1950s Palomar (POSS-I) plate transients, **228** Borra & Trottier (2016) stars (`105` re-checked in independent LAMOST/DESI/SDSS spectra), **50** highest-gamma G-HAT galaxies, **558** multi-planet systems, **484** ATNF field pulsars, **67** NANOGrav 15-year millisecond pulsars, **323** public JWST exoplanet spectra (`75` planets) for industrial gases, and **11** Solar Gravitational Lens focal lines.
@@ -24,7 +24,7 @@ Across all 43 indexed releases (December 2026), **0 extraterrestrial life or tec
 
 ---
 
-## Section 1 — Claims Audits & Scorecards (10)
+## Section 1 — Claims Audits & Scorecards (11)
 
 | Study | Sample / Scope | Plain-Language Verdict | Zenodo DOI |
 |---|---|---|---|
@@ -38,10 +38,11 @@ Across all 43 indexed releases (December 2026), **0 extraterrestrial life or tec
 | [`spherex-hephaistos`](https://github.com/rpinho/spherex-hephaistos) | 10 Project Hephaistos M-dwarf Dyson candidates (A–J), SPHEREx 0.75–5.0 um + 293 archive queries | 5 contaminated below 5 um (A, B, D, E, G; B is an AGN); C has external mid-IR prior; F, H, I, J unresolved at 12–22 um. | [10.5281/zenodo.25075224](https://doi.org/10.5281/zenodo.25075224) |
 | [`tic-203332157-blind-ir-excess-check-2026`](https://github.com/rpinho/tic-203332157-blind-ir-excess-check-2026) | K dwarf TIC 203332157 (105 pc) vs 17,935 field dwarfs + 500 matched controls | 12 um (W3) excess is real (30.6σ, no contaminant > ~1.4"); 22 um (W4) fails frozen artifact rule; warm dust default. | [10.5281/zenodo.25213967](https://doi.org/10.5281/zenodo.25213967) |
 | [`tic-203332157-midir-excess-audit-2026`](https://github.com/rpinho/tic-203332157-midir-excess-audit-2026) | Independent forensic audit of TIC 203332157 (WISEA J131338.96-193804.5) | Confirmed ~220–229 K, ~1.1% L* mid-IR excess on an old single star; hidden background blend < 0.5" remains open. | [10.5281/zenodo.25192322](https://doi.org/10.5281/zenodo.25192322) |
+| [`asteroid-2010-lc119-wise-outburst-2026`](https://github.com/rpinho/asteroid-2010-lc119-wise-outburst-2026) | Main-belt asteroid (516809) 2010 LC119 in 20 WISE 4-band L1b frames (18 clean) | Real active-asteroid thermal warming outburst (T_BB 218.8 K -> 256.5 K, 4.84σ); artifact and constant-color technosignature rejected (ΔBIC = -10.07). | [10.5281/zenodo.25167732](https://doi.org/10.5281/zenodo.25167732) |
 
 ---
 
-## Section 2 — Technosignature Searches (19)
+## Section 2 — Technosignature Searches (20)
 
 | Study | Sample / Scope | Plain-Language Verdict | Zenodo DOI |
 |---|---|---|---|
@@ -64,6 +65,7 @@ Across all 43 indexed releases (December 2026), **0 extraterrestrial life or tec
 | [`asteroid-area-to-mass-census-2026`](https://github.com/rpinho/asteroid-area-to-mass-census-2026) | 642 JPL SBDB asteroids with non-gravitational fits (23 A1, 637 A2) | No compelling artificial object (flagged objects are 1 active comet and published dark comets). | [10.5281/zenodo.25159253](https://doi.org/10.5281/zenodo.25159253) |
 | [`resonant-chain-sequence-search-2026`](https://github.com/rpinho/resonant-chain-sequence-search-2026) | 558 multi-planet systems (from 1,744 Exoplanet Archive/KOI/TOI systems) vs 202 OEIS sequences | Null: no system unexplained (3 threshold matches are ordinary natural resonant chains). | [10.5281/zenodo.25161944](https://doi.org/10.5281/zenodo.25161944) |
 | [`deep-dimmers-ztf-2026`](https://github.com/rpinho/deep-dimmers-ztf-2026) | 7,568,652,529 ZTF DR23 rows searched for >= 1 mag, >= 10 d two-band fades | 1 new fading-star candidate (`Gaia DR4 1842873159934811136`); astrophysical nature undetermined, needs a spectrum (not an alien claim). | [10.5281/zenodo.25142129](https://doi.org/10.5281/zenodo.25142129) |
+| [`on-off-stars-2026`](https://github.com/rpinho/on-off-stars-2026) | 403,061,676 Gaia DR4 `VariSummary` sources searched for deep, long-lived dimming (companion to ZTF) | 1 new high-latitude fading-star candidate (`Gaia DR4 5362426995896831104`, dusty dipper or quiet CV; not an alien claim). | [10.5281/zenodo.25106970](https://doi.org/10.5281/zenodo.25106970) |
 
 ---
 
@@ -97,15 +99,36 @@ To verify that our pre-registered blind pipelines can actually detect life when 
 
 ---
 
+## Section 5 — Cross-Harness Reconciliation & Unreleased Local Work (Codex & Claude)
+
+Not every local check was published as a standalone repository. Studies that did not pass an external blind referee, ran out of power, or were parked when compute consolidated are kept local and summarized honestly here (matching our standard on `rpinho/mh370`). None found evidence of alien life or technology.
+
+### Cross-Harness Reconciliation Notes
+- **TIC 203332157 (`10.5281/zenodo.25192322` & `10.5281/zenodo.25213967`):** Audited independently by Antigravity and Claude. Both confirm a real `12 µm` (W3) excess on an old single K dwarf with no resolved contaminant beyond `~1.4"`. Claude's frozen rule flags `22 µm` (W4) as unreliable due to an AllWISE saturation flag and a forced-photometry neighbor, while Antigravity notes an optically hidden `< 0.5"` background galaxy as an open alternative. Warm dust is the default astrophysical explanation; not an alien claim.
+- **Enceladus Cassini INMS plumes (`10.5281/zenodo.25159210` & `10.5281/zenodo.25191905`):** Audited independently by Antigravity and Claude. Claude's independent refit with fragmentation degeneracies propagated found that trace minor-species detections (`C2H2`, `C3H6`, `HCN`) are vulnerable to contamination/fragmentation degeneracies and that the 273–363 K methanogenesis Gibbs energy verdict is inconclusive (`ΔG = -74 kJ/mol`, 95% CI `-129` to `+7`).
+
+### Unreleased / Unrefereed Local Work — Codex
+- **Hestia-2 infrared & ESO VISIR 10.7 µm follow-ups (13+ local checks, unrefereed):** Checked 23 WISE epochs, Gaia/ASAS-SN/ZTF rotation (`23.60 d` Gaia amplitude does not persist in 816 ASAS-SN or 323 ZTF g epochs), 2025–26 brightness ratios, thermal timing, 1999–2000 archival imaging, W2 astrometric offsets, and 56 ESO VISIR 10.7 µm science exposures with 6 calibration standards. One compact 10.7 µm field source repeated at `16.8` and `17.0 mJy` in interleaved halves on a single night, but no usable acquisition image was recovered and all three held-out astrometric standards missed by `> 0.5"`, leaving the source unassigned. Ordinary thermal and variable-blend explanations remain viable; no evidence of technology.
+- **Tabby's Star (`KIC 8462852`) recurrence checks (local, retired):** Tested the proposed `1035.1 d` period and `311` Las Cumbres (`G03`) frames; the predicted 21-hour dip did not repeat convincingly (5 of 22 comparison stars matched or exceeded the shorter change). Retired honestly with no detection.
+- **HIP 62207 & DESI/Breakthrough Listen follow-ups (local, retired):** `HIP 62207` failed two forecast tests with off-target power at `29.71°` (no persuasive sky localization; retired). DESI repeat-emission follow-ups found coincident catalogued optical sources consistent with background line-emitting galaxies overlapping foreground stars.
+
+### Unreleased / Parked Local Work — Claude
+- **K2-18 b DMS/DMDS check (`bio_iso_checks`):** Parked as underpowered (`0/12` synthetic injection recovery).
+- **Fast Radio Burst (FRB) artificial-structure search:** Stage-1 false-alarm controls passed (`76/180` scored on public CHIME Cat 2, FAST, GBT, and NRT burst tables); parked before full unblinding and refereeing.
+- **Non-round TESS transit shapes:** `752 / 8,070` TOIs processed (`0/132` round-planet nulls flagged); parked before full blind run.
+- **Other parked/scoped local lanes:** Galaxy-scale WISE waste heat (`925` provisional artifacts of `255,457`, superseded by the published G-HAT audit), parallel pulsar-timing and Mars-methane lanes (superseded by the published NANOGrav and MSL/TGO repos), short-lived Tc/Pm salted-star search, Cheyava Falls PIXL reanalysis, IM1 fireball, white-dwarf Dyson spheres, interstellar-object rate, IceCube neutrino multiplets, warm NEOWISE asteroids, and a parallel Galileo/Cassini Earth check. None produced an alien signal.
+
+---
+
 ## Scope, Caveats & Credits
 
 - **"None held up" is not "we proved we are alone."** Every study here bounds a specific channel, dataset, sensitivity floor, and pre-registered hypothesis. Null results narrow parameter space; they do not rule out life or technology outside those limits.
-- **Not peer-reviewed.** Each release passed internal pre-registration (`FREEZE.md`) and independent blind `CLEAN_ROOM` AI refereeing, with corrections and self-falsifications logged in public version histories (e.g., v1.1 scope/date/credit fixes in `alien-life-claims-audit-2026`, `interstellar-orbit-check`, and `vasco-possi-transient-tests-2026`). External peer review by domain specialists is welcome.
-- **Credits.** Full credit belongs to the original discoverers, claimants, and public archive teams whose data and problem statements made these checks possible, including SETI Commons, Breakthrough Listen, Project Hephaistos (Suazo et al.), G-HAT (Griffith et al.), VASCO, NASA PDS, NASA Exoplanet Archive, NASA ASDC, ESA Gaia, DESI, ZTF/ANTARES, GALAH, LAMOST, SDSS, JAXA DARTS, ALMA, JCMT, JWST, TESS, Kepler, Fermi-LAT, NANOGrav, and ATNF.
+- **Not peer-reviewed.** Each public release passed internal pre-registration (`FREEZE.md`) and independent blind `CLEAN_ROOM` AI refereeing, with corrections and self-falsifications logged in public version histories (e.g., v1.1 scope/date/credit fixes in `alien-life-claims-audit-2026`, `interstellar-orbit-check`, and `vasco-possi-transient-tests-2026`). External peer review by domain specialists is welcome.
+- **Credits.** Full credit belongs to the original discoverers, claimants, and public archive teams whose data and problem statements made these checks possible, including SETI Commons, Breakthrough Listen, Project Hephaistos (Suazo et al.), G-HAT (Griffith et al.), VASCO, NASA PDS, NASA Exoplanet Archive, NASA ASDC, ESA Gaia, ESO Archive, DESI, ZTF/ANTARES, GALAH, LAMOST, SDSS, JAXA DARTS, ALMA, JCMT, JWST, TESS, Kepler, Fermi-LAT, NANOGrav, and ATNF.
 
 ## Authorship & AI-Assistance Disclosure
 
-Directed by Ricardo Pinho ([ORCID: 0009-0006-2744-2599](https://orcid.org/0009-0006-2744-2599)); analyses and blind referee checks conducted with AI agents across Claude and Gemini/Antigravity lanes. Not peer-reviewed.
+Directed by Ricardo Pinho ([ORCID: 0009-0006-2744-2599](https://orcid.org/0009-0006-2744-2599)); analyses, cross-audits, and independent blind referee checks conducted with AI agents across **Antigravity (Gemini)**, **Claude**, and **Codex** lanes. Not externally peer-reviewed.
 
 ## License
 
