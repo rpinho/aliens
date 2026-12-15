@@ -1,0 +1,8 @@
+{
+  "tsia": "https://irsa.ipac.caltech.edu/SIA?POS=CIRCLE+43.548272861416415+5.882712238779236+0.005&INSTRUMENT=IRAC&RESPONSEFORMAT=CSV&MAXREC=15",
+  "tmastjw": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30+obs_collection%2Cinstrument_name%2Cem_min%2Cem_max%2Cobs_id+FROM+ivoa.obscore+WHERE+obs_collection%3D%27JWST%27+AND+s_ra+BETWEEN+43.298272861416415+AND+43.798272861416415+AND+s_dec+BETWEEN+5.632712238779236+AND+6.132712238779236",
+  "tvsa": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+5+instrument%2Cra%2Cdec+FROM+dbo.raw+WHERE+instrument%3D%27VIRCAM%27+AND+ra+BETWEEN+42.048272861416415+AND+45.048272861416415+AND+dec+BETWEEN+4.382712238779236+AND+7.382712238779236",
+  "ctrlsia": "https://irsa.ipac.caltech.edu/SIA?POS=CIRCLE+266.41683+-29.00781+0.005&INSTRUMENT=IRAC&RESPONSEFORMAT=CSV&MAXREC=15",
+  "ctrlmastjw": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+30+obs_collection%2Cinstrument_name%2Cem_min%2Cem_max%2Cobs_id+FROM+ivoa.obscore+WHERE+obs_collection%3D%27JWST%27+AND+s_ra+BETWEEN+266.16683+AND+266.66683+AND+s_dec+BETWEEN+-29.25781+AND+-28.75781",
+  "ctrlvsa": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+5+instrument%2Cra%2Cdec+FROM+dbo.raw+WHERE+instrument%3D%27VIRCAM%27+AND+ra+BETWEEN+264.91683+AND+267.91683+AND+dec+BETWEEN+-30.50781+AND+-27.50781"
+}

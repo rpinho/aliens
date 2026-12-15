@@ -1,0 +1,1 @@
+The conservative ratio 0.983 defeats S90. Test the next already planned S80 case (20% remaining stationary contribution in 2011), with this ratio and 0.9313. Use the same direct displacement challenges for S80, with ±0.5″ plus random angle and both interpolation kernels. No further expansion. Treat the tested points as separate hypotheses. No continuous fraction boundary.

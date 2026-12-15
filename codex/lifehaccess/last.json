@@ -1,0 +1,8 @@
+{
+  "tmastall": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A+%22Mast.Caom.Cone%22%2C+%22params%22%3A+%7B%22ra%22%3A+43.548272861416415%2C+%22dec%22%3A+5.882712238779236%2C+%22radius%22%3A+0.1%7D%2C+%22format%22%3A+%22json%22%2C+%22pagesize%22%3A+1500%2C+%22page%22%3A+1%7D",
+  "tomm": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+25+obs_id%2Cem_min%2Cem_max%2Cs_resolution%2Caccess_url+FROM+ivoa.obscore+WHERE+obs_collection%3D%27OMM%27+AND+1%3DINTERSECTS%28s_region%2CCIRCLE%28%27ICRS%27%2C43.548272861416415%2C5.882712238779236%2C.005%29%29",
+  "ctrlmastall": "https://mast.stsci.edu/api/v0/invoke?request=%7B%22service%22%3A+%22Mast.Caom.Cone%22%2C+%22params%22%3A+%7B%22ra%22%3A+266.41683%2C+%22dec%22%3A+-29.00781%2C+%22radius%22%3A+0.005%7D%2C+%22format%22%3A+%22json%22%2C+%22pagesize%22%3A+1500%2C+%22page%22%3A+1%7D",
+  "ctrlomm": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+25+obs_id%2Cem_min%2Cem_max%2Cs_resolution%2Caccess_url+FROM+ivoa.obscore+WHERE+obs_collection%3D%27OMM%27+AND+1%3DINTERSECTS%28s_region%2CCIRCLE%28%27ICRS%27%2C266.41683%2C-29.00781%2C.005%29%29",
+  "irsaobs": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+DISTINCT+obs_collection%2Cinstrument_name+FROM+ivoa.obscore",
+  "frame": "https://dataportal.eso.org/dataPortal/file/VISIR.2024-10-22T04:28:14.267"
+}

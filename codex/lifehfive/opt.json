@@ -1,0 +1,42 @@
+[
+ {
+  "t": 61254.46417819988,
+  "band": "zi",
+  "name": "ztf_20260802464178_000452_zi_c09_o_q1_psfcat.fits",
+  "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2026/0802/464178/ztf_20260802464178_000452_zi_c09_o_q1_psfcat.fits",
+  "sha256": "52fc483d9471210cba1c15d7e57b91234de66567abb602cc3b85baba67291524",
+  "imsha": "d2df4fbcdb1b56e79a717f756b795e3dbf37dd8f42dbf00db755b4c6dd518723"
+ },
+ {
+  "t": 61256.46725689992,
+  "band": "zi",
+  "name": "ztf_20260804467257_000452_zi_c09_o_q1_psfcat.fits",
+  "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2026/0804/467257/ztf_20260804467257_000452_zi_c09_o_q1_psfcat.fits",
+  "sha256": "8cf19e1bc7337bf2571bffde9e65d0eae9835ba0cfbc4d64aa89e2346c4b6835",
+  "imsha": "60aa55d3774b68a9541f56eb49080b513ff456f06afb70d2ef10f147582c925a"
+ },
+ {
+  "t": 61248.432106500026,
+  "band": "zi",
+  "name": "ztf_20260727432095_000452_zi_c09_o_q1_psfcat.fits",
+  "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2026/0727/432095/ztf_20260727432095_000452_zi_c09_o_q1_psfcat.fits",
+  "sha256": "e3e9c863f2bcee45464dd5f9238f41481305d1cddce3b2a773844f11c762cf71",
+  "imsha": "71c438c0a8fe9d8b4ccdc0e964508e68bd286103d731413a689ab3ed642a61ee"
+ },
+ {
+  "t": 61260.48100689985,
+  "band": "zi",
+  "name": "ztf_20260808480729_000452_zi_c09_o_q1_psfcat.fits",
+  "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2026/0808/480729/ztf_20260808480729_000452_zi_c09_o_q1_psfcat.fits",
+  "sha256": "8e9580706846286842ff169507c3d96e93b2ae71853fa86e63b3c4975432c9e9",
+  "imsha": "0f160f954a699bf1ff5ae547617fe2187cddf44ecd0d4eea53dff0db206c89e5"
+ },
+ {
+  "t": 61251.46814810019,
+  "band": "zi",
+  "name": "ztf_20260730468137_000452_zi_c09_o_q1_psfcat.fits",
+  "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2026/0730/468137/ztf_20260730468137_000452_zi_c09_o_q1_psfcat.fits",
+  "sha256": "6ae49c7fa8e72ac719bfaf260daf7ced31cd9ceda7c428d644e743ff5eb772d1",
+  "imsha": "a4ecba5d52c1a1f1b40584da9237804bc986a6b9f412a4707a16541badff4a09"
+ }
+]

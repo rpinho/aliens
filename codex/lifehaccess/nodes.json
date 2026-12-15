@@ -1,0 +1,14 @@
+{
+  "schema_koa_nirc2": "https://koa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+column_name+FROM+TAP_SCHEMA.columns+WHERE+table_name%3D%27koa_nirc2%27",
+  "schema_koa_nirc": "https://koa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+column_name+FROM+TAP_SCHEMA.columns+WHERE+table_name%3D%27koa_nirc%27",
+  "schema_koa_lws": "https://koa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+column_name+FROM+TAP_SCHEMA.columns+WHERE+table_name%3D%27koa_lws%27",
+  "schema_koa_mosfire": "https://koa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+column_name+FROM+TAP_SCHEMA.columns+WHERE+table_name%3D%27koa_mosfire%27",
+  "raweso": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+column_name+FROM+TAP_SCHEMA.columns+WHERE+table_name%3D%27dbo.raw%27",
+  "ircam": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+table_name+FROM+TAP_SCHEMA.tables+WHERE+table_name+LIKE+%27%25irac%25%27+OR+table_name+LIKE+%27%25obscore%25%27",
+  "camera": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+DISTINCT+obs_collection%2C+instrument_name+FROM+ivoa.obscore+WHERE+1%3DINTERSECTS%28s_region%2CCIRCLE%28%27ICRS%27%2C43.548272861416415%2C5.882712238779236%2C.005%29%29",
+  "vista": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+50+instrument%2Cdp_tech%2Cra%2Cdec+FROM+dbo.raw+WHERE+instrument%3D%27VIRCAM%27+AND+ra+BETWEEN+42.048272861416415+AND+45.048272861416415+AND+dec+BETWEEN+4.382712238779236+AND+7.382712238779236",
+  "esoIR": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+50+instrument%2Cdp_tech%2Cra%2Cdec+FROM+dbo.raw+WHERE+ra+BETWEEN+43.398272861416416+AND+43.69827286141641+AND+dec+BETWEEN+5.732712238779236+AND+6.0327122387792365",
+  "UKIRT": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+table_name+FROM+TAP_SCHEMA.tables",
+  "MAST": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+table_name+FROM+TAP_SCHEMA.tables",
+  "JV": "https://mast.stsci.edu/vo-tap/api/v0.1/jwst/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+table_name+FROM+TAP_SCHEMA.tables"
+}

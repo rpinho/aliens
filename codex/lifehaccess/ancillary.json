@@ -1,0 +1,9 @@
+{
+  "theritage": "https://sha.ipac.caltech.edu/applications/Spitzer/SHA/servlet/DataService?RA=43.548272861416415&DEC=5.882712238779236&SIZE=0.12&VERB=3&DATASET=ivo%3A%2F%2Firsa.ipac.spitzer.level2",
+  "tukidss": "https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=II%2F319%2Flas9&-c=43.548272861416415+5.882712238779236&-c.rs=30&-out.max=10",
+  "tsiaIR": "https://irsa.ipac.caltech.edu/SIA?POS=CIRCLE+43.548272861416415+5.882712238779236+0.005&BAND=3e-6+5e-6&FACILITY=Spitzer+Space+Telescope&RESPONSEFORMAT=CSV&MAXREC=15",
+  "ctrlheritage": "https://sha.ipac.caltech.edu/applications/Spitzer/SHA/servlet/DataService?RA=266.41683&DEC=-29.00781&SIZE=0.12&VERB=3&DATASET=ivo%3A%2F%2Firsa.ipac.spitzer.level2",
+  "ctrlukidss": "https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=II%2F319%2Flas9&-c=266.41683+-29.00781&-c.rs=30&-out.max=10",
+  "ctrlsiaIR": "https://irsa.ipac.caltech.edu/SIA?POS=CIRCLE+266.41683+-29.00781+0.005&BAND=3e-6+5e-6&FACILITY=Spitzer+Space+Telescope&RESPONSEFORMAT=CSV&MAXREC=15",
+  "refukidss": "https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=II%2F319%2Flas9&-c=180.5+1.2&-c.rs=150&-out.max=10"
+}

@@ -1,0 +1,3 @@
+url,sha256,rows
+https://apps.aavso.org/v2/data/search/photometry/?target=KIC+8462852&start_date=2460009.5&end_date=2460023.5&observer=UJHA,d93c920cdad3fc9bc368239c6a0357db9431200196fe72051c605843dfcf4008,2
+https://apps.aavso.org/v2/data/search/photometry/?target=KIC+8462852&start_date=2460026.5&end_date=2460040.5&observer=UJHA,c66c09156957bee51ebed87200972ea7b41ecf33f63e8ccbfa14c3e5c51a09d4,4

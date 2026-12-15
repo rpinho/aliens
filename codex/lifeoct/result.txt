@@ -1,0 +1,24 @@
+rows, finite positive errors, event, observers, nights 284 284 56 4 6
+base any exposure 230 flat exposure 157 peak 1.289 2461333.15625 min -1.447 threshold 3.196 null 69 of 8192
+sensitivity avg max n95, sham 0.0504 0.1613 0 0.0
+sign shams >= peak 4865 blocks 10
+half avg 0.0403
+half avg 0.0606
+double any exposure 230 flat exposure 157 peak 1.204 2461333.15625 min -1.026 threshold 3.177 null 82 of 8192
+sensitivity avg max n95, sham 0.0217 0.0625 0 0.0001
+sign shams >= peak 780 blocks 10
+box any exposure 230 flat exposure 230 peak 1.279 2461333.1775 min -1.446 threshold 3.2 null 65 of 8192
+sensitivity avg max n95, sham 0.0558 0.1768 0 0.0
+sign shams >= peak 4268 blocks 10
+omitDFS any exposure 162 flat exposure 102 peak 1.039 2461332.2 min -1.029 threshold 3.141 null 64 of 8192
+sensitivity avg max n95, sham 0.0265 0.1198 0 0.0
+sign shams >= peak 5676 blocks 6
+omitDUBF any exposure 229 flat exposure 157 peak 1.289 2461333.15625 min -1.447 threshold 3.195 null 83 of 8192
+sensitivity avg max n95, sham 0.0383 0.1066 0 0.0
+sign shams >= peak 4808 blocks 9
+omitFJQ any exposure 212 flat exposure 131 peak 1.279 2461333.05 min -1.447 threshold 3.045 null 103 of 8192
+sensitivity avg max n95, sham 0.0488 0.1979 0 0.0001
+sign shams >= peak 4650 blocks 7
+omitSJMJ any exposure 197 flat exposure 127 peak 1.715 2461332.2425 min -1.447 threshold 3.208 null 68 of 8192
+sensitivity avg max n95, sham 0.0363 0.1571 0 0.0
+sign shams >= peak 4128 blocks 8

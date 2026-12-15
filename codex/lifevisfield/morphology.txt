@@ -1,0 +1,31 @@
+beam Gaussian center x y, fwhm pixels, peak, local residual RMS
+[[3.230276e+02 2.152539e+02 7.325200e+00 9.469700e+00 7.222000e-01
+  2.561000e-01]
+ [3.227627e+02 3.941442e+02 7.244600e+00 9.278700e+00 7.820000e-01
+  2.584000e-01]
+ [4.991624e+02 2.163302e+02 7.667700e+00 8.106600e+00 7.174000e-01
+  2.745000e-01]
+ [4.978767e+02 3.953014e+02 7.544500e+00 8.630100e+00 6.737000e-01
+  2.637000e-01]]
+effective vectors [[175.6244   1.1168]
+ [ -0.7753 178.9307]]
+odd/even/early/late fit centers and mean FWHM axes
+[410.6539 304.9181   6.7799   8.7366]
+[410.6634 305.6249   7.4084   9.6256]
+[410.6006 305.4323   7.3397   9.4831]
+[410.7708 305.1608   7.2498   8.5418]
+relative discovery offsets dx,dy and nominal separations arcsec
+57 -5 2.592
+-111 -43 5.3924
+109 -97 6.6098
+median frame flux [16.7688  1.8846  1.0762  2.3486]
+row/col med correction [16.9021  1.3967  1.2256  1.71  ]
+leave one out range [16.6067 17.4385]
+event rho matched vs optical seeing and time -0.4637 0.7275
+per-event aperture early/late means [16.1322 15.2806]
+primary Fourier/direct agreement, mean 16.90213
+local sign order, raw fixed score
+14 16.9629 4.5667
+14 18.0764 5.3233
+14 16.4616 3.4675
+14 16.1076 4.6026

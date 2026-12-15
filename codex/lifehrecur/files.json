@@ -1,0 +1,1202 @@
+[
+  {
+    "d": 4,
+    "release": "dr1",
+    "obs_id": "2025W31_1A_0406_2",
+    "mjd": 60886.127567,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_1A/l2b-v27-2026-222/4/level2_2025W31_1A_0406_2D4_spx_l2b-v27-2026-222.fits",
+    "file": "4_dr1_2025W31_1A_0406_2.fits",
+    "bytes": 10206720,
+    "sha256": "aa6e448683a454ad9070b970ae5a317c9db05eeae40f6b538720935be60ed516"
+  },
+  {
+    "d": 4,
+    "release": "dr1",
+    "obs_id": "2025W31_1A_0406_4",
+    "mjd": 60886.13057,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_1A/l2b-v27-2026-222/4/level2_2025W31_1A_0406_4D4_spx_l2b-v27-2026-222.fits",
+    "file": "4_dr1_2025W31_1A_0406_4.fits",
+    "bytes": 10206720,
+    "sha256": "9d2fc5eee61c58811ed4e9788a12651720a4caffe87f6b9389963bfdbd331de0"
+  },
+  {
+    "d": 4,
+    "release": "dr1",
+    "obs_id": "2025W31_1A_0499_2",
+    "mjd": 60886.670801,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_1A/l2b-v27-2026-222/4/level2_2025W31_1A_0499_2D4_spx_l2b-v27-2026-222.fits",
+    "file": "4_dr1_2025W31_1A_0499_2.fits",
+    "bytes": 10195200,
+    "sha256": "1e1f85582cb098b335f211c4b1259f08173b58923a0ed320afe28bfbf08776fb"
+  },
+  {
+    "d": 4,
+    "release": "dr1",
+    "obs_id": "2025W31_1A_0499_4",
+    "mjd": 60886.673786,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_1A/l2b-v27-2026-222/4/level2_2025W31_1A_0499_4D4_spx_l2b-v27-2026-222.fits",
+    "file": "4_dr1_2025W31_1A_0499_4.fits",
+    "bytes": 10218240,
+    "sha256": "adaf1784dd48ea610ab80863054fb29b4ac59b17fcb6c325e622e2e1171d1bce"
+  },
+  {
+    "d": 4,
+    "release": "dr1",
+    "obs_id": "2025W31_2A_0067_2",
+    "mjd": 60887.828063,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_2A/l2b-v27-2026-225/4/level2_2025W31_2A_0067_2D4_spx_l2b-v27-2026-225.fits",
+    "file": "4_dr1_2025W31_2A_0067_2.fits",
+    "bytes": 10195200,
+    "sha256": "bdcfe476253c181bc6e57b90406ecf41b6a07a14168c2aeca152da086b47fd0a"
+  },
+  {
+    "d": 4,
+    "release": "dr1",
+    "obs_id": "2025W31_2A_0115_2",
+    "mjd": 60888.094697,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_2A/l2b-v27-2026-225/4/level2_2025W31_2A_0115_2D4_spx_l2b-v27-2026-225.fits",
+    "file": "4_dr1_2025W31_2A_0115_2.fits",
+    "bytes": 6589440,
+    "sha256": "93ae7516aaccbfa2b29ac1f863ee1863399eaec64df2cd5cf1695ac347268718"
+  },
+  {
+    "d": 4,
+    "release": "dr1",
+    "obs_id": "2025W31_2A_0115_4",
+    "mjd": 60888.097681,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_2A/l2b-v27-2026-225/4/level2_2025W31_2A_0115_4D4_spx_l2b-v27-2026-225.fits",
+    "file": "4_dr1_2025W31_2A_0115_4.fits",
+    "bytes": 8524800,
+    "sha256": "80ec6c0f03a20f84251864fdc922ec313b9cdfcacdb40abc6f4406c276313c6c"
+  },
+  {
+    "d": 4,
+    "release": "dr1",
+    "obs_id": "2025W31_2A_0150_2",
+    "mjd": 60888.298816,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_2A/l2b-v27-2026-225/4/level2_2025W31_2A_0150_2D4_spx_l2b-v27-2026-225.fits",
+    "file": "4_dr1_2025W31_2A_0150_2.fits",
+    "bytes": 9734400,
+    "sha256": "27815f9126cd236df381f8aebc273a4282a1b2f3519b5f59f5d6d95d4edf3cfe"
+  },
+  {
+    "d": 4,
+    "release": "dr1",
+    "obs_id": "2025W31_2A_0150_4",
+    "mjd": 60888.3018,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_2A/l2b-v27-2026-225/4/level2_2025W31_2A_0150_4D4_spx_l2b-v27-2026-225.fits",
+    "file": "4_dr1_2025W31_2A_0150_4.fits",
+    "bytes": 7418880,
+    "sha256": "235279439b1dbd46a29a57ad5d31623d06cb1378230f6c534aec6f03460b7fa6"
+  },
+  {
+    "d": 4,
+    "release": "dr1",
+    "obs_id": "2026W05_2A_0263_3",
+    "mjd": 61070.747041,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W05_2A/l2b-v27-2026-220/4/level2_2026W05_2A_0263_3D4_spx_l2b-v27-2026-220.fits",
+    "file": "4_dr1_2026W05_2A_0263_3.fits",
+    "bytes": 7418880,
+    "sha256": "1a139cd70811a79f974cabb1f31a5c0e10b468b74b8147eb5111fbad70c1df57"
+  },
+  {
+    "d": 4,
+    "release": "dr1",
+    "obs_id": "2026W05_2A_0300_1",
+    "mjd": 61070.949969,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W05_2A/l2b-v27-2026-220/4/level2_2026W05_2A_0300_1D4_spx_l2b-v27-2026-220.fits",
+    "file": "4_dr1_2026W05_2A_0300_1.fits",
+    "bytes": 10195200,
+    "sha256": "f785db83e5907eca4484740d2167aafc77db40e855a31f47c2a65829d97086cc"
+  },
+  {
+    "d": 4,
+    "release": "dr1",
+    "obs_id": "2026W05_2A_0476_1",
+    "mjd": 61071.898564,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W05_2A/l2b-v27-2026-220/4/level2_2026W05_2A_0476_1D4_spx_l2b-v27-2026-220.fits",
+    "file": "4_dr1_2026W05_2A_0476_1.fits",
+    "bytes": 8398080,
+    "sha256": "d50e10eef20f8f066c82968b400f7ba679b24d7146a5e7641a48b9c2a0de7f50"
+  },
+  {
+    "d": 4,
+    "release": "dr1",
+    "obs_id": "2026W05_2A_0646_1",
+    "mjd": 61072.780913,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W05_2A/l2b-v27-2026-220/4/level2_2026W05_2A_0646_1D4_spx_l2b-v27-2026-220.fits",
+    "file": "4_dr1_2026W05_2A_0646_1.fits",
+    "bytes": 9699840,
+    "sha256": "fce8c83406674cadd29ba151f5cc84ac88335ac82231af3a22e5a6480cd119a7"
+  },
+  {
+    "d": 4,
+    "release": "dr1",
+    "obs_id": "2026W05_2A_0646_3",
+    "mjd": 61072.783897,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W05_2A/l2b-v27-2026-220/4/level2_2026W05_2A_0646_3D4_spx_l2b-v27-2026-220.fits",
+    "file": "4_dr1_2026W05_2A_0646_3.fits",
+    "bytes": 10206720,
+    "sha256": "88e1ef9859e2aca491481c426e2a8200952f5cd00fe723983e342d2788af41f7"
+  },
+  {
+    "d": 4,
+    "release": "dr1",
+    "obs_id": "2026W06_1A_0124_2",
+    "mjd": 61073.528959,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W06_1A/l2b-v27-2026-221/4/level2_2026W06_1A_0124_2D4_spx_l2b-v27-2026-221.fits",
+    "file": "4_dr1_2026W06_1A_0124_2.fits",
+    "bytes": 10206720,
+    "sha256": "28bd63cb141d2554a0ea0ed7212e4675438f8972cefdd58396efea3c5b690d60"
+  },
+  {
+    "d": 4,
+    "release": "dr1",
+    "obs_id": "2026W06_1A_0124_4",
+    "mjd": 61073.531943,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W06_1A/l2b-v27-2026-221/4/level2_2026W06_1A_0124_4D4_spx_l2b-v27-2026-221.fits",
+    "file": "4_dr1_2026W06_1A_0124_4.fits",
+    "bytes": 10195200,
+    "sha256": "149b38cb2236d964a9b22f440641fff6cf37dab22803336702479bde5d879776"
+  },
+  {
+    "d": 4,
+    "release": "dr1",
+    "obs_id": "2026W06_1A_0544_2",
+    "mjd": 61075.70122,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W06_1A/l2b-v27-2026-221/4/level2_2026W06_1A_0544_2D4_spx_l2b-v27-2026-221.fits",
+    "file": "4_dr1_2026W06_1A_0544_2.fits",
+    "bytes": 10206720,
+    "sha256": "13dc7c027dcaf54c03e90b92ac7ab2656cbd0bfdb0fb5ab9413a3f7d286365a2"
+  },
+  {
+    "d": 4,
+    "release": "dr1",
+    "obs_id": "2026W06_1A_0544_4",
+    "mjd": 61075.704204,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W06_1A/l2b-v27-2026-221/4/level2_2026W06_1A_0544_4D4_spx_l2b-v27-2026-221.fits",
+    "file": "4_dr1_2026W06_1A_0544_4.fits",
+    "bytes": 10195200,
+    "sha256": "331b106f2d75cdc94dd61f4cd9b08afa068326612d0b0512e0f36fec7f9a5c65"
+  },
+  {
+    "d": 4,
+    "release": "dr1",
+    "obs_id": "2026W06_2A_0137_2",
+    "mjd": 61077.128544,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W06_2A/l2b-v27-2026-222/4/level2_2026W06_2A_0137_2D4_spx_l2b-v27-2026-222.fits",
+    "file": "4_dr1_2026W06_2A_0137_2.fits",
+    "bytes": 10206720,
+    "sha256": "f080c77816f17f6bb1056360f5b0e9d5f1edc00088fe5b2e2cfacc743ecead21"
+  },
+  {
+    "d": 4,
+    "release": "qr3",
+    "obs_id": "2026W31_1B_0218_2",
+    "mjd": 61249.120342,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_1B/l2b-v27-2026-224/4/level2_2026W31_1B_0218_2D4_spx_l2b-v27-2026-224.fits",
+    "file": "4_qr3_2026W31_1B_0218_2.fits",
+    "bytes": 6301440,
+    "sha256": "2e1a473162dd8cac10316aa519b9b929f90c503880a939a31608c1a3cb63eb5e"
+  },
+  {
+    "d": 4,
+    "release": "qr3",
+    "obs_id": "2026W31_1B_0286_1",
+    "mjd": 61249.523446,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_1B/l2b-v27-2026-224/4/level2_2026W31_1B_0286_1D4_spx_l2b-v27-2026-224.fits",
+    "file": "4_qr3_2026W31_1B_0286_1.fits",
+    "bytes": 7280640,
+    "sha256": "b2cf3f464819b2191601cceac6205ac787af1bd9c3eac9ebb3402a10378fa2bf"
+  },
+  {
+    "d": 4,
+    "release": "qr3",
+    "obs_id": "2026W31_1B_0457_1",
+    "mjd": 61250.406914,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_1B/l2b-v27-2026-224/4/level2_2026W31_1B_0457_1D4_spx_l2b-v27-2026-224.fits",
+    "file": "4_qr3_2026W31_1B_0457_1.fits",
+    "bytes": 10183680,
+    "sha256": "9e18607a3a83b33fab5fa68fecce4764440a6e3858f3a9cb4bc7768cba28eed1"
+  },
+  {
+    "d": 4,
+    "release": "qr3",
+    "obs_id": "2026W31_1B_0457_3",
+    "mjd": 61250.409899,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_1B/l2b-v27-2026-224/4/level2_2026W31_1B_0457_3D4_spx_l2b-v27-2026-224.fits",
+    "file": "4_qr3_2026W31_1B_0457_3.fits",
+    "bytes": 10183680,
+    "sha256": "e99e0335f8256075f4c18cd5f5d698dcd5b838392589c49a21b1b42edac6564a"
+  },
+  {
+    "d": 4,
+    "release": "qr3",
+    "obs_id": "2026W31_1B_0472_2",
+    "mjd": 61250.478542,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_1B/l2b-v27-2026-224/4/level2_2026W31_1B_0472_2D4_spx_l2b-v27-2026-224.fits",
+    "file": "4_qr3_2026W31_1B_0472_2.fits",
+    "bytes": 10206720,
+    "sha256": "e9d43b61a2b77b6e007f2bc442ddfd4c610090d0fd24e7d33124a1870c32b983"
+  },
+  {
+    "d": 4,
+    "release": "qr3",
+    "obs_id": "2026W31_1B_0570_1",
+    "mjd": 61250.952174,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_1B/l2b-v27-2026-224/4/level2_2026W31_1B_0570_1D4_spx_l2b-v27-2026-224.fits",
+    "file": "4_qr3_2026W31_1B_0570_1.fits",
+    "bytes": 10206720,
+    "sha256": "a24b115d13cc71a9c64d0ca4e0cea9337c9278c543dbfed4ae4980e56cd1d6cc"
+  },
+  {
+    "d": 4,
+    "release": "qr3",
+    "obs_id": "2026W31_1B_0570_3",
+    "mjd": 61250.955158,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_1B/l2b-v27-2026-224/4/level2_2026W31_1B_0570_3D4_spx_l2b-v27-2026-224.fits",
+    "file": "4_qr3_2026W31_1B_0570_3.fits",
+    "bytes": 10206720,
+    "sha256": "f6147b48f59a39161a26ba00900bbbac17bd4a8bd2d86c5c4711d8a240436256"
+  },
+  {
+    "d": 4,
+    "release": "qr3",
+    "obs_id": "2026W31_1B_0678_1",
+    "mjd": 61251.491695,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_1B/l2b-v27-2026-224/4/level2_2026W31_1B_0678_1D4_spx_l2b-v27-2026-224.fits",
+    "file": "4_qr3_2026W31_1B_0678_1.fits",
+    "bytes": 10218240,
+    "sha256": "007f163a60c845d12e338f869d5013023c4683d66b25ff7d0bc521c5b2172ea3"
+  },
+  {
+    "d": 4,
+    "release": "qr3",
+    "obs_id": "2026W31_1B_0678_3",
+    "mjd": 61251.494679,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_1B/l2b-v27-2026-224/4/level2_2026W31_1B_0678_3D4_spx_l2b-v27-2026-224.fits",
+    "file": "4_qr3_2026W31_1B_0678_3.fits",
+    "bytes": 9158400,
+    "sha256": "90047379680c0527ede08c87f15742d9d22aa5c2179623b6fda56a7bbebc5aa0"
+  },
+  {
+    "d": 4,
+    "release": "qr3",
+    "obs_id": "2026W31_2A_0023_3",
+    "mjd": 61251.633388,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_2A/l2b-v27-2026-224/4/level2_2026W31_2A_0023_3D4_spx_l2b-v27-2026-224.fits",
+    "file": "4_qr3_2026W31_2A_0023_3.fits",
+    "bytes": 6382080,
+    "sha256": "f63cdc6b7a291f91de989171c684dd818e963403474f2e3891309e5558701873"
+  },
+  {
+    "d": 4,
+    "release": "qr3",
+    "obs_id": "2026W31_2A_0334_1",
+    "mjd": 61253.327222,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_2A/l2b-v27-2026-224/4/level2_2026W31_2A_0334_1D4_spx_l2b-v27-2026-224.fits",
+    "file": "4_qr3_2026W31_2A_0334_1.fits",
+    "bytes": 7879680,
+    "sha256": "12ad64f4c7e421c8d7eecfda2a88f06695522423f55613fa01957891730e831f"
+  },
+  {
+    "d": 4,
+    "release": "qr3",
+    "obs_id": "2026W36_2A_0314_1",
+    "mjd": 61287.675395,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W36_2A/l2b-v27-2026-254/4/level2_2026W36_2A_0314_1D4_spx_l2b-v27-2026-254.fits",
+    "file": "4_qr3_2026W36_2A_0314_1.fits",
+    "bytes": 10195200,
+    "sha256": "f2ab9d0eaadd69571a0681a01c131e63abde1713c07493787193a69f6a1dc606"
+  },
+  {
+    "d": 5,
+    "release": "dr1",
+    "obs_id": "2025W31_2A_0213_2",
+    "mjd": 60888.640293,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_2A/l2b-v27-2026-225/5/level2_2025W31_2A_0213_2D5_spx_l2b-v27-2026-225.fits",
+    "file": "5_dr1_2025W31_2A_0213_2.fits",
+    "bytes": 10229760,
+    "sha256": "e6d0664a2561a11c1a29746549690c8a5b885e925c39513e8f465ef32da14c96"
+  },
+  {
+    "d": 5,
+    "release": "dr1",
+    "obs_id": "2025W31_2A_0213_4",
+    "mjd": 60888.643278,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_2A/l2b-v27-2026-225/5/level2_2025W31_2A_0213_4D5_spx_l2b-v27-2026-225.fits",
+    "file": "5_dr1_2025W31_2A_0213_4.fits",
+    "bytes": 10229760,
+    "sha256": "c5bd2aba3b85dd5347f1d9d9813dd81dae292958ec2d197f40d4c012a1ec64ac"
+  },
+  {
+    "d": 5,
+    "release": "dr1",
+    "obs_id": "2025W31_2A_0225_2",
+    "mjd": 60888.70748,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_2A/l2b-v27-2026-225/5/level2_2025W31_2A_0225_2D5_spx_l2b-v27-2026-225.fits",
+    "file": "5_dr1_2025W31_2A_0225_2.fits",
+    "bytes": 10229760,
+    "sha256": "3eebdba161c1768dcbd87d323a7ec9838965c97607a9bcaccf21f3fa687e6038"
+  },
+  {
+    "d": 5,
+    "release": "dr1",
+    "obs_id": "2025W31_2A_0225_4",
+    "mjd": 60888.710483,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_2A/l2b-v27-2026-225/5/level2_2025W31_2A_0225_4D5_spx_l2b-v27-2026-225.fits",
+    "file": "5_dr1_2025W31_2A_0225_4.fits",
+    "bytes": 10241280,
+    "sha256": "ca9a1a488cc72e464c2cb2cf3a4c61ae657874aa8abc82c2fccf08cc372b97cf"
+  },
+  {
+    "d": 5,
+    "release": "dr1",
+    "obs_id": "2025W32_1A_0161_2",
+    "mjd": 60891.699522,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W32_1A/l2b_retry-v27-2026-226/5/level2_2025W32_1A_0161_2D5_spx_l2b_retry-v27-2026-226.fits",
+    "file": "5_dr1_2025W32_1A_0161_2.fits",
+    "bytes": 10241280,
+    "sha256": "61f48c84625e482e4c5a0cfb994ef2f150f077c185729f6c8cc4e66240d95ed2"
+  },
+  {
+    "d": 5,
+    "release": "dr1",
+    "obs_id": "2025W32_1A_0161_4",
+    "mjd": 60891.702506,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W32_1A/l2b-v27-2026-226/5/level2_2025W32_1A_0161_4D5_spx_l2b-v27-2026-226.fits",
+    "file": "5_dr1_2025W32_1A_0161_4.fits",
+    "bytes": 10229760,
+    "sha256": "fbf5fc9b8c2b7668f265a4d07c5c20b31b71d065eab47ac3169db3fe86f7c40d"
+  },
+  {
+    "d": 5,
+    "release": "dr1",
+    "obs_id": "2025W32_1A_0203_3",
+    "mjd": 60891.902984,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W32_1A/l2b-v27-2026-226/5/level2_2025W32_1A_0203_3D5_spx_l2b-v27-2026-226.fits",
+    "file": "5_dr1_2025W32_1A_0203_3.fits",
+    "bytes": 8490240,
+    "sha256": "34e91255d0bbb0213a0c676018c598aa6fd406dabfff065e6879017431a33da8"
+  },
+  {
+    "d": 5,
+    "release": "dr1",
+    "obs_id": "2025W32_1A_0218_1",
+    "mjd": 60891.968412,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W32_1A/l2b-v27-2026-226/5/level2_2025W32_1A_0218_1D5_spx_l2b-v27-2026-226.fits",
+    "file": "5_dr1_2025W32_1A_0218_1.fits",
+    "bytes": 9699840,
+    "sha256": "2b0731be7d3a66deab23d8dd36e63a5b9176ce1be485beb1b07d6752c1f87605"
+  },
+  {
+    "d": 5,
+    "release": "dr1",
+    "obs_id": "2025W32_1A_0218_3",
+    "mjd": 60891.971397,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W32_1A/l2b-v27-2026-226/5/level2_2025W32_1A_0218_3D5_spx_l2b-v27-2026-226.fits",
+    "file": "5_dr1_2025W32_1A_0218_3.fits",
+    "bytes": 7372800,
+    "sha256": "f0475481ab5ed5c2f189a61ea5b3d67f2042fd749f796992c9f8dd2c38f0900e"
+  },
+  {
+    "d": 5,
+    "release": "dr1",
+    "obs_id": "2026W05_1A_0584_3",
+    "mjd": 61068.711428,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W05_1A/l2b-v27-2026-219/5/level2_2026W05_1A_0584_3D5_spx_l2b-v27-2026-219.fits",
+    "file": "5_dr1_2026W05_1A_0584_3.fits",
+    "bytes": 7534080,
+    "sha256": "c530e018534ca29386487e8efebee776661bbbe09fc4c4258603877009d46aa0"
+  },
+  {
+    "d": 5,
+    "release": "dr1",
+    "obs_id": "2026W05_2A_0006_1",
+    "mjd": 61069.521384,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W05_2A/l2b-v27-2026-220/5/level2_2026W05_2A_0006_1D5_spx_l2b-v27-2026-220.fits",
+    "file": "5_dr1_2026W05_2A_0006_1.fits",
+    "bytes": 9838080,
+    "sha256": "71af764e6ace1d7c496900af5f3ee5ae10dab4480125a1ce3e90ab280c121208"
+  },
+  {
+    "d": 5,
+    "release": "dr1",
+    "obs_id": "2026W05_2A_0006_3",
+    "mjd": 61069.524369,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W05_2A/l2b-v27-2026-220/5/level2_2026W05_2A_0006_3D5_spx_l2b-v27-2026-220.fits",
+    "file": "5_dr1_2026W05_2A_0006_3.fits",
+    "bytes": 10229760,
+    "sha256": "c044fc4f7515efc560f0458f3a0ea53b0f17f7b919baec371e4a08483771c0fd"
+  },
+  {
+    "d": 5,
+    "release": "dr1",
+    "obs_id": "2026W05_2A_0325_1",
+    "mjd": 61071.084823,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W05_2A/l2b-v27-2026-220/5/level2_2026W05_2A_0325_1D5_spx_l2b-v27-2026-220.fits",
+    "file": "5_dr1_2026W05_2A_0325_1.fits",
+    "bytes": 10241280,
+    "sha256": "64cf8f2002b8a5b45734d032000054f70a78a68c4deb49e30dc54ecaf56501e5"
+  },
+  {
+    "d": 5,
+    "release": "dr1",
+    "obs_id": "2026W05_2A_0325_3",
+    "mjd": 61071.087808,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W05_2A/l2b-v27-2026-220/5/level2_2026W05_2A_0325_3D5_spx_l2b-v27-2026-220.fits",
+    "file": "5_dr1_2026W05_2A_0325_3.fits",
+    "bytes": 10241280,
+    "sha256": "d99841ce5358f01e3e23b02060cf044c77ccefab41a949bc7c0f8928bcfd32da"
+  },
+  {
+    "d": 5,
+    "release": "dr1",
+    "obs_id": "2026W05_2A_0463_1",
+    "mjd": 61071.832496,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W05_2A/l2b-v27-2026-220/5/level2_2026W05_2A_0463_1D5_spx_l2b-v27-2026-220.fits",
+    "file": "5_dr1_2026W05_2A_0463_1.fits",
+    "bytes": 10241280,
+    "sha256": "e94545eac5e96184cda7b6bafb26f5ed3657ed74599ba37f628d3daa067dc9e5"
+  },
+  {
+    "d": 5,
+    "release": "dr1",
+    "obs_id": "2026W05_2A_0528_2",
+    "mjd": 61072.174631,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W05_2A/l2b-v27-2026-220/5/level2_2026W05_2A_0528_2D5_spx_l2b-v27-2026-220.fits",
+    "file": "5_dr1_2026W05_2A_0528_2.fits",
+    "bytes": 8328960,
+    "sha256": "15f45448b9fdcc3cc4bef25e2761a181687a2e292b206259877721f8887f7225"
+  },
+  {
+    "d": 5,
+    "release": "dr1",
+    "obs_id": "2026W06_1A_0095_1",
+    "mjd": 61073.391707,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W06_1A/l2b-v27-2026-221/5/level2_2026W06_1A_0095_1D5_spx_l2b-v27-2026-221.fits",
+    "file": "5_dr1_2026W06_1A_0095_1.fits",
+    "bytes": 10229760,
+    "sha256": "a85b39ed4b1d1514d6bb5202ad889b9227e2f9f0b856364a566605dc1d0ddee8"
+  },
+  {
+    "d": 5,
+    "release": "dr1",
+    "obs_id": "2026W06_1A_0095_3",
+    "mjd": 61073.394691,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W06_1A/l2b-v27-2026-221/5/level2_2026W06_1A_0095_3D5_spx_l2b-v27-2026-221.fits",
+    "file": "5_dr1_2026W06_1A_0095_3.fits",
+    "bytes": 10241280,
+    "sha256": "c0dec68eeb04edb12178279f3fc728f005f242b945a060a7a202fa7be9f7dd40"
+  },
+  {
+    "d": 5,
+    "release": "dr1",
+    "obs_id": "2026W06_1A_0342_1",
+    "mjd": 61074.684763,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W06_1A/l2b-v27-2026-221/5/level2_2026W06_1A_0342_1D5_spx_l2b-v27-2026-221.fits",
+    "file": "5_dr1_2026W06_1A_0342_1.fits",
+    "bytes": 10229760,
+    "sha256": "91fd84540650a2cedea97acb9dfc9af2ea27330c3cf73e744c06b8a2c5d58177"
+  },
+  {
+    "d": 5,
+    "release": "qr3",
+    "obs_id": "2026W31_2A_0399_2",
+    "mjd": 61253.668824,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_2A/l2b-v27-2026-224/5/level2_2026W31_2A_0399_2D5_spx_l2b-v27-2026-224.fits",
+    "file": "5_qr3_2026W31_2A_0399_2.fits",
+    "bytes": 10241280,
+    "sha256": "149b95fe5562f4af95a47736dfea8ecbae060ee6e13ad79475cd476544ac6670"
+  },
+  {
+    "d": 5,
+    "release": "qr3",
+    "obs_id": "2026W31_2A_0399_4",
+    "mjd": 61253.671808,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_2A/l2b-v27-2026-224/5/level2_2026W31_2A_0399_4D5_spx_l2b-v27-2026-224.fits",
+    "file": "5_qr3_2026W31_2A_0399_4.fits",
+    "bytes": 10241280,
+    "sha256": "e6288d39ecee2ab88289f6dea8de2f7ce085e50eb853d09a39060e66901ad03b"
+  },
+  {
+    "d": 5,
+    "release": "qr3",
+    "obs_id": "2026W31_2A_0410_2",
+    "mjd": 61253.734146,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_2A/l2b-v27-2026-224/5/level2_2026W31_2A_0410_2D5_spx_l2b-v27-2026-224.fits",
+    "file": "5_qr3_2026W31_2A_0410_2.fits",
+    "bytes": 10241280,
+    "sha256": "f16318bdf3ca0e6208db083c7a86d17b431a38ab2051506b63d3b501461eff26"
+  },
+  {
+    "d": 5,
+    "release": "qr3",
+    "obs_id": "2026W31_2A_0410_4",
+    "mjd": 61253.73713,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_2A/l2b-v27-2026-224/5/level2_2026W31_2A_0410_4D5_spx_l2b-v27-2026-224.fits",
+    "file": "5_qr3_2026W31_2A_0410_4.fits",
+    "bytes": 10241280,
+    "sha256": "bae116de53e1f029c6c01efdc5006b2270674ae525b895f38c1b82db041b9917"
+  },
+  {
+    "d": 5,
+    "release": "qr3",
+    "obs_id": "2026W31_2A_0557_2",
+    "mjd": 61254.481037,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_2A/l2b-v27-2026-224/5/level2_2026W31_2A_0557_2D5_spx_l2b-v27-2026-224.fits",
+    "file": "5_qr3_2026W31_2A_0557_2.fits",
+    "bytes": 10241280,
+    "sha256": "de5a8b113d64142ba110dc53422b8d404638dd919a6a749a58996f157a2d881d"
+  },
+  {
+    "d": 5,
+    "release": "qr3",
+    "obs_id": "2026W31_2A_0557_4",
+    "mjd": 61254.484022,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_2A/l2b-v27-2026-224/5/level2_2026W31_2A_0557_4D5_spx_l2b-v27-2026-224.fits",
+    "file": "5_qr3_2026W31_2A_0557_4.fits",
+    "bytes": 10241280,
+    "sha256": "30c4423ef435bc25c6fc062f692759c619fe5c660320caba20a1138c91a6dffa"
+  },
+  {
+    "d": 5,
+    "release": "qr3",
+    "obs_id": "2026W32_1A_0105_1",
+    "mjd": 61255.498293,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W32_1A/l2b-v27-2026-223/5/level2_2026W32_1A_0105_1D5_spx_l2b-v27-2026-223.fits",
+    "file": "5_qr3_2026W32_1A_0105_1.fits",
+    "bytes": 9089280,
+    "sha256": "e09b8db7e8e417ac7f8d0ddabefae7baaecd00c25c8e3766254b150031821f78"
+  },
+  {
+    "d": 5,
+    "release": "qr3",
+    "obs_id": "2026W32_1A_0105_3",
+    "mjd": 61255.501278,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W32_1A/l2b-v27-2026-223/5/level2_2026W32_1A_0105_3D5_spx_l2b-v27-2026-223.fits",
+    "file": "5_qr3_2026W32_1A_0105_3.fits",
+    "bytes": 10241280,
+    "sha256": "601eec9b1026682dd207ccce932b7b023098b1b7f77b8046ffb73b4b033689d7"
+  },
+  {
+    "d": 5,
+    "release": "qr3",
+    "obs_id": "2026W32_1A_0131_2",
+    "mjd": 61255.637499,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W32_1A/l2b-v27-2026-223/5/level2_2026W32_1A_0131_2D5_spx_l2b-v27-2026-223.fits",
+    "file": "5_qr3_2026W32_1A_0131_2.fits",
+    "bytes": 7925760,
+    "sha256": "6a0b85cd854d0a975f3669e39707dd1220d253b6602b7a659375784bc9b6648c"
+  },
+  {
+    "d": 5,
+    "release": "qr3",
+    "obs_id": "2026W36_2A_0338_1",
+    "mjd": 61287.744181,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W36_2A/l2b-v27-2026-254/5/level2_2026W36_2A_0338_1D5_spx_l2b-v27-2026-254.fits",
+    "file": "5_qr3_2026W36_2A_0338_1.fits",
+    "bytes": 10241280,
+    "sha256": "3549f844ced44a09313fd9c8e6d3ab8efd53dd1f189719b548d159e13b51bacb"
+  },
+  {
+    "d": 1,
+    "release": "dr1",
+    "obs_id": "2025W31_2A_0067_2",
+    "mjd": 60887.828063,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_2A/l2b-v27-2026-225/1/level2_2025W31_2A_0067_2D1_spx_l2b-v27-2026-225.fits",
+    "file": "1_dr1_2025W31_2A_0067_2.fits",
+    "bytes": 10221120,
+    "sha256": "3c88ef3461028acd1f884782e5f026958e3218435e766e6ce4ffa400b4c057aa"
+  },
+  {
+    "d": 1,
+    "release": "dr1",
+    "obs_id": "2025W31_2A_0115_2",
+    "mjd": 60888.094697,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_2A/l2b-v27-2026-225/1/level2_2025W31_2A_0115_2D1_spx_l2b-v27-2026-225.fits",
+    "file": "1_dr1_2025W31_2A_0115_2.fits",
+    "bytes": 6511680,
+    "sha256": "ca4ac4068256a1d018782dc5949f6b3c01e3f2f8cbe5b7bd6d006125d9cd76a3"
+  },
+  {
+    "d": 1,
+    "release": "dr1",
+    "obs_id": "2025W31_2A_0115_4",
+    "mjd": 60888.097681,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_2A/l2b-v27-2026-225/1/level2_2025W31_2A_0115_4D1_spx_l2b-v27-2026-225.fits",
+    "file": "1_dr1_2025W31_2A_0115_4.fits",
+    "bytes": 8435520,
+    "sha256": "2c94bdb72276cb3e81b727145eff5c4f044d45e1ac058bc240c59fee92619b38"
+  },
+  {
+    "d": 1,
+    "release": "dr1",
+    "obs_id": "2025W31_2A_0150_2",
+    "mjd": 60888.298816,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_2A/l2b-v27-2026-225/1/level2_2025W31_2A_0150_2D1_spx_l2b-v27-2026-225.fits",
+    "file": "1_dr1_2025W31_2A_0150_2.fits",
+    "bytes": 9852480,
+    "sha256": "e3a2e7384472e7db0f53b295a89beb114e4e650a062f822517e2f7124c72c553"
+  },
+  {
+    "d": 1,
+    "release": "dr1",
+    "obs_id": "2025W31_2A_0150_4",
+    "mjd": 60888.3018,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_2A/l2b-v27-2026-225/1/level2_2025W31_2A_0150_4D1_spx_l2b-v27-2026-225.fits",
+    "file": "1_dr1_2025W31_2A_0150_4.fits",
+    "bytes": 7548480,
+    "sha256": "4c734447af7e9afc8bc3e0122cdab3b420165e073858825a6dd25cc8a9e9648e"
+  },
+  {
+    "d": 2,
+    "release": "dr1",
+    "obs_id": "2025W31_2A_0213_2",
+    "mjd": 60888.640293,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_2A/l2b-v27-2026-225/2/level2_2025W31_2A_0213_2D2_spx_l2b-v27-2026-225.fits",
+    "file": "2_dr1_2025W31_2A_0213_2.fits",
+    "bytes": 10244160,
+    "sha256": "0fd1508219a1791159171b0ec6ef24310d3b35356f421825e63a91bba72bef93"
+  },
+  {
+    "d": 2,
+    "release": "dr1",
+    "obs_id": "2025W31_2A_0213_4",
+    "mjd": 60888.643278,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_2A/l2b-v27-2026-225/2/level2_2025W31_2A_0213_4D2_spx_l2b-v27-2026-225.fits",
+    "file": "2_dr1_2025W31_2A_0213_4.fits",
+    "bytes": 10244160,
+    "sha256": "5a19b27abb586ba51ad57734baf46ef56980011d6b640fd723f92029ee23485b"
+  },
+  {
+    "d": 2,
+    "release": "dr1",
+    "obs_id": "2025W31_2A_0225_2",
+    "mjd": 60888.70748,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_2A/l2b-v27-2026-225/2/level2_2025W31_2A_0225_2D2_spx_l2b-v27-2026-225.fits",
+    "file": "2_dr1_2025W31_2A_0225_2.fits",
+    "bytes": 10244160,
+    "sha256": "4de6d2c493bde6cbb702916111d0292e4ab66c641cd8dda7afc7c1f8a778ead7"
+  },
+  {
+    "d": 2,
+    "release": "dr1",
+    "obs_id": "2025W31_2A_0225_4",
+    "mjd": 60888.710483,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_2A/l2b-v27-2026-225/2/level2_2025W31_2A_0225_4D2_spx_l2b-v27-2026-225.fits",
+    "file": "2_dr1_2025W31_2A_0225_4.fits",
+    "bytes": 10255680,
+    "sha256": "a82b02e200ab44fa7e18db81daa9faf1d7af4177c7246ed148d96a894b54ef08"
+  },
+  {
+    "d": 1,
+    "release": "dr1",
+    "obs_id": "2025W31_1A_0406_2",
+    "mjd": 60886.127567,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_1A/l2b-v27-2026-222/1/level2_2025W31_1A_0406_2D1_spx_l2b-v27-2026-222.fits",
+    "file": "1_dr1_2025W31_1A_0406_2.fits",
+    "bytes": 10209600,
+    "sha256": "d145658013aed6204dde9f71c5b46e6e8a8601e87c53e9f639ece542095cfd05"
+  },
+  {
+    "d": 1,
+    "release": "dr1",
+    "obs_id": "2025W31_1A_0406_4",
+    "mjd": 60886.13057,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_1A/l2b-v27-2026-222/1/level2_2025W31_1A_0406_4D1_spx_l2b-v27-2026-222.fits",
+    "file": "1_dr1_2025W31_1A_0406_4.fits",
+    "bytes": 10221120,
+    "sha256": "647292d60e11262bb894d9e76ede228074b08d9c8fbf7e1e4eb8337dd53225df"
+  },
+  {
+    "d": 1,
+    "release": "dr1",
+    "obs_id": "2025W31_1A_0499_2",
+    "mjd": 60886.670801,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_1A/l2b-v27-2026-222/1/level2_2025W31_1A_0499_2D1_spx_l2b-v27-2026-222.fits",
+    "file": "1_dr1_2025W31_1A_0499_2.fits",
+    "bytes": 10221120,
+    "sha256": "1036f1cb73ec3cf169f0171cdd594c5e204cdf29ac1d2ae109981a89c4f1974e"
+  },
+  {
+    "d": 1,
+    "release": "dr1",
+    "obs_id": "2025W31_1A_0499_4",
+    "mjd": 60886.673786,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W31_1A/l2b-v27-2026-222/1/level2_2025W31_1A_0499_4D1_spx_l2b-v27-2026-222.fits",
+    "file": "1_dr1_2025W31_1A_0499_4.fits",
+    "bytes": 10221120,
+    "sha256": "c6982786f2c0ee18f4e7876dd573124983e28a1eba01447cbaca471aba0cfaba"
+  },
+  {
+    "d": 2,
+    "release": "dr1",
+    "obs_id": "2025W32_1A_0161_2",
+    "mjd": 60891.699522,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W32_1A/l2b-v27-2026-226/2/level2_2025W32_1A_0161_2D2_spx_l2b-v27-2026-226.fits",
+    "file": "2_dr1_2025W32_1A_0161_2.fits",
+    "bytes": 10244160,
+    "sha256": "9fb785a87cea14f26b28115f6012428a1741806a0e6bd3c3afa153e4f5a4220f"
+  },
+  {
+    "d": 2,
+    "release": "dr1",
+    "obs_id": "2025W32_1A_0161_4",
+    "mjd": 60891.702506,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W32_1A/l2b-v27-2026-226/2/level2_2025W32_1A_0161_4D2_spx_l2b-v27-2026-226.fits",
+    "file": "2_dr1_2025W32_1A_0161_4.fits",
+    "bytes": 10244160,
+    "sha256": "5d17b401056fc65dc0fe60ee961fca5d1704003c8fff8f97079fb83a0a128718"
+  },
+  {
+    "d": 2,
+    "release": "dr1",
+    "obs_id": "2025W32_1A_0203_3",
+    "mjd": 60891.902984,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W32_1A/l2b-v27-2026-226/2/level2_2025W32_1A_0203_3D2_spx_l2b-v27-2026-226.fits",
+    "file": "2_dr1_2025W32_1A_0203_3.fits",
+    "bytes": 8354880,
+    "sha256": "a90ff072618da4d316ab658fc2d7704746c093678f8e11291c66544cd77bc82e"
+  },
+  {
+    "d": 2,
+    "release": "dr1",
+    "obs_id": "2025W32_1A_0218_1",
+    "mjd": 60891.968412,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W32_1A/l2b-v27-2026-226/2/level2_2025W32_1A_0218_1D2_spx_l2b-v27-2026-226.fits",
+    "file": "2_dr1_2025W32_1A_0218_1.fits",
+    "bytes": 9817920,
+    "sha256": "5cdd6182367be5d68f348976daff4117d29937beddd90013e72b033e9b67bf20"
+  },
+  {
+    "d": 2,
+    "release": "dr1",
+    "obs_id": "2025W32_1A_0218_3",
+    "mjd": 60891.971397,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2025W32_1A/l2b-v27-2026-226/2/level2_2025W32_1A_0218_3D2_spx_l2b-v27-2026-226.fits",
+    "file": "2_dr1_2025W32_1A_0218_3.fits",
+    "bytes": 7490880,
+    "sha256": "73d97b086d693eb7d58b5225b9141c03384c3250a5e5fe22f1021d3f356960b1"
+  },
+  {
+    "d": 2,
+    "release": "dr1",
+    "obs_id": "2026W05_1A_0584_3",
+    "mjd": 61068.711428,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W05_1A/l2b-v27-2026-219/2/level2_2026W05_1A_0584_3D2_spx_l2b-v27-2026-219.fits",
+    "file": "2_dr1_2026W05_1A_0584_3.fits",
+    "bytes": 7444800,
+    "sha256": "e3f943f18c5c3cf434d0274e03c4451bd91d9ff7057e85b897ae91867e93fa54"
+  },
+  {
+    "d": 2,
+    "release": "dr1",
+    "obs_id": "2026W05_2A_0006_1",
+    "mjd": 61069.521384,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W05_2A/l2b-v27-2026-220/2/level2_2026W05_2A_0006_1D2_spx_l2b-v27-2026-220.fits",
+    "file": "2_dr1_2026W05_2A_0006_1.fits",
+    "bytes": 9748800,
+    "sha256": "f8b278c32df2b64a53888dca991a50084b6065d08b8b5e82162a2a39fd5d8b1d"
+  },
+  {
+    "d": 2,
+    "release": "dr1",
+    "obs_id": "2026W05_2A_0006_3",
+    "mjd": 61069.524369,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W05_2A/l2b-v27-2026-220/2/level2_2026W05_2A_0006_3D2_spx_l2b-v27-2026-220.fits",
+    "file": "2_dr1_2026W05_2A_0006_3.fits",
+    "bytes": 10244160,
+    "sha256": "f393ed7cfe0c3a58ecad2fb9b6285beaa560e57999168d98a57b0d1cfa7d397a"
+  },
+  {
+    "d": 2,
+    "release": "dr1",
+    "obs_id": "2026W06_1A_0095_1",
+    "mjd": 61073.391707,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W06_1A/l2b-v27-2026-221/2/level2_2026W06_1A_0095_1D2_spx_l2b-v27-2026-221.fits",
+    "file": "2_dr1_2026W06_1A_0095_1.fits",
+    "bytes": 10244160,
+    "sha256": "dda5a07f0eb62f0df20a617b9f0a0bcd9fbacfedea3802fa983153a959ce7696"
+  },
+  {
+    "d": 2,
+    "release": "dr1",
+    "obs_id": "2026W06_1A_0095_3",
+    "mjd": 61073.394691,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W06_1A/l2b-v27-2026-221/2/level2_2026W06_1A_0095_3D2_spx_l2b-v27-2026-221.fits",
+    "file": "2_dr1_2026W06_1A_0095_3.fits",
+    "bytes": 10244160,
+    "sha256": "02cb020bad64fbdf49593abde1da48c1215706c01abb5be3748a5b06f616a353"
+  },
+  {
+    "d": 1,
+    "release": "dr1",
+    "obs_id": "2026W06_1A_0124_2",
+    "mjd": 61073.528959,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W06_1A/l2b-v27-2026-221/1/level2_2026W06_1A_0124_2D1_spx_l2b-v27-2026-221.fits",
+    "file": "1_dr1_2026W06_1A_0124_2.fits",
+    "bytes": 10209600,
+    "sha256": "e07a021c03c5e21417207a5f4c3cc5e6583e06ff9cf41ae1edc9f2eacf244897"
+  },
+  {
+    "d": 1,
+    "release": "dr1",
+    "obs_id": "2026W06_1A_0124_4",
+    "mjd": 61073.531943,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W06_1A/l2b-v27-2026-221/1/level2_2026W06_1A_0124_4D1_spx_l2b-v27-2026-221.fits",
+    "file": "1_dr1_2026W06_1A_0124_4.fits",
+    "bytes": 10209600,
+    "sha256": "6a69addb8a193c66d1adb4b7f7acd1a95e76b312b0a80a21fd2ea777a3fef7e7"
+  },
+  {
+    "d": 1,
+    "release": "dr1",
+    "obs_id": "2026W05_2A_0263_3",
+    "mjd": 61070.747041,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W05_2A/l2b-v27-2026-220/1/level2_2026W05_2A_0263_3D1_spx_l2b-v27-2026-220.fits",
+    "file": "1_dr1_2026W05_2A_0263_3.fits",
+    "bytes": 7306560,
+    "sha256": "bcac44cf18bb1d7d427bc50e5c278db031a8cae39227c7d374acd22403b6d43a"
+  },
+  {
+    "d": 1,
+    "release": "dr1",
+    "obs_id": "2026W05_2A_0300_1",
+    "mjd": 61070.94997,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W05_2A/l2b-v27-2026-220/1/level2_2026W05_2A_0300_1D1_spx_l2b-v27-2026-220.fits",
+    "file": "1_dr1_2026W05_2A_0300_1.fits",
+    "bytes": 10209600,
+    "sha256": "036e4fbb0fc3a9312750b2cfa3c4d474344b0b822bce4a77cb4ce47ea70c7e2a"
+  },
+  {
+    "d": 2,
+    "release": "dr1",
+    "obs_id": "2026W05_2A_0325_1",
+    "mjd": 61071.084823,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W05_2A/l2b-v27-2026-220/2/level2_2026W05_2A_0325_1D2_spx_l2b-v27-2026-220.fits",
+    "file": "2_dr1_2026W05_2A_0325_1.fits",
+    "bytes": 10244160,
+    "sha256": "21a0f2ff05c4108ab6b6b125f714ad8b4e0a83834279dd765ede2e2befee30d0"
+  },
+  {
+    "d": 2,
+    "release": "dr1",
+    "obs_id": "2026W05_2A_0325_3",
+    "mjd": 61071.087808,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W05_2A/l2b-v27-2026-220/2/level2_2026W05_2A_0325_3D2_spx_l2b-v27-2026-220.fits",
+    "file": "2_dr1_2026W05_2A_0325_3.fits",
+    "bytes": 10244160,
+    "sha256": "c331bda762600267fa43fa16461518e79093014ee6f650633b2659afafbd6fcc"
+  },
+  {
+    "d": 2,
+    "release": "dr1",
+    "obs_id": "2026W06_1A_0342_1",
+    "mjd": 61074.684763,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W06_1A/l2b-v27-2026-221/2/level2_2026W06_1A_0342_1D2_spx_l2b-v27-2026-221.fits",
+    "file": "2_dr1_2026W06_1A_0342_1.fits",
+    "bytes": 10244160,
+    "sha256": "aae7e81e36ae4ae3af7fb58d12077b586630cf7e342899d3c84d477449c82136"
+  },
+  {
+    "d": 2,
+    "release": "dr1",
+    "obs_id": "2026W05_2A_0463_1",
+    "mjd": 61071.832496,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W05_2A/l2b-v27-2026-220/2/level2_2026W05_2A_0463_1D2_spx_l2b-v27-2026-220.fits",
+    "file": "2_dr1_2026W05_2A_0463_1.fits",
+    "bytes": 10255680,
+    "sha256": "d1040fb43ac25ad875e9d363fc66ca0a0e3d51a0aaf5a713d674d3d96803c2a8"
+  },
+  {
+    "d": 1,
+    "release": "dr1",
+    "obs_id": "2026W05_2A_0476_1",
+    "mjd": 61071.898564,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W05_2A/l2b-v27-2026-220/1/level2_2026W05_2A_0476_1D1_spx_l2b-v27-2026-220.fits",
+    "file": "1_dr1_2026W05_2A_0476_1.fits",
+    "bytes": 8516160,
+    "sha256": "d1d03df559064b41c946498630c432a82a03e9d88c05ef7dc360b345fecf45c4"
+  },
+  {
+    "d": 2,
+    "release": "dr1",
+    "obs_id": "2026W05_2A_0528_2",
+    "mjd": 61072.174631,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W05_2A/l2b-v27-2026-220/2/level2_2026W05_2A_0528_2D2_spx_l2b-v27-2026-220.fits",
+    "file": "2_dr1_2026W05_2A_0528_2.fits",
+    "bytes": 8412480,
+    "sha256": "f44c5dc96b86f359a714164bde1e759202224729cbe0b58ab81594f36a4319d2"
+  },
+  {
+    "d": 1,
+    "release": "dr1",
+    "obs_id": "2026W06_1A_0544_2",
+    "mjd": 61075.70122,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W06_1A/l2b-v27-2026-221/1/level2_2026W06_1A_0544_2D1_spx_l2b-v27-2026-221.fits",
+    "file": "1_dr1_2026W06_1A_0544_2.fits",
+    "bytes": 10209600,
+    "sha256": "ef71a46a2512ce843af97dc943b9c55fdaede5c6545025e93c291a1806dc5558"
+  },
+  {
+    "d": 1,
+    "release": "dr1",
+    "obs_id": "2026W06_1A_0544_4",
+    "mjd": 61075.704204,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W06_1A/l2b-v27-2026-221/1/level2_2026W06_1A_0544_4D1_spx_l2b-v27-2026-221.fits",
+    "file": "1_dr1_2026W06_1A_0544_4.fits",
+    "bytes": 10209600,
+    "sha256": "c6adcf4c4d65fb6fbfaad311683afb0fb6edd82e9b1e0f7953d40befcea53102"
+  },
+  {
+    "d": 1,
+    "release": "dr1",
+    "obs_id": "2026W05_2A_0646_1",
+    "mjd": 61072.780913,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W05_2A/l2b-v27-2026-220/1/level2_2026W05_2A_0646_1D1_spx_l2b-v27-2026-220.fits",
+    "file": "1_dr1_2026W05_2A_0646_1.fits",
+    "bytes": 9599040,
+    "sha256": "5b190864872dde4b909b96d3c0a669c052562297d806876ed68ec2c7eb9fc2de"
+  },
+  {
+    "d": 1,
+    "release": "dr1",
+    "obs_id": "2026W05_2A_0646_3",
+    "mjd": 61072.783897,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W05_2A/l2b-v27-2026-220/1/level2_2026W05_2A_0646_3D1_spx_l2b-v27-2026-220.fits",
+    "file": "1_dr1_2026W05_2A_0646_3.fits",
+    "bytes": 10209600,
+    "sha256": "11ae26dcbca629d991061e708a3ea70c409c6b087b69b2893c24f6118662aa97"
+  },
+  {
+    "d": 1,
+    "release": "dr1",
+    "obs_id": "2026W06_2A_0137_2",
+    "mjd": 61077.128544,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/dr1/level2/2026W06_2A/l2b-v27-2026-222/1/level2_2026W06_2A_0137_2D1_spx_l2b-v27-2026-222.fits",
+    "file": "1_dr1_2026W06_2A_0137_2.fits",
+    "bytes": 10221120,
+    "sha256": "53ab2261d2f016dfceea2d9ca9bdbd05f3bb9819e2f7ddf4a0716ee829cca9be"
+  },
+  {
+    "d": 1,
+    "release": "qr3",
+    "obs_id": "2026W31_1B_0218_2",
+    "mjd": 61249.120342,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_1B/l2b-v27-2026-224/1/level2_2026W31_1B_0218_2D1_spx_l2b-v27-2026-224.fits",
+    "file": "1_qr3_2026W31_1B_0218_2.fits",
+    "bytes": 6212160,
+    "sha256": "265e44b1056802b7c6192905028049b4515bc32c704f4a15e138cd414d75017f"
+  },
+  {
+    "d": 1,
+    "release": "qr3",
+    "obs_id": "2026W31_1B_0286_1",
+    "mjd": 61249.523446,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_1B/l2b-v27-2026-224/1/level2_2026W31_1B_0286_1D1_spx_l2b-v27-2026-224.fits",
+    "file": "1_qr3_2026W31_1B_0286_1.fits",
+    "bytes": 7225920,
+    "sha256": "87e6f0160c5130a6788874cd57557fb660f001ca878c1fcbe4a591a9fb7e05a6"
+  },
+  {
+    "d": 1,
+    "release": "qr3",
+    "obs_id": "2026W31_1B_0457_1",
+    "mjd": 61250.406914,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_1B/l2b-v27-2026-224/1/level2_2026W31_1B_0457_1D1_spx_l2b-v27-2026-224.fits",
+    "file": "1_qr3_2026W31_1B_0457_1.fits",
+    "bytes": 10221120,
+    "sha256": "d8b4e69c0ef4757a13f42f47c3017235b7cdd6ea5057220aac764bb4cbb006ca"
+  },
+  {
+    "d": 1,
+    "release": "qr3",
+    "obs_id": "2026W31_1B_0457_3",
+    "mjd": 61250.409899,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_1B/l2b-v27-2026-224/1/level2_2026W31_1B_0457_3D1_spx_l2b-v27-2026-224.fits",
+    "file": "1_qr3_2026W31_1B_0457_3.fits",
+    "bytes": 10232640,
+    "sha256": "f99b86c7e3c21a06a1e5d4e104bee8d4859039f53cffa1e72123c0f0e798f2ef"
+  },
+  {
+    "d": 1,
+    "release": "qr3",
+    "obs_id": "2026W31_1B_0472_2",
+    "mjd": 61250.478542,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_1B/l2b-v27-2026-224/1/level2_2026W31_1B_0472_2D1_spx_l2b-v27-2026-224.fits",
+    "file": "1_qr3_2026W31_1B_0472_2.fits",
+    "bytes": 10221120,
+    "sha256": "e28b6e802824df3f1021afb9f1926fbc1b3a234e66cba7a9c55a97954fb43f2f"
+  },
+  {
+    "d": 1,
+    "release": "qr3",
+    "obs_id": "2026W31_1B_0570_1",
+    "mjd": 61250.952174,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_1B/l2b-v27-2026-224/1/level2_2026W31_1B_0570_1D1_spx_l2b-v27-2026-224.fits",
+    "file": "1_qr3_2026W31_1B_0570_1.fits",
+    "bytes": 10232640,
+    "sha256": "b341937de06c8547bb565c578acb59b6f589872a2b180fab55dc6840662fb021"
+  },
+  {
+    "d": 1,
+    "release": "qr3",
+    "obs_id": "2026W31_1B_0570_3",
+    "mjd": 61250.955158,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_1B/l2b-v27-2026-224/1/level2_2026W31_1B_0570_3D1_spx_l2b-v27-2026-224.fits",
+    "file": "1_qr3_2026W31_1B_0570_3.fits",
+    "bytes": 10221120,
+    "sha256": "7c94dbc3ad670a73f8b87efbe4617779969f2f2c8cced186cba4449472164e88"
+  },
+  {
+    "d": 1,
+    "release": "qr3",
+    "obs_id": "2026W31_1B_0678_1",
+    "mjd": 61251.491695,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_1B/l2b-v27-2026-224/1/level2_2026W31_1B_0678_1D1_spx_l2b-v27-2026-224.fits",
+    "file": "1_qr3_2026W31_1B_0678_1.fits",
+    "bytes": 10221120,
+    "sha256": "db44215ebe28f014d26e7a66af6c49492cb315bbc4b2cecc44dc8aae407f7430"
+  },
+  {
+    "d": 1,
+    "release": "qr3",
+    "obs_id": "2026W31_1B_0678_3",
+    "mjd": 61251.494679,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_1B/l2b-v27-2026-224/1/level2_2026W31_1B_0678_3D1_spx_l2b-v27-2026-224.fits",
+    "file": "1_qr3_2026W31_1B_0678_3.fits",
+    "bytes": 9299520,
+    "sha256": "f60c53ff876204e0347234869a787f0ed3d006e06aaa91c3076688c93578dba7"
+  },
+  {
+    "d": 1,
+    "release": "qr3",
+    "obs_id": "2026W31_2A_0023_3",
+    "mjd": 61251.633388,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_2A/l2b-v27-2026-224/1/level2_2026W31_2A_0023_3D1_spx_l2b-v27-2026-224.fits",
+    "file": "1_qr3_2026W31_2A_0023_3.fits",
+    "bytes": 6315840,
+    "sha256": "c97b0634c96e2e1c3c2493c25a2044d3f7d73ac16cb9546a4e7d9d7b9a23442b"
+  },
+  {
+    "d": 1,
+    "release": "qr3",
+    "obs_id": "2026W31_2A_0334_1",
+    "mjd": 61253.327222,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_2A/l2b-v27-2026-224/1/level2_2026W31_2A_0334_1D1_spx_l2b-v27-2026-224.fits",
+    "file": "1_qr3_2026W31_2A_0334_1.fits",
+    "bytes": 7848000,
+    "sha256": "734b832170e62e1a38b8d43d9e086fe1715bf124c58a4a10f42f8b9ea7b7ca8a"
+  },
+  {
+    "d": 2,
+    "release": "qr3",
+    "obs_id": "2026W31_2A_0399_2",
+    "mjd": 61253.668824,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_2A/l2b-v27-2026-224/2/level2_2026W31_2A_0399_2D2_spx_l2b-v27-2026-224.fits",
+    "file": "2_qr3_2026W31_2A_0399_2.fits",
+    "bytes": 10244160,
+    "sha256": "814f3eb52838a1c04981ecbe7c78a9222938d6ed2fe793a3041eeb345845c9cf"
+  },
+  {
+    "d": 2,
+    "release": "qr3",
+    "obs_id": "2026W31_2A_0399_4",
+    "mjd": 61253.671808,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_2A/l2b-v27-2026-224/2/level2_2026W31_2A_0399_4D2_spx_l2b-v27-2026-224.fits",
+    "file": "2_qr3_2026W31_2A_0399_4.fits",
+    "bytes": 10244160,
+    "sha256": "a17c3078433cbd057f5412a492c8125383905a25457d0f719595152abf7492a4"
+  },
+  {
+    "d": 2,
+    "release": "qr3",
+    "obs_id": "2026W31_2A_0410_2",
+    "mjd": 61253.734146,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_2A/l2b-v27-2026-224/2/level2_2026W31_2A_0410_2D2_spx_l2b-v27-2026-224.fits",
+    "file": "2_qr3_2026W31_2A_0410_2.fits",
+    "bytes": 10244160,
+    "sha256": "efc44991526b276e10c384a1dccc8b980be86d399dc4a863effc184e760bd642"
+  },
+  {
+    "d": 2,
+    "release": "qr3",
+    "obs_id": "2026W31_2A_0410_4",
+    "mjd": 61253.73713,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_2A/l2b-v27-2026-224/2/level2_2026W31_2A_0410_4D2_spx_l2b-v27-2026-224.fits",
+    "file": "2_qr3_2026W31_2A_0410_4.fits",
+    "bytes": 10244160,
+    "sha256": "3a956a0b5b6fbc8d731afce42f4aa326a2681e4735b7ddf4686054a5a2a22fa0"
+  },
+  {
+    "d": 2,
+    "release": "qr3",
+    "obs_id": "2026W31_2A_0557_2",
+    "mjd": 61254.481037,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_2A/l2b-v27-2026-224/2/level2_2026W31_2A_0557_2D2_spx_l2b-v27-2026-224.fits",
+    "file": "2_qr3_2026W31_2A_0557_2.fits",
+    "bytes": 10244160,
+    "sha256": "5938c3d23d1073563a5a89097ba87a7c8a6dd8f7e02df5679b1d67e8adda0c3d"
+  },
+  {
+    "d": 2,
+    "release": "qr3",
+    "obs_id": "2026W31_2A_0557_4",
+    "mjd": 61254.484022,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W31_2A/l2b-v27-2026-224/2/level2_2026W31_2A_0557_4D2_spx_l2b-v27-2026-224.fits",
+    "file": "2_qr3_2026W31_2A_0557_4.fits",
+    "bytes": 10255680,
+    "sha256": "314460b3d2b9dd5ebc69274a11d884a8f01e1cb4c0715c89e9cac5b7b9e57444"
+  },
+  {
+    "d": 2,
+    "release": "qr3",
+    "obs_id": "2026W32_1A_0105_1",
+    "mjd": 61255.498293,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W32_1A/l2b-v27-2026-223/2/level2_2026W32_1A_0105_1D2_spx_l2b-v27-2026-223.fits",
+    "file": "2_qr3_2026W32_1A_0105_1.fits",
+    "bytes": 8965440,
+    "sha256": "03c537a8d17025148ec135ae635a25f22833e9b8c0061d9c0d76656bf2d0a212"
+  },
+  {
+    "d": 2,
+    "release": "qr3",
+    "obs_id": "2026W32_1A_0105_3",
+    "mjd": 61255.501278,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W32_1A/l2b-v27-2026-223/2/level2_2026W32_1A_0105_3D2_spx_l2b-v27-2026-223.fits",
+    "file": "2_qr3_2026W32_1A_0105_3.fits",
+    "bytes": 10244160,
+    "sha256": "0d64fe0e11360d6d79514bb30566ff45036702bdd607fc130b3466334fedc00e"
+  },
+  {
+    "d": 2,
+    "release": "qr3",
+    "obs_id": "2026W32_1A_0131_2",
+    "mjd": 61255.637499,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W32_1A/l2b-v27-2026-223/2/level2_2026W32_1A_0131_2D2_spx_l2b-v27-2026-223.fits",
+    "file": "2_qr3_2026W32_1A_0131_2.fits",
+    "bytes": 8055360,
+    "sha256": "6bbb4fc2919c2bd26dc94a31f59abd8d1c85feb74fafd62897f2d0aba071de9c"
+  },
+  {
+    "d": 1,
+    "release": "qr3",
+    "obs_id": "2026W36_2A_0314_1",
+    "mjd": 61287.675395,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W36_2A/l2b-v27-2026-254/1/level2_2026W36_2A_0314_1D1_spx_l2b-v27-2026-254.fits",
+    "file": "1_qr3_2026W36_2A_0314_1.fits",
+    "bytes": 10209600,
+    "sha256": "26747f84f52d725d08cb9065fd9ae1ffa669e638393662e7a5415209c2d2d26d"
+  },
+  {
+    "d": 2,
+    "release": "qr3",
+    "obs_id": "2026W36_2A_0338_1",
+    "mjd": 61287.744181,
+    "url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W36_2A/l2b-v27-2026-254/2/level2_2026W36_2A_0338_1D2_spx_l2b-v27-2026-254.fits",
+    "file": "2_qr3_2026W36_2A_0338_1.fits",
+    "bytes": 10244160,
+    "sha256": "bcb6bae9e7269c6b3d83ea4ce7f3ba8d363db856373ce0b5d07984abe080e702"
+  }
+]

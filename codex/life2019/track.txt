@@ -1,0 +1,20 @@
+R 10 baseline and omit range, before, after mmag 9.5 9.0 10.0 11.0 7.5
+V 10 baseline and omit range, before, after mmag 16.0 16.0 16.0 14.0 17.0
+PDCSAP_FLUX slope False drift 0.0 sham, planted, reversed per 4096 44 4096 0 at least observed 0
+PDCSAP_FLUX slope False drift 0.01 sham, planted, reversed per 4096 50 781 0 at least observed 935
+scales {2458718: -0.359, 2458727: -0.161, 2458730: 0.537, 2458735: 0.437, 2458738: -0.928, 2458744: -0.521} off nights >= observed 0
+PDCSAP_FLUX slope True drift 0.0 sham, planted, reversed per 4096 39 3425 0 at least observed 166
+PDCSAP_FLUX slope True drift 0.01 sham, planted, reversed per 4096 34 166 7 at least observed 1557
+scales {2458718: 1.79, 2458727: -2.619, 2458730: 0.519, 2458735: 2.215, 2458738: -3.25, 2458744: -1.069} off nights >= observed 2
+SAP_FLUX slope False drift 0.0 sham, planted, reversed per 4096 60 4096 0 at least observed 0
+SAP_FLUX slope False drift 0.01 sham, planted, reversed per 4096 43 661 0 at least observed 945
+scales {2458718: -0.448, 2458727: -0.044, 2458730: 0.633, 2458735: 1.937, 2458738: -0.92, 2458744: -0.517} off nights >= observed 1
+SAP_FLUX slope True drift 0.0 sham, planted, reversed per 4096 34 3263 0 at least observed 10
+SAP_FLUX slope True drift 0.01 sham, planted, reversed per 4096 47 126 13 at least observed 1390
+scales {2458718: 1.027, 2458727: -1.944, 2458730: 0.824, 2458735: 22.941, 2458738: -2.513, 2458744: 0.391} off nights >= observed 2
+trapezoid slope False drift 0.0 sham, planted, reversed per 4096 31 4096 0 at least observed 0
+trapezoid slope False drift 0.01 sham, planted, reversed per 4096 56 849 0 at least observed 903
+scales {2458718: -0.32, 2458727: 0.082, 2458730: 0.505, 2458735: 1.173, 2458738: -0.665, 2458744: -0.478} off nights >= observed 1
+trapezoid slope True drift 0.0 sham, planted, reversed per 4096 47 3877 0 at least observed 73
+trapezoid slope True drift 0.01 sham, planted, reversed per 4096 48 112 15 at least observed 1728
+scales {2458718: 1.932, 2458727: -9.836, 2458730: 0.539, 2458735: 5.243, 2458738: -17.621, 2458744: -20.052} off nights >= observed 2

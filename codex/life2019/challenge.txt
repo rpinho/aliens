@@ -1,0 +1,9 @@
+UTC equiv.nights 3 score 2.3107 expect 4.7079 scale 0.4908
+fresh injections and shams 8120 87 0
+noon equiv.nights 2 score 4.6709 expect 9.0394 scale 0.5167
+fresh injections and shams 8192 73 0
+one_obs equiv.nights 2 score 4.6709 expect 9.0394 scale 0.5167
+fresh injections and shams 8192 73 0
+CIVA_R 48 median mmag vs expected 9.0 9.48 hours 3.78 10.38
+CIVA_V 49 median mmag vs expected 15.0 9.48 hours 3.66 10.45
+UJHA_V 1 median mmag vs expected 6.0 0.47 hours -10.33 -10.33

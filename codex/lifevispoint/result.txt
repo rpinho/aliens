@@ -1,0 +1,23 @@
+calSelector reference flux cross-check 12.15258 4.26994 10.00419
+dbo.raw all UT2/VISIR, ist.visir, matched four OBs all dates, program 109 96 438 167
+science 56 nominal pixel scale 0.0453 confirmed True
+associations Counter({'IM_OBS_CHO_NOD_JIT': 56, 'IM_CAL_PHOT': 6, 'IMG_STD_CATALOG': 1, 'ASSOCIATION_TREE': 1})
+positive-control MoveToPixel acquisitions 38
+zero images in listed archive searches with ACQUISITION category
+block 0 guide distance arcsec 304.69 guide delta tangent [-0.0346 -0.0137] command-axis center [0.0156 0.0129]
+standard minus corrected pointing [-0.038  -0.0062] difference Gaia-command [-0.0535 -0.0191]
+block 1 guide distance arcsec 366.0 guide delta tangent [ 0.2405 -0.0266] command-axis center [ 0.2533 -0.0425]
+standard minus corrected pointing [ 0.2835 -0.0095] difference Gaia-command [0.0302 0.033 ]
+block 2 guide distance arcsec 384.79 guide delta tangent [ 0.4614 -0.2092] command-axis center [-0.0106  0.0058]
+standard minus corrected pointing [-0.0065  0.0091] difference Gaia-command [0.0041 0.0033]
+block 3 guide distance arcsec 116.94 guide delta tangent [-0.005   0.0129] command-axis center [ 0.2286 -0.0239]
+holdout errors (arcsec) and RMS
+fixed [0.7609 0.9248 1.6486] 1.1765
+guide [0.6167 0.9753 1.4435] 1.067
+command [0.8287 0.7043 1.5287] 1.0832
+gaia command [0.9084 0.6377 1.5409] 1.0964
+guide + command [0.6325 0.7664 1.347 ] 0.9664
+guide + Gaia [0.7012 0.6986 1.3561] 0.9693
+wrong guide sign [1.2156 0.5841 1.7994] 1.2983
+six guide assignments rms [0.9693 1.0921 0.993  1.3276 1.1115 1.3263]
+synthetic anchored success 3000 wrong sign false accept 0 of 3000

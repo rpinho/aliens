@@ -1,0 +1,19 @@
+-1 m margin 1.368 0.623
+-1 sha margin 1.868 1.123
+1 m margin 1.954 0.037
+1 sha margin 1.454 1.537
+DFS_Cousins R 2026-10-07 18 2461321.343302 [-0.009     0.008154  0.002409]
+DFS_Johnson B 2026-10-07 18 2461321.342702 [0.0225   0.018533 0.005475]
+DFS_Johnson V 2026-10-07 18 2461321.342202 [-0.007     0.009637  0.002847]
+SJMJ_Cousins R 2026-10-08 11 2461321.606892 [0.01     0.013343 0.00529 ]
+SJMJ_Johnson B 2026-10-08 11 2461321.606892 [0.003    0.020756 0.007844]
+SJMJ_Johnson V 2026-10-08 11 2461321.606892 [0.006    0.008896 0.003362]
+2 0.004 0 scores min/max, threshold, strength, sensitivity min mean max [0.0476 0.7961 2.5482 1.2529 2.0597 0.098  0.1655 0.3169] null detections, sign >= peak 80 4186
+2 0.004 -0.004 scores min/max, threshold, strength, sensitivity min mean max [0.0349 0.7961 2.5515 1.2846 2.0863 0.1022 0.1679 0.3258] null detections, sign >= peak 80 4186
+2 0.004 0.004 scores min/max, threshold, strength, sensitivity min mean max [0.0606 0.7961 2.547  1.2213 2.0333 0.0928 0.1625 0.3088] null detections, sign >= peak 81 4186
+2 0.008 0 scores min/max, threshold, strength, sensitivity min mean max [0.0845 0.6162 2.5524 0.9698 1.5442 0.0565 0.0878 0.1558] null detections, sign >= peak 85 4186
+2 0.008 -0.004 scores min/max, threshold, strength, sensitivity min mean max [0.075  0.6162 2.5524 0.9943 1.563  0.0596 0.0893 0.162 ] null detections, sign >= peak 86 4186
+2 0.008 0.004 scores min/max, threshold, strength, sensitivity min mean max [0.0942 0.6162 2.5522 0.9453 1.5256 0.0537 0.0864 0.1503] null detections, sign >= peak 84 4186
+SJMJ covered 241
+1 0.004 0 scores min/max, threshold, strength, sensitivity min mean max [0.7961 0.7961 2.2691 1.2529 1.4179 0.1573 0.2005 0.2024] null detections, sign >= peak 110 4025
+DFS covered 147

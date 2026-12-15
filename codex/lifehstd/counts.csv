@@ -1,0 +1,3 @@
+site,observed,complete,color,snr,motion,unique,isolation,psc,wise,usable,shifted,psc_bad,wise_bad,both_bad
+outer,2717,424,424,243,243,242,227,226,213,213,16384,7,9,7
+local,315,58,48,25,25,25,24,24,22,22,16384,11,15,9

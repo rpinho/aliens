@@ -1,0 +1,4 @@
+metric,n,depth,rank,n_negative
+average,16,0.015466500000,3,8
+minimum,16,0.011586000000,2,12
+difference,16,-0.003880500000,11,8

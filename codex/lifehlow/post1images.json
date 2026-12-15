@@ -1,0 +1,110 @@
+[
+  {
+    "file": "12370a133-w1-int-1b.fits",
+    "b": 1,
+    "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/postcryo/images/2band_p1bm_frm/0a/12370a/133/12370a133-w1-int-1b.fits",
+    "date": "2011-01",
+    "mjd": 55588.68996583,
+    "moon": 163.618,
+    "sha": "073009a5907eb2e7deff0672257b8b8ea2c82c0bcb613406781dd017b7b9a487"
+  },
+  {
+    "file": "12370a134-w1-int-1b.fits",
+    "b": 1,
+    "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/postcryo/images/2band_p1bm_frm/0a/12370a/134/12370a134-w1-int-1b.fits",
+    "date": "2011-01",
+    "mjd": 55588.69009319,
+    "moon": 164.183,
+    "sha": "ea2ca50bc86a3389c0dd4f9813d3acb8eecbfda76009b051c61f8c1ca67ac7eb"
+  },
+  {
+    "file": "12374a134-w1-int-1b.fits",
+    "b": 1,
+    "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/postcryo/images/2band_p1bm_frm/4a/12374a/134/12374a134-w1-int-1b.fits",
+    "date": "2011-01",
+    "mjd": 55588.82227014,
+    "moon": 162.993,
+    "sha": "ee9ee87315ed3dbf2f08bc2b64bf6df681c9981eecfe89c339f0d8f8eaa93ebc"
+  },
+  {
+    "file": "12378a134-w1-int-1b.fits",
+    "b": 1,
+    "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/postcryo/images/2band_p1bm_frm/8a/12378a/134/12378a134-w1-int-1b.fits",
+    "date": "2011-01",
+    "mjd": 55588.9545744,
+    "moon": 162.23,
+    "sha": "808af8b889e2308275fe5594e982a0184afa13a4f5aaab6b5c310a74e792ac97"
+  },
+  {
+    "file": "12382a133-w1-int-1b.fits",
+    "b": 1,
+    "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/postcryo/images/2band_p1bm_frm/2a/12382a/133/12382a133-w1-int-1b.fits",
+    "date": "2011-01",
+    "mjd": 55589.08675134,
+    "moon": 160.894,
+    "sha": "8f4e70c310bf706fadf167a68edb9f58cfab78e12a47db8e5f4772ec859d53b4"
+  },
+  {
+    "file": "12385a110-w1-int-1b.fits",
+    "b": 1,
+    "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/postcryo/images/2band_p1bm_frm/5a/12385a/110/12385a110-w1-int-1b.fits",
+    "date": "2011-01",
+    "mjd": 55589.15296715,
+    "moon": 160.334,
+    "sha": "b6441f33dc4aabf6b4e6a302c872adaa2992137a120960d7f72f2771076b9636"
+  },
+  {
+    "file": "12386a134-w1-int-1b.fits",
+    "b": 1,
+    "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/postcryo/images/2band_p1bm_frm/6a/12386a/134/12386a134-w1-int-1b.fits",
+    "date": "2011-01",
+    "mjd": 55589.2190556,
+    "moon": 159.965,
+    "sha": "5df0b98bed86993f0587a46c14e9f6736daf881fa56b1fc75f3eb202c106ffce"
+  },
+  {
+    "file": "12389a109-w1-int-1b.fits",
+    "b": 1,
+    "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/postcryo/images/2band_p1bm_frm/9a/12389a/109/12389a109-w1-int-1b.fits",
+    "date": "2011-01",
+    "mjd": 55589.2851441,
+    "moon": 158.918,
+    "sha": "10c7fe72c603671d1b782ec9e90de9f0f43f6abe392a678727f58b9f2ff503e5"
+  },
+  {
+    "file": "12390a134-w1-int-1b.fits",
+    "b": 1,
+    "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/postcryo/images/2band_p1bm_frm/0a/12390a/134/12390a134-w1-int-1b.fits",
+    "date": "2011-01",
+    "mjd": 55589.35135991,
+    "moon": 158.959,
+    "sha": "e940f6bc7386575349b279e9a42036708fb31fd36d4e86d351a68299b4ccec36"
+  },
+  {
+    "file": "12393a110-w1-int-1b.fits",
+    "b": 1,
+    "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/postcryo/images/2band_p1bm_frm/3a/12393a/110/12393a110-w1-int-1b.fits",
+    "date": "2011-01",
+    "mjd": 55589.41744836,
+    "moon": 157.877,
+    "sha": "b909d236bd45ac3a26ad925d80201d70799712646666ee39f107df03ec01b633"
+  },
+  {
+    "file": "12397a110-w1-int-1b.fits",
+    "b": 1,
+    "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/postcryo/images/2band_p1bm_frm/7a/12397a/110/12397a110-w1-int-1b.fits",
+    "date": "2011-01",
+    "mjd": 55589.54975262,
+    "moon": 156.76,
+    "sha": "b45e13c2e5b24aba8cca3264997ac998e9bc8f3513e4d7c8ce59c540b15443c5"
+  },
+  {
+    "file": "12401a110-w1-int-1b.fits",
+    "b": 1,
+    "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/postcryo/images/2band_p1bm_frm/1a/12401a/110/12401a110-w1-int-1b.fits",
+    "date": "2011-01",
+    "mjd": 55589.68192951,
+    "moon": 155.269,
+    "sha": "e743f72ce1c40daa28eaab7e4c7c2fbc4cf67ab7b223c5a53e72d993ae1db0be"
+  }
+]

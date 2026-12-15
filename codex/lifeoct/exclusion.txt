@@ -1,0 +1,12 @@
+dates and row counts passed 18
+analytic recovery avg,max 0.04885 0.157
+raw recovery 421 8192 strong using >1 expected score 5800 5800
+pointwise error for 0.95 0.04947
+pointwise error for 0.99 0.01007
+base 95 and 99 95 32 largest shortfall 3.091 global 99% 3.2061
+double 95 and 99 58 0 largest shortfall 2.2169 global 99% 3.199
+omitDFS 95 and 99 59 0 largest shortfall 2.3016 global 99% 3.1208
+omitDUBF 95 and 99 65 32 largest shortfall 3.091 global 99% 3.2242
+omitFJQ 95 and 99 69 32 largest shortfall 3.091 global 99% 3.0646
+omitSJMJ 95 and 99 69 32 largest shortfall 3.091 global 99% 3.1516
+95 survive all checks 0

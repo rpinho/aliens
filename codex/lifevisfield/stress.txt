@@ -1,0 +1,15 @@
+groups 2 family count 1 of 4
+groups 3 family count 1 of 8
+groups 4 family count 1 of 16
+groups 5 family count 1 of 32
+groups 7 family count 1 of 128
+groups 14 family count 1 of 16384
+linear-ap mJy [16.4852 -0.0686  4.3205 -1.5009] max count [    2 16384 15495 16384]
+chronological aperture early/late linear mJy [[17.4514 -1.5858  6.2789  0.692 ]
+ [15.5189  1.4487  2.3621 -3.6939]]
+aperture null thresholds [ 5.4727  9.2496 11.936 ]
+linear aperture sensitivity to beam center offsets
+3 0 [16.56  -0.224  4.703 -1.39 ]
+-3 0 [16.438  0.051  4.221 -1.472]
+0 3 [16.477  0.847  4.446 -0.971]
+0 -3 [16.22   0.498  4.624 -1.801]

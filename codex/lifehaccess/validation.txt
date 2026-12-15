@@ -1,0 +1,11 @@
+nirc2 0; positive-control rows 20
+nirc 0; positive-control rows 20
+lws 0; positive-control rows 20
+mosfire 0; positive-control rows 20
+siaIR 0; positive-control rows 15
+sia 0; positive-control rows 15
+vsa 0; positive-control rows 5
+MAST 206 observations, collections ['GALEX', 'HLSP', 'PS1', 'SDSS', 'TESS']
+ESO science rows 68 VISIR B10.7 public 56
+VISIR FITS 3 extensions; 1024 x 512
+4096 band injections and 8192 synthetic rejections. No instrument completeness assumed.

@@ -1,0 +1,2 @@
+all sign assignments 1024 at least as high 602
+night permutation >= peak 5041 of 8192

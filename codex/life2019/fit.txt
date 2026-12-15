@@ -1,0 +1,19 @@
+all rows 652 unique 652
+group CIVA_R in 48 control dates 13
+group CIVA_V in 49 control dates 13
+group TRE_B in 1 control dates 0
+group TRE_I in 1 control dates 0
+group TRE_V in 1 control dates 0
+group UJHA_V in 1 control dates 10
+n 98 nights 3 CIVA UJHA scale, score, expected, recovered and FP 0.4908 2.3107 4.7079 0.9928 0.009
+swap >= observed 3095
+n 98 nights 3 CIVA UJHA scale, score, expected, recovered and FP 0.2266 0.9341 4.1231 0.9651 0.01
+swap >= observed 3095
+n 98 nights 3 CIVA UJHA scale, score, expected, recovered and FP 1.0197 3.7782 3.7051 0.9204 0.0111
+swap >= observed 1039
+omit CIVA
+n 1 nights 1 UJHA scale, score, expected, recovered and FP 12.7649 0.5728 0.0449 0.0082 0.0071
+swap >= observed 4171
+omit UJHA
+n 97 nights 2 CIVA scale, score, expected, recovered and FP 0.4897 2.3053 4.7077 0.9915 0.01
+swap >= observed 4068
