@@ -13,7 +13,7 @@ Excluded from this bundle (SHA256 of the original file given so it can be matche
 
 * `masks.npz` (40,575 bytes): second binary array (one .npz/.npy per study). SHA256 fe7badab114ced7596ae6e9a1a4894f36e214b2f21967b616d2a1b8656de54ee
 
-Checksum lists edited: the lines for the excluded files above were removed from `SHA256SUMS`; all other lines are unchanged.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 No absolute local paths or personal details were found in the staged files; no text was scrubbed. Codex's findings and wording are unchanged.
 

@@ -19,7 +19,7 @@ Excluded from this bundle (SHA256 of the original file given so it can be matche
 
 * `window.npz` (15,800,955 bytes): binary array over 5 MB. SHA256 6da43ae80b68cce189f08057070c1af339a7727333e969c727469400e85b9fd9
 
-Checksum lists edited: the lines for the excluded files above were removed from `SHA256SUMS`; all other lines are unchanged.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Amendment 1 not applied: the headline rests on `window.npz` (15,800,955 bytes), over the 5 MB limit.
 

@@ -31,6 +31,6 @@ Seen by the referee but not in this repository (over 2 MB; they are in Zenodo ve
 * `allwise.csv` (2912178 bytes) sha256 3e419c92b68f15c7d439685c654529ee4b11d30aff629b25e04bc26df8a32c5a
 * `stamps.npz` (4443237 bytes) sha256 ccdb38e8f4a23bd93bfe979e6d9b6d73b9a211416ab27b096b570b1f393031bf
 
-`SHA256SUMS`: 8 lines removed for files not published here, 0 lines updated for files changed by the path scrub.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-15. Not peer reviewed.

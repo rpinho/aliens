@@ -17,7 +17,7 @@
 | `ensemble.npz` | 11810478 | `809acf1cc07860e7e3ad7b99c8feb71f4bc363ca54f2672c3a9ae563533595d0` | array file; only one .npz/.npy per study is staged |
 | `pixels.npz` | 2293219 | `f47865c5d35868132a8f153920cd8afed94c0bf372ad5ea44819c3e75aaf2989` | array file; only one .npz/.npy per study is staged |
 
-SHA256SUMS: lines for excluded files were removed (their hashes are in the table above).
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Scrub: no local paths, hostnames or personal details were found, so no file text was changed.
 

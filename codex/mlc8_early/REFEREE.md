@@ -16,7 +16,7 @@ Excluded from this bundle (SHA256 of the original file given so it can be matche
 
 * `early.npz` (5,265,071 bytes): binary array over 5 MB. SHA256 531ec09d701d39ef70883c2adea593d287b8ce142b24009da90761a231c21a3a
 
-Checksum lists edited: the lines for the excluded files above were removed from `SHA256SUMS`; all other lines are unchanged.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Amendment 1 not applied: the headline rests on `early.npz` (5,265,071 bytes), just over the 5 MB limit.
 

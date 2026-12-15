@@ -13,7 +13,7 @@ Excluded from this bundle (SHA256 of the original file given so it can be matche
 
 * `quality.npz` (910 bytes): second binary array (one .npz/.npy per study). SHA256 bd09dce64f61e4fc52a42e69af453f3d98e813b69f346d727dceff07675e0938
 
-Checksum lists edited: the lines for the excluded files above were removed from `SHA256SUMS`; all other lines are unchanged.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Amendment 1 (2026-12-15): the first referee pass gave FAIL because `blank.npz` (3,572,521 bytes, SHA256 633e577c4111534dbb427e130157a35cd5684da21155ad210f4c1ad471c8821c), which backs the injection-power headline, had been left out under the one-array rule. It was restaged, its SHA256SUMS line restored, and the study refereed again once; the verdict above is from that rerun. First-pass verdict: FAIL (headline detection power not regenerable without blank.npz).
 

@@ -41,6 +41,6 @@ Seen by the referee but not in this repository (over 2 MB; they are in Zenodo ve
 * `motioncheck/field2.npz` (17406471 bytes) sha256 b47d20291049dbc85375ebfa0277b97eb46a2ad77de778508bd2d0ada0af03c3
 * `motioncheck/object2.npz` (2196535 bytes) sha256 c44dbce3a29b19427b6bcaab1d67de5878e0b938fe9b583685fe5d09ec60db17
 
-`SHA256SUMS`: 17 lines removed for files not published here, 0 lines updated for files changed by the path scrub.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-15. Not peer reviewed.

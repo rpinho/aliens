@@ -39,7 +39,7 @@ Excluded from this bundle (SHA256 of the original file given so it can be matche
 * `cache/72353.json` (4,242 bytes): cache/vendored folder. SHA256 358fb37bca7b0c155daca14ca6824a255764965762e209bea761b2a752c48b02
 * `cache/72353.npy` (1,048,704 bytes): cache/vendored folder. SHA256 cf9cdb22caaeff6f4d5c196ee490186a8d25b8711e619c92b4ec0f2b49d527cb
 
-Checksum lists edited: the lines for the excluded files above were removed from `SHA256SUMS`; all other lines are unchanged.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 `src/SHA` also listed the excluded `cache/` files; those 12 lines were removed too. Its remaining lines (deliver/times.json, deliver/interim.json) are checked from the study root by `src/verify.sh ..`.
 

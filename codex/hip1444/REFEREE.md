@@ -17,7 +17,7 @@ Excluded (not published):
 |---|---|---|---|
 | window.npz | 15819992 | 3b41a670801c6617ffedff428dda1925ce03632088e626442acc9694474758ac | npz/npy beyond the one allowed per study (rule: one array file up to 5 MB) |
 
-SHA256SUMS: the lines for the excluded files above were removed so `shasum -c SHA256SUMS` passes on what is published.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 ## Amendment 3 (combined re-run)
 

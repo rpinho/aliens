@@ -14,7 +14,7 @@ Excluded from this bundle (SHA256 of the original file given so it can be matche
 * `loo.npz` (5,517 bytes): second binary array (one .npz/.npy per study). SHA256 10aa7c5345ead37acce65cde70328adf7687f8279bca6b10020893d2bbe17015
 * `sensitivity.csv` (1,776,545 bytes): over 500 KB. SHA256 ce7f14cf2f56da8707261dd34835cd4517cf84ccb6beea47919710baff8c1ed1
 
-Checksum lists edited: the lines for the excluded files above were removed from `SHA256SUMS`; all other lines are unchanged.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 No absolute local paths or personal details were found in the staged files; no text was scrubbed. Codex's findings and wording are unchanged.
 

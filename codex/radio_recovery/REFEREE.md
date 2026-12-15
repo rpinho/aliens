@@ -15,7 +15,7 @@
 
 - `windows.npz` (11,081,449 bytes, SHA256 `9303cd04a13d9d20ab09112dc2ab211178f73e933dadd4750b62e3a7e90122ac`): binary array over the 5 MB limit (cutouts of public Breakthrough Listen archive data).
 
-SHA256SUMS edited by the stager: removed line for excluded windows.npz. The original hashes are listed above.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.npz. The original hashes are listed above.
 
 No text was scrubbed: the staged files carried no local paths or personal details. All source files kept Codex's wording unchanged.
 

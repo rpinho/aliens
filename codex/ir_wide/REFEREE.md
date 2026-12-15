@@ -18,7 +18,7 @@
 |---|---:|---|---|
 | `vega.fits` | 288000 | `60aebf5c193223f69061cd176d6309730c3210051fffad0dd6ad44475199ceaa` | raw/archive data (.fits) |
 
-SHA256SUMS: lines for excluded files were removed (their hashes are in the table above).
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Scrub: no local paths, hostnames or personal details were found, so no file text was changed.
 

@@ -16,7 +16,7 @@ Excluded from this bundle (SHA256 of the original file given so it can be matche
 
 * `companion.npz` (1,317,435 bytes): second binary array (one .npz/.npy per study). SHA256 5c17c0f2bc0fb6e29fc62be6d0b1af5121918a564f45f5bd848cffc884e03d2d
 
-Checksum lists edited: the lines for the excluded files above were removed from `LATE_SHA256SUMS`; all other lines are unchanged.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Amendment 1 not applied: the late-scan headline needs `../mlc8_curve/late.npz` (5,267,706 bytes), just over the 5 MB limit, and that file belongs to another study.
 

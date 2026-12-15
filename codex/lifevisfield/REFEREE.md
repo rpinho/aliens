@@ -34,6 +34,6 @@ Seen by the referee but not in this repository (over 2 MB; they are in Zenodo ve
 
 * `m.cache.npy` (5493840 bytes) sha256 94e6c704c71cdc371f47bcb8dfcd55d51d335162a8aefd99c754b4bb3e5d6ee4
 
-`SHA256SUMS`: 1 lines removed for files not published here, 0 lines updated for files changed by the path scrub.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-15. Not peer reviewed.

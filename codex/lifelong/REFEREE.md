@@ -41,7 +41,7 @@ Excluded from this bundle (SHA256 of the original file given so it can be matche
   * `headers/returned_31ad6806.hdr` f2785901dc7716debe09a64d998ad1645e3d42ae7daeb2aceb1b4e87f61518dd
   * `headers/returned_c58169ec.hdr` 1782e22b7264adb900fa51c0f59080d03bc556ff16943ba27f6d6a4df5f50e23
 
-Checksum lists edited: the lines for the excluded files above were removed from `SHA256SUMS`; all other lines are unchanged.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 No absolute local paths or personal details were found in the staged files; no text was scrubbed. Codex's findings and wording are unchanged.
 

@@ -35,7 +35,7 @@ It stays a FAIL: the remaining missing inputs are FITS reference/archive files (
 | `tess15.fits` | 1906560 | `f80cc148ebaffccf30e0b9e23121eb363357b95248b2f8154695864c88eb4479` | raw/archive data (.fits) |
 | `tests.csv` | 930371 | `9c7804df818244f70b4bbfaacb621044da7635e58c93f512624dd4a82e114058` | over 500 KB |
 
-SHA256SUMS: lines for excluded files were removed (their hashes are in the table above).
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Scrub: no local paths, hostnames or personal details were found, so no file text was changed.
 

@@ -20,7 +20,7 @@ The referee's room had no astropy, so these scripts stopped at import. Each one 
 - `.gitignore` (7 bytes, SHA256 `a7d8bdcefba82a95ebc021d87c629fdea21f13af953bf01e28b7cf8b0eeceb41`): housekeeping file.
 - `band.npz` (5,786,651 bytes, SHA256 `f60acead57a6a7a5c9d1e162412432a40d8637982c9c1612b37f9d2792b00182`): binary array over the 5 MB limit (cutouts of public Breakthrough Listen archive data).
 
-SHA256SUMS edited by the stager: removed line for excluded band.npz. The original hashes are listed above.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.npz. The original hashes are listed above.
 
 No text was scrubbed: the staged files carried no local paths or personal details. All source files kept Codex's wording unchanged.
 

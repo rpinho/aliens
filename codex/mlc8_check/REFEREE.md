@@ -14,7 +14,7 @@
 
 Nothing was excluded.
 
-Checksum lists edited: the lines for the excluded files above were removed from `SHA`; all other lines are unchanged.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 `SHA` lists two files in Codex's working folder outside this bundle (`../../mlc8/deliver/times.json`, `../../mlc8/deliver/snippet.npz`); it is left unchanged.
 

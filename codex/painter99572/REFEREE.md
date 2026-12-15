@@ -19,7 +19,7 @@ The README says all six windows are included. They are in Codex's bundle as `win
 
 - `window.npz` (15,911,065 bytes, SHA256 `f4e27bbdacd720b1d57df66af6435bd2630bd0241426c97522cd16df91409e26`): binary array over the 5 MB limit (cutouts of public Breakthrough Listen archive data).
 
-SHA256SUMS edited by the stager: removed line for excluded window.npz. The original hashes are listed above.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.npz. The original hashes are listed above.
 
 No text was scrubbed: the staged files carried no local paths or personal details. All source files kept Codex's wording unchanged.
 

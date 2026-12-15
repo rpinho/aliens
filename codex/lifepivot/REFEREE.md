@@ -13,7 +13,7 @@ Excluded from this bundle (SHA256 of the original file given so it can be matche
 
 * `field.png` (322,418 bytes): file type .png not staged (archive-data excerpt/image). SHA256 d7f572701e814ccf03d07ae1918cf7723d381dd944425346acb2df1977b1ae6a
 
-Checksum lists edited: the lines for the excluded files above were removed from `SHA256SUMS`; all other lines are unchanged.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 The README embeds `field.png`, a figure of VISTA archive images made by `chart.py`; the image is not in this bundle and the link will not render.
 

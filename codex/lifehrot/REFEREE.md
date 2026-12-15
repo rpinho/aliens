@@ -51,6 +51,6 @@ Seen by the referee but not in this repository (over 2 MB; they are in Zenodo ve
 
 * `inputs/tess.npz` (5122863 bytes) sha256 d8b336fd5b2cbc531a80f7e293f9566188bb904a0d227a352773adf5a55fd48f
 
-`SHA256SUMS`: 17 lines removed for files not published here, 0 lines updated for files changed by the path scrub.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-15. Not peer reviewed.

@@ -15,7 +15,7 @@
 - `controls41.npz` (1,469,775 bytes, SHA256 `04d38fb8c4562c6cc24ab3b481f59068ef3947a11efe926bca37bfb28c7ddf02`): second binary array: only one .npz/.npy per study is staged.
 - `controls43.npz` (1,469,470 bytes, SHA256 `74b5917a16228413c1bfc8e0cabac8568322419ff93228032a970c7752a07ef1`): second binary array: only one .npz/.npy per study is staged.
 
-SHA256SUMS edited by the stager: removed line for excluded controls39.npz; removed line for excluded controls41.npz; removed line for excluded controls43.npz. The original hashes are listed above.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.npz; removed line for excluded controls41.npz; removed line for excluded controls43.npz. The original hashes are listed above.
 
 No text was scrubbed: the staged files carried no local paths or personal details. All source files kept Codex's wording unchanged.
 

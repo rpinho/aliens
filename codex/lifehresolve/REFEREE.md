@@ -110,6 +110,6 @@ Left out of the staged copy the referee saw (sha256 where a file):
 - `queries/ukidss.url`: type excluded (.url) 117 1319b188d1a248435d87b307984fd528321e543bdc43919fc5165cdab7c2ccf7
 - `queries/vista.url`: type excluded (.url) 120 177aa56b4747ed22a152818e964ef75daf9b606898575617fe5476b5c708992b
 
-`SHA256SUMS`: 75 lines removed for files not published here, 0 lines updated for files changed by the path scrub.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-15. Not peer reviewed.

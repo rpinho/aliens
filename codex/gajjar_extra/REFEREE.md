@@ -23,7 +23,7 @@ Excluded (not published):
 |---|---|---|---|
 | panels.npz | 20916 | 1c4bd1230153c638a82f46430f3162ef3bb6713a87ded956ece8cfea26181eab | npz/npy beyond the one allowed per study (rule: one array file up to 5 MB) |
 
-SHA256SUMS: the lines for the excluded files above were removed so `shasum -c SHA256SUMS` passes on what is published.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 ## Amendment 3 (combined re-run)
 

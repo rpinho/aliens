@@ -17,7 +17,7 @@ Excluded (not published):
 |---|---|---|---|
 | hold_powers.npz | 1607871 | ab3232b9d87e9b665d1866965f36525ab7af688781e95c2371d4c5740e5f2998 | npz/npy beyond the one allowed per study (rule: one array file up to 5 MB) |
 
-SHA256SUMS: the lines for the excluded files above were removed so `shasum -c SHA256SUMS` passes on what is published.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 ## Amendment 3 (combined re-run)
 

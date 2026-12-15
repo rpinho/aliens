@@ -44,6 +44,6 @@ Seen by the referee but not in this repository (over 2 MB; they are in Zenodo ve
 * `field1.npz` (16253607 bytes) sha256 0e387c4bf85e3544a272d0d032e669d23d0298fbf7875c7bb370c1b5ecf81468
 * `field2.npz` (15703171 bytes) sha256 ba211db266a962fa479a19079f01b8888848c810fef37a1dd0ea794c005ff9b8
 
-`SHA256SUMS`: 7 lines removed for files not published here, 0 lines updated for files changed by the path scrub.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-15. Not peer reviewed.

@@ -25,6 +25,6 @@ Kept out for data terms (individual AAVSO measurements; Codex's README asks not 
 * `check1.csv` (42 bytes) sha256 b1c16cbfd16fe432f3940c47519554e9e54041473543da66cbdc1bfbe00e57d8
 * `photo.csv` (21586 bytes) sha256 711f7adfcdaccc3998bb7c526dd1539dd94a5c7046da7c4fa1df047940fd81e6
 
-`SHA256SUMS`: 6 lines removed for files not published here, 0 lines updated for files changed by the path scrub.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-15. Not peer reviewed.

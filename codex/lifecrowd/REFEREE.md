@@ -20,7 +20,7 @@
 | `positions.npz` | 626198 | `f506023aa43d01a10f70482660d4d3852b71b58ab7c1481468ec6e3a2fa01c7b` | array file; only one .npz/.npy per study is staged |
 | `tpf.npz` | 1348204 | `6617f635462f41c9a4272a5b8cf4463e55639ca5769390094baf13034c13e9d3` | array file; only one .npz/.npy per study is staged |
 
-SHA256SUMS: lines for excluded files were removed (their hashes are in the table above).
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Scrub: no local paths, hostnames or personal details were found, so no file text was changed.
 

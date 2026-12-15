@@ -19,7 +19,7 @@ The referee's room had no astropy, so these scripts stopped at import. Each one 
 
 - `window.npz` (21,207,401 bytes, SHA256 `e27b0c8bd09154376f260b2b754fdc6a6273c45951f5d0f5c48f86be04414809`): binary array over the 5 MB limit (cutouts of public Breakthrough Listen archive data).
 
-SHA256SUMS edited by the stager: removed line for excluded window.npz. The original hashes are listed above.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.npz. The original hashes are listed above.
 
 No text was scrubbed: the staged files carried no local paths or personal details. All source files kept Codex's wording unchanged.
 

@@ -17,7 +17,7 @@
 - `extra.npz` (7,626,367 bytes, SHA256 `b07e73bba854ba35929290864e1936582cd7f51d49c9685b930d0bb883571a83`): binary array over the 5 MB limit (cutouts of public Breakthrough Listen archive data).
 - `tails.npz` (14,380 bytes, SHA256 `2949ea20497285685c9d8bf4353b775f27abd8c7191a563829162958a9830534`): second binary array: only one .npz/.npy per study is staged.
 
-SHA256SUMS edited by the stager: removed line for excluded extra.npz; removed line for excluded tails.npz. The original hashes are listed above.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.npz; removed line for excluded tails.npz. The original hashes are listed above.
 
 No text was scrubbed: the staged files carried no local paths or personal details. All source files kept Codex's wording unchanged.
 

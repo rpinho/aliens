@@ -17,7 +17,7 @@ Excluded from this bundle (SHA256 of the original file given so it can be matche
 
 * `late.npz` (5,267,706 bytes): binary array over 5 MB. SHA256 77e1fa47c3a0c01604e6df38335ac3b9269d09ceb45e634453585315ceb7733f
 
-Checksum lists edited: the lines for the excluded files above were removed from `SHA256SUMS`; all other lines are unchanged.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Amendment 1 not applied: the headline rests on `late.npz` (5,267,706 bytes), just over the 5 MB limit.
 

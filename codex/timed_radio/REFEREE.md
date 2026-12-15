@@ -13,7 +13,7 @@
 
 - `.gitignore` (13 bytes, SHA256 `32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b`): housekeeping file.
 
-SHA256SUMS edited by the stager: removed line for excluded .gitignore. The original hashes are listed above.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.gitignore. The original hashes are listed above.
 
 No text was scrubbed: the staged files carried no local paths or personal details. All source files kept Codex's wording unchanged.
 

@@ -36,6 +36,6 @@ Left out of the staged copy the referee saw (sha256 where a file):
 - `ima_std_star_cat.tfits`: type excluded (.tfits) 178560 96790e484b04b71362eb4bcfe6cb549698cba7745b9aff585d6786cd31dd3e5d
 - `tools.html`: type excluded (.html) 37451 327571d88a23904e32a962fe893ce96ab0fab1d7325c362af9044212e9a1b19b
 
-`SHA256SUMS`: 3 lines removed for files not published here, 0 lines updated for files changed by the path scrub.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-15. Not peer reviewed.

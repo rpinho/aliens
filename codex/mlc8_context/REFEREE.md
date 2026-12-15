@@ -13,7 +13,7 @@ Excluded from this bundle (SHA256 of the original file given so it can be matche
 
 * `spectra.npy` (12,583,040 bytes): binary array over 5 MB. SHA256 39eb305940d0a1376040200180b1de83cb47d9ed7176d9577c26cd7dac695f75
 
-Checksum lists edited: the lines for the excluded files above were removed from `LOCAL_SHA`; all other lines are unchanged.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 `LOCAL_SHA` listed only `spectra.npy`, so it is now empty.
 
