@@ -1,0 +1,1451 @@
+[
+ {
+  "kepid": "8462852",
+  "ra": "301.564390",
+  "dec": "44.456875",
+  "kepmag": "11.912",
+  "distance": 1.1364491120621386e-05,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008462852/kplr008462852-2012088054726_llc.fits",
+  "sha": "0f4103a89536eec52908fab5daf5999a2d1d42d24e177e2048c355057bd7696f"
+ },
+ {
+  "kepid": "8462934",
+  "ra": "301.598510",
+  "dec": "44.460659",
+  "kepmag": "11.414",
+  "distance": 0.02464666627008327,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008462934/kplr008462934-2012088054726_llc.fits",
+  "sha": "daaafd0637bfa74c189f5823be343bac2e85ea4879aa1fab8ac841c0693db76c"
+ },
+ {
+  "kepid": "8462775",
+  "ra": "301.537410",
+  "dec": "44.408421",
+  "kepmag": "10.887",
+  "distance": 0.052152792162087735,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008462775/kplr008462775-2012088054726_llc.fits",
+  "error": "404"
+ },
+ {
+  "kepid": "8462696",
+  "ra": "301.505160",
+  "dec": "44.492279",
+  "kepmag": "12.202",
+  "distance": 0.05512430134882661,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008462696/kplr008462696-2012088054726_llc.fits",
+  "sha": "b3e6c9d171b50554d453e7eacf3d8a7d5865df9d60a910f1389490cb30074b42"
+ },
+ {
+  "kepid": "8527048",
+  "ra": "301.588380",
+  "dec": "44.514462",
+  "kepmag": "12.666",
+  "distance": 0.06006679117613047,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008527048/kplr008527048-2012088054726_llc.fits",
+  "sha": "52b9a9bad2843793f1b60a6c34474156ee05dcc0daf121fdcd3828ea30eb92d7"
+ },
+ {
+  "kepid": "8463118",
+  "ra": "301.652220",
+  "dec": "44.451111",
+  "kepmag": "12.404",
+  "distance": 0.06296244946585197,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008463118/kplr008463118-2012088054726_llc.fits",
+  "sha": "8a0817ac5b3d095c6d7eca8d40f9456cfd07de58f9fb98f6ccf3f36ef9d4103c"
+ },
+ {
+  "kepid": "8397763",
+  "ra": "301.507870",
+  "dec": "44.369209",
+  "kepmag": "12.629",
+  "distance": 0.09652462179317929,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008397763/kplr008397763-2012088054726_llc.fits",
+  "sha": "d83222c36497bae16ae7d2700e7e66f1187c8eb396e69b5a4f3847af1e4a72dd"
+ },
+ {
+  "kepid": "8463312",
+  "ra": "301.710630",
+  "dec": "44.467720",
+  "kepmag": "12.896",
+  "distance": 0.10493676893715492,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008463312/kplr008463312-2012088054726_llc.fits",
+  "sha": "e6fca0aab25e3add3c5dfdee7f8d2b7565e23cd962d403acdaf36a6259219a53"
+ },
+ {
+  "kepid": "8463380",
+  "ra": "301.732850",
+  "dec": "44.445362",
+  "kepmag": "10.417",
+  "distance": 0.12080858054397504,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008463380/kplr008463380-2012088054726_llc.fits",
+  "error": "404"
+ },
+ {
+  "kepid": "8527507",
+  "ra": "301.721650",
+  "dec": "44.501694",
+  "kepmag": "11.547",
+  "distance": 0.12082420135263577,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008527507/kplr008527507-2012088054726_llc.fits",
+  "error": "404"
+ },
+ {
+  "kepid": "8527504",
+  "ra": "301.721310",
+  "dec": "44.502682",
+  "kepmag": "12.844",
+  "distance": 0.12096862941796621,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008527504/kplr008527504-2012088054726_llc.fits",
+  "error": "404"
+ },
+ {
+  "kepid": "8398290",
+  "ra": "301.700320",
+  "dec": "44.380005",
+  "kepmag": "11.513",
+  "distance": 0.123843638465986,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008398290/kplr008398290-2012088054726_llc.fits",
+  "sha": "f21a49dd0fbe9d01b7b425dfb42594680d22310c129110d129ab431365720832"
+ },
+ {
+  "kepid": "8397319",
+  "ra": "301.354160",
+  "dec": "44.391682",
+  "kepmag": "12.064",
+  "distance": 0.16368589638585773,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008397319/kplr008397319-2012088054726_llc.fits",
+  "sha": "d67ecc6e295fee549b1649cb7ead357dee56043815c0ef04fc93b813e2408365"
+ },
+ {
+  "kepid": "8398303",
+  "ra": "301.703430",
+  "dec": "44.318501",
+  "kepmag": "12.771",
+  "distance": 0.17036313630822994,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008398303/kplr008398303-2012088054726_llc.fits",
+  "sha": "23e7c7f1d85f19f96ae827e4a44b16b3b16b24429ee8b41472ce8c85e9c0b711"
+ },
+ {
+  "kepid": "8397426",
+  "ra": "301.392880",
+  "dec": "44.336048",
+  "kepmag": "11.063",
+  "distance": 0.17210103413857192,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008397426/kplr008397426-2012088054726_llc.fits",
+  "sha": "98fcc2034caf20996617f43d0ab41aee5ef828debd2e35bfa3fda55e8e428d2b"
+ },
+ {
+  "kepid": "8398240",
+  "ra": "301.680760",
+  "dec": "44.306000",
+  "kepmag": "12.991",
+  "distance": 0.1722910857029135,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008398240/kplr008398240-2012088054726_llc.fits",
+  "sha": "36f2ae40ee43d37ae295dd5e88c83c1853aae3a007cc72e1d38f0a0e0962206d"
+ },
+ {
+  "kepid": "8397460",
+  "ra": "301.405300",
+  "dec": "44.326759",
+  "kepmag": "10.204",
+  "distance": 0.17278833483384193,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008397460/kplr008397460-2012088054726_llc.fits",
+  "sha": "aa8b8fd6634c1ac1b8345cafe40e95fef6c839e0661cedcf884897726650eabd"
+ },
+ {
+  "kepid": "8526451",
+  "ra": "301.382200",
+  "dec": "44.578362",
+  "kepmag": "12.951",
+  "distance": 0.17785298960315302,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008526451/kplr008526451-2012088054726_llc.fits",
+  "sha": "285388ae05dc6eb243eab229e5df14b0ff95ea0c0c6078aac6c0c58c66ae2400"
+ },
+ {
+  "kepid": "8332463",
+  "ra": "301.542020",
+  "dec": "44.274288",
+  "kepmag": "12.757",
+  "distance": 0.18329671634514874,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008332463/kplr008332463-2012088054726_llc.fits",
+  "sha": "737c71a22f68ad4a762ec507cb30580f9f3aabf7e346f6b98bea52d6719f7852"
+ },
+ {
+  "kepid": "8398478",
+  "ra": "301.764190",
+  "dec": "44.337681",
+  "kepmag": "12.772",
+  "distance": 0.1859853027130127,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008398478/kplr008398478-2012088054726_llc.fits",
+  "sha": "fefbd5001d37f143b124a911d64dc3e1da3d03f8b4fd60da696ba37bf2bd288f"
+ },
+ {
+  "kepid": "8332664",
+  "ra": "301.607730",
+  "dec": "44.268269",
+  "kepmag": "12.902",
+  "distance": 0.1911455454516062,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008332664/kplr008332664-2012088054726_llc.fits",
+  "sha": "de2c7900f55de9ca417c5036ee20f56d437f87a3d67583420c3b87fa143fc5fd"
+ },
+ {
+  "kepid": "8398535",
+  "ra": "301.787690",
+  "dec": "44.338039",
+  "kepmag": "11.522",
+  "distance": 0.19895036532918894,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008398535/kplr008398535-2012088054726_llc.fits",
+  "sha": "9b2920bd419230e6c82c4195ceb4d4dfb0c8fc3e0aadcf4dff1cd7b3e3596626"
+ },
+ {
+  "kepid": "8332266",
+  "ra": "301.475040",
+  "dec": "44.265121",
+  "kepmag": "12.697",
+  "distance": 0.20212415602343367,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008332266/kplr008332266-2012088054726_llc.fits",
+  "error": "404"
+ },
+ {
+  "kepid": "8591865",
+  "ra": "301.603000",
+  "dec": "44.658482",
+  "kepmag": "12.841",
+  "distance": 0.20346492285716036,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008591865/kplr008591865-2012088054726_llc.fits",
+  "sha": "458fad8eb665921c35cbbe804a27368316d80156fd2140077d820386a107e56e"
+ },
+ {
+  "kepid": "8332278",
+  "ra": "301.479430",
+  "dec": "44.257519",
+  "kepmag": "12.576",
+  "distance": 0.2084152418243493,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008332278/kplr008332278-2012088054726_llc.fits",
+  "sha": "bde5e9bd90ae3a65b90054edc5b487ed62a2f9306aac42b7da973ae5a96f0923"
+ },
+ {
+  "kepid": "8591818",
+  "ra": "301.586180",
+  "dec": "44.666248",
+  "kepmag": "10.063",
+  "distance": 0.20993706116831834,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008591818/kplr008591818-2012088054726_llc.fits",
+  "error": "404"
+ },
+ {
+  "kepid": "8397135",
+  "ra": "301.290130",
+  "dec": "44.379250",
+  "kepmag": "12.886",
+  "distance": 0.21071155327893837,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008397135/kplr008397135-2012088054726_llc.fits",
+  "sha": "0805754afa70c011b4e0f7084340949a2b50dff7d586618ffce05805d872d84a"
+ },
+ {
+  "kepid": "8526197",
+  "ra": "301.277770",
+  "dec": "44.508148",
+  "kepmag": "12.086",
+  "distance": 0.21081748930953464,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008526197/kplr008526197-2012088054726_llc.fits",
+  "error": "404"
+ },
+ {
+  "kepid": "8333019",
+  "ra": "301.722440",
+  "dec": "44.278469",
+  "kepmag": "11.684",
+  "distance": 0.21118424862623048,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008333019/kplr008333019-2012088054726_llc.fits",
+  "sha": "b5770c027ee6a32d11ebe3225d15c8755743c5851fa8d478607de54c29e2e44c"
+ },
+ {
+  "kepid": "8398626",
+  "ra": "301.823700",
+  "dec": "44.346130",
+  "kepmag": "11.374",
+  "distance": 0.21584960203910283,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008398626/kplr008398626-2012088054726_llc.fits",
+  "error": "404"
+ },
+ {
+  "kepid": "8397081",
+  "ra": "301.272430",
+  "dec": "44.387539",
+  "kepmag": "11.760",
+  "distance": 0.2197444028203766,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008397081/kplr008397081-2012088054726_llc.fits",
+  "sha": "d28e563fdd549fe7a8446fc62dfd149e6b7266f431047bfe2106f963b311bdc7"
+ },
+ {
+  "kepid": "8332383",
+  "ra": "301.514130",
+  "dec": "44.238602",
+  "kepmag": "12.790",
+  "distance": 0.22122269565539784,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008332383/kplr008332383-2012088054726_llc.fits",
+  "sha": "d58a49ef226f3fa3031bdcf74ab7096e27c7e184127a1a7bb43dc053fa4eec2a"
+ },
+ {
+  "kepid": "8591633",
+  "ra": "301.520450",
+  "dec": "44.676170",
+  "kepmag": "11.994",
+  "distance": 0.2215067892922102,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008591633/kplr008591633-2012088054726_llc.fits",
+  "sha": "aa6b8494800aa8888a17858aca7cb1dba1adc1b88722caea1bf3ec66167cadc3"
+ },
+ {
+  "kepid": "8332279",
+  "ra": "301.480470",
+  "dec": "44.240849",
+  "kepmag": "11.714",
+  "distance": 0.22421627093145158,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008332279/kplr008332279-2012088054726_llc.fits",
+  "sha": "fbfabadc2f101fcee6ff5ab7ea73b4857d236d25865aea62fd319be7af491d64"
+ },
+ {
+  "kepid": "8461967",
+  "ra": "301.258120",
+  "dec": "44.400681",
+  "kepmag": "12.436",
+  "distance": 0.2258172683573697,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008461967/kplr008461967-2012088054726_llc.fits",
+  "sha": "e09472c665f8251a56243f0e3d539939b018103490a2dd8136c2fa80ca5ed064"
+ },
+ {
+  "kepid": "8397017",
+  "ra": "301.251800",
+  "dec": "44.379360",
+  "kepmag": "11.920",
+  "distance": 0.23634177923230043,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008397017/kplr008397017-2012088054726_llc.fits",
+  "sha": "19f880b906bb516f9c37611822820322875a84c988672f3259fb07d32e29531d"
+ },
+ {
+  "kepid": "8332254",
+  "ra": "301.471470",
+  "dec": "44.226559",
+  "kepmag": "12.760",
+  "distance": 0.23972145535126044,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008332254/kplr008332254-2012088054726_llc.fits",
+  "sha": "37d8a7b1f8a9f4b590e5e6119209a2fb84ab699b6cb3c867abbd81351a57a031"
+ },
+ {
+  "kepid": "8333229",
+  "ra": "301.798190",
+  "dec": "44.279461",
+  "kepmag": "12.476",
+  "distance": 0.24375077375785478,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008333229/kplr008333229-2012088054726_llc.fits",
+  "sha": "077b7b3d0b927f851d5b8ab7895c8005180fcf94d01991daad4c1ff8fe4e3c52"
+ },
+ {
+  "kepid": "8526108",
+  "ra": "301.239170",
+  "dec": "44.546749",
+  "kepmag": "11.287",
+  "distance": 0.24875197367904833,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008526108/kplr008526108-2012088054726_llc.fits",
+  "sha": "4373af7369e759358603c8bde2eae0f673ede6b81c6a69ea28562ebfec6e516a"
+ },
+ {
+  "kepid": "8591486",
+  "ra": "301.462550",
+  "dec": "44.695351",
+  "kepmag": "11.510",
+  "distance": 0.2492539493796943,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008591486/kplr008591486-2012088054726_llc.fits",
+  "sha": "3161fe82639e3e5dbb81d78c56fa9134a7fec4ec5b8d0cf65ba6add6d45f2f72"
+ },
+ {
+  "kepid": "8591319",
+  "ra": "301.393340",
+  "dec": "44.676090",
+  "kepmag": "12.798",
+  "distance": 0.2507988010507478,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008591319/kplr008591319-2012088054726_llc.fits",
+  "sha": "4b5c4e27dabc7a993d177a00ed93f24682f435279b76c93de8e8a09a21147801"
+ },
+ {
+  "kepid": "8266460",
+  "ra": "301.528170",
+  "dec": "44.199551",
+  "kepmag": "11.972",
+  "distance": 0.25863579413040155,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0082/008266460/kplr008266460-2012088054726_llc.fits",
+  "error": "404"
+ },
+ {
+  "kepid": "8591193",
+  "ra": "301.351100",
+  "dec": "44.667984",
+  "kepmag": "12.829",
+  "distance": 0.26010595455094904,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008591193/kplr008591193-2012088054726_llc.fits",
+  "sha": "81c7c567f0cdfa37a2e0cc344fecc50e7143a58c6033e1b170091b0edda7ca4a"
+ },
+ {
+  "kepid": "8590974",
+  "ra": "301.258060",
+  "dec": "44.604412",
+  "kepmag": "12.882",
+  "distance": 0.2635340810364606,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008590974/kplr008590974-2012088054726_llc.fits",
+  "sha": "c2c43dac823fae38407b4c41cf1cdc286fbd93afdd6b8f021d086710923234b4"
+ },
+ {
+  "kepid": "8396872",
+  "ra": "301.208950",
+  "dec": "44.366009",
+  "kepmag": "11.979",
+  "distance": 0.2696729359385516,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008396872/kplr008396872-2012088054726_llc.fits",
+  "sha": "f250f6d66a41906b4734a946eb49739ec3e0e673eaf4807fd68ad99ffac69b87"
+ },
+ {
+  "kepid": "8331675",
+  "ra": "301.295900",
+  "dec": "44.263165",
+  "kepmag": "10.127",
+  "distance": 0.27271801977522664,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008331675/kplr008331675-2012088054726_llc.fits",
+  "sha": "6e7bf072a26ee8e84ec15a95eecee65d517a017522e126bbd62d0dc4dcc37b40"
+ },
+ {
+  "kepid": "8461730",
+  "ra": "301.178130",
+  "dec": "44.436150",
+  "kepmag": "12.792",
+  "distance": 0.27652815392342156,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008461730/kplr008461730-2012088054726_llc.fits",
+  "sha": "2e82f3af38560caf7faffcdf7a3214fb47fde9ab6e8b2dbb30544774a05bafbf"
+ },
+ {
+  "kepid": "8526042",
+  "ra": "301.212130",
+  "dec": "44.587158",
+  "kepmag": "12.670",
+  "distance": 0.28292725943535746,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008526042/kplr008526042-2012088054726_llc.fits",
+  "sha": "110ba02971bc4d79f88f11b7417dae8f26d48cae0fd8ea19201182e0be7ba85a"
+ },
+ {
+  "kepid": "8656328",
+  "ra": "301.442110",
+  "dec": "44.728401",
+  "kepmag": "11.458",
+  "distance": 0.28513566077313246,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0086/008656328/kplr008656328-2012088054726_llc.fits",
+  "sha": "22e8849921fe0b488da570e1385170313fc537d1413b4f5f8a17242b86e37939"
+ },
+ {
+  "kepid": "8591182",
+  "ra": "301.347140",
+  "dec": "44.697849",
+  "kepmag": "12.992",
+  "distance": 0.2863722170170186,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008591182/kplr008591182-2012088054726_llc.fits",
+  "sha": "d1c7d161d44839ec4c1b68d1deccfacf4b22e022ad61b340b7f323d86c6360e0"
+ },
+ {
+  "kepid": "8266188",
+  "ra": "301.437840",
+  "dec": "44.182232",
+  "kepmag": "12.765",
+  "distance": 0.28919174365070754,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0082/008266188/kplr008266188-2012088054726_llc.fits",
+  "sha": "ed8f0dee2bc98adafce85725ff24b406626702a38cbbf24270211589a24b47c7"
+ },
+ {
+  "kepid": "8590931",
+  "ra": "301.240660",
+  "dec": "44.637642",
+  "kepmag": "12.290",
+  "distance": 0.2930866876815927,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008590931/kplr008590931-2012088054726_llc.fits",
+  "sha": "ad8fb284f743231691ff25125b330ba5df2be6392189753507980d1258cfb092"
+ },
+ {
+  "kepid": "8591130",
+  "ra": "301.326110",
+  "dec": "44.695969",
+  "kepmag": "12.855",
+  "distance": 0.2932028880219762,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008591130/kplr008591130-2012088054726_llc.fits",
+  "sha": "a5f09cc7e87201c1b7b9a7a32c780adfd1cb9ea94a8a1652d31f1c6ae08a44ef"
+ },
+ {
+  "kepid": "8461659",
+  "ra": "301.155430",
+  "dec": "44.419441",
+  "kepmag": "11.288",
+  "distance": 0.29438805332602075,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008461659/kplr008461659-2012088054726_llc.fits",
+  "sha": "e164e26904324d8043b22c3cb66e198756803b7c3e996abeacd9d5f6f080b3ea"
+ },
+ {
+  "kepid": "8331704",
+  "ra": "301.304230",
+  "dec": "44.228249",
+  "kepmag": "11.686",
+  "distance": 0.29477410518606095,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008331704/kplr008331704-2012088054726_llc.fits",
+  "sha": "83d73e0f378a26a5f140f5073075cf524ba893a54388e066198c7ee31a95c70a"
+ },
+ {
+  "kepid": "8396743",
+  "ra": "301.174680",
+  "dec": "44.350208",
+  "kepmag": "12.971",
+  "distance": 0.29815468577725546,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008396743/kplr008396743-2012088054726_llc.fits",
+  "sha": "4e0e86bdea1b32a22ac7e6844db9c77b240ac92a0de60e85fa7eacde9768454d"
+ },
+ {
+  "kepid": "8396782",
+  "ra": "301.184300",
+  "dec": "44.331760",
+  "kepmag": "11.527",
+  "distance": 0.29902506844309923,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008396782/kplr008396782-2012088054726_llc.fits",
+  "sha": "a932223b8f6435d5e83140edd235bb1220aab937206a1a4d360f02766dd1f0e4"
+ },
+ {
+  "kepid": "8396660",
+  "ra": "301.156560",
+  "dec": "44.379532",
+  "kepmag": "11.179",
+  "distance": 0.30138544250756455,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008396660/kplr008396660-2012088054726_llc.fits",
+  "sha": "cd53a727e4837f77e61e9920ac6a61fff96cda89b08f89d6896c0994aa22c4cc"
+ },
+ {
+  "kepid": "8656391",
+  "ra": "301.461430",
+  "dec": "44.749619",
+  "kepmag": "11.550",
+  "distance": 0.3017713193848508,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0086/008656391/kplr008656391-2012088054726_llc.fits",
+  "sha": "d8546b96373ce74ade95599a7a1490dcd87669c8caa83915e705b8831c8fa3c2"
+ },
+ {
+  "kepid": "8590978",
+  "ra": "301.259740",
+  "dec": "44.671310",
+  "kepmag": "12.533",
+  "distance": 0.3051033150861974,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008590978/kplr008590978-2012088054726_llc.fits",
+  "sha": "d08b568947c0c634c2185a792b0a4fd5b61ecc358371609a112f02f42258010f"
+ },
+ {
+  "kepid": "8461589",
+  "ra": "301.130190",
+  "dec": "44.465439",
+  "kepmag": "12.925",
+  "distance": 0.31001435204209143,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008461589/kplr008461589-2012088054726_llc.fits",
+  "sha": "369a5063f231014fd6675bd8773b275167580b0686533f103681ab5a875e1d1e"
+ },
+ {
+  "kepid": "8265951",
+  "ra": "301.348690",
+  "dec": "44.187931",
+  "kepmag": "12.734",
+  "distance": 0.3100792667276792,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0082/008265951/kplr008265951-2012088054726_llc.fits",
+  "sha": "235660a98017d53d16ee945da1dbd296bfec2c812cd6bb405f9dad5c2b3d67d4"
+ },
+ {
+  "kepid": "8590920",
+  "ra": "301.233460",
+  "dec": "44.666321",
+  "kepmag": "11.030",
+  "distance": 0.3153674115052141,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008590920/kplr008590920-2012088054726_llc.fits",
+  "sha": "16593d309bc548ed4a0b5dc59e520b2c6bec37926e8cb3fc356d30f7acea9a56"
+ },
+ {
+  "kepid": "8656038",
+  "ra": "301.337830",
+  "dec": "44.739620",
+  "kepmag": "11.983",
+  "distance": 0.3255180323448495,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0086/008656038/kplr008656038-2012088054726_llc.fits",
+  "sha": "d563a3d4fc1246a500ff25b51ca247c75976006d12562195ec0d585bfe756eaf"
+ },
+ {
+  "kepid": "8590810",
+  "ra": "301.183870",
+  "dec": "44.637192",
+  "kepmag": "12.723",
+  "distance": 0.3256543086985291,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008590810/kplr008590810-2012088054726_llc.fits",
+  "sha": "4e04e39a66ac3a991b8745032b4233a807cfacde21ee7fd97c03f61ca78484e3"
+ },
+ {
+  "kepid": "8656566",
+  "ra": "301.516910",
+  "dec": "44.784302",
+  "kepmag": "12.748",
+  "distance": 0.32915518410129413,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0086/008656566/kplr008656566-2012088054726_llc.fits",
+  "sha": "4d49a809024501c4d63c2e7fbd4539429b4694103d03051957002f2715a08d6d"
+ },
+ {
+  "kepid": "8656375",
+  "ra": "301.457890",
+  "dec": "44.778839",
+  "kepmag": "11.892",
+  "distance": 0.33075672779098786,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0086/008656375/kplr008656375-2012088054726_llc.fits",
+  "sha": "37f6f9f028e65db85aa850204ab3a80d3becf1e14244dc68298b1a60df90f5a9"
+ },
+ {
+  "kepid": "8655929",
+  "ra": "301.296840",
+  "dec": "44.730709",
+  "kepmag": "12.952",
+  "distance": 0.3335815101715465,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0086/008655929/kplr008655929-2012088054726_llc.fits",
+  "sha": "e235885b9352ab953f916989fa20db6a830c78fb0f849204be9754e5b8eb6b6a"
+ },
+ {
+  "kepid": "8461496",
+  "ra": "301.095340",
+  "dec": "44.427338",
+  "kepmag": "12.941",
+  "distance": 0.3361798384911321,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008461496/kplr008461496-2012088054726_llc.fits",
+  "sha": "7c3e20ada27fa4121018fa6c23b71e6663265dc872f02b01a07fc5af921339c4"
+ },
+ {
+  "kepid": "8656100",
+  "ra": "301.357570",
+  "dec": "44.768581",
+  "kepmag": "12.901",
+  "distance": 0.344715936628714,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0086/008656100/kplr008656100-2012088054726_llc.fits",
+  "sha": "6b5f523148d1e03a7a720cfe41efa11b16d8dd6bd5edf4344990d5822cff9892"
+ },
+ {
+  "kepid": "8656342",
+  "ra": "301.444920",
+  "dec": "44.793221",
+  "kepmag": "10.905",
+  "distance": 0.34691584992316676,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0086/008656342/kplr008656342-2012088054726_llc.fits",
+  "sha": "1255456bfe56a9ae159e05ada064cf753fedc9479c0d1a65b590b5c44e8063f4"
+ },
+ {
+  "kepid": "8461449",
+  "ra": "301.076600",
+  "dec": "44.497532",
+  "kepmag": "11.830",
+  "distance": 0.3504143409238935,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008461449/kplr008461449-2012088054726_llc.fits",
+  "sha": "0ea7128eabc0268defe1ef481b2f5ad5feb7a5c6ed42994326552f1195b44805"
+ },
+ {
+  "kepid": "8655763",
+  "ra": "301.232940",
+  "dec": "44.724979",
+  "kepmag": "11.719",
+  "distance": 0.35719169813600204,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0086/008655763/kplr008655763-2012088054726_llc.fits",
+  "sha": "94f93b407a8d660c2eea14433fa17ba82f5478114591113f8474cbd2571848e5"
+ },
+ {
+  "kepid": "8590696",
+  "ra": "301.119350",
+  "dec": "44.627151",
+  "kepmag": "11.188",
+  "distance": 0.3600016830303281,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008590696/kplr008590696-2012088054726_llc.fits",
+  "sha": "857840d48abd7c24b062e1f7584ff34fc69fef33986a89dee92afe36ae3e40ad"
+ },
+ {
+  "kepid": "8265516",
+  "ra": "301.216640",
+  "dec": "44.196209",
+  "kepmag": "12.505",
+  "distance": 0.36032884630179324,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0082/008265516/kplr008265516-2012088054726_llc.fits",
+  "sha": "56a0a2c2b6033a973bb68df157f95431ff16ac9c6cbdf613084562ff0ff18b73"
+ },
+ {
+  "kepid": "8525691",
+  "ra": "301.065890",
+  "dec": "44.517391",
+  "kepmag": "11.933",
+  "distance": 0.3607405825427278,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008525691/kplr008525691-2012088054726_llc.fits",
+  "sha": "dab0abaf465666331263af3a4814aef22ea0d260eab938d078ea75b68d8bad34"
+ },
+ {
+  "kepid": "8590672",
+  "ra": "301.104280",
+  "dec": "44.619400",
+  "kepmag": "12.973",
+  "distance": 0.36601284673606016,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008590672/kplr008590672-2012088054726_llc.fits",
+  "sha": "3744d0c9b481cfd8f138299cdf733da39c9bda1e4c9ccb5160c2000164e36dd8"
+ },
+ {
+  "kepid": "8396309",
+  "ra": "301.061220",
+  "dec": "44.369720",
+  "kepmag": "12.170",
+  "distance": 0.36983470532974566,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008396309/kplr008396309-2012088054726_llc.fits",
+  "sha": "c0a079b3450541b9205eedac2742fc796dc15918e10c9fd7208badc1351a3855"
+ },
+ {
+  "kepid": "8396331",
+  "ra": "301.067200",
+  "dec": "44.351871",
+  "kepmag": "12.094",
+  "distance": 0.37039724364735205,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008396331/kplr008396331-2012088054726_llc.fits",
+  "error": "404"
+ },
+ {
+  "kepid": "8265428",
+  "ra": "301.196930",
+  "dec": "44.192467",
+  "kepmag": "12.761",
+  "distance": 0.37285399583204576,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0082/008265428/kplr008265428-2012088054726_llc.fits",
+  "sha": "2d3dbb04fae3988bdfbbbb6e5f7501364b88fe7a4fa14c9283ef7516bb129936"
+ },
+ {
+  "kepid": "8265876",
+  "ra": "301.328980",
+  "dec": "44.121021",
+  "kepmag": "12.781",
+  "distance": 0.3757666898210246,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0082/008265876/kplr008265876-2012088054726_llc.fits",
+  "sha": "7f5c6888ddd5b6d5e8792985ce0d44efea6cee653c5b27ee2eb2e55990e80de9"
+ },
+ {
+  "kepid": "8396278",
+  "ra": "301.052190",
+  "dec": "44.351589",
+  "kepmag": "12.433",
+  "distance": 0.38077147373638476,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008396278/kplr008396278-2012088054726_llc.fits",
+  "sha": "f7313c1b56d1709dc6d163a48affa97a10355b7034e9daa63511dcc67d22a7ce"
+ },
+ {
+  "kepid": "8265838",
+  "ra": "301.316590",
+  "dec": "44.119759",
+  "kepmag": "10.855",
+  "distance": 0.38094393637977964,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0082/008265838/kplr008265838-2012088054726_llc.fits",
+  "sha": "a6bbb3618b822a27b3f056a9b3a221792ecdbaec881ab567357e21a4640a04a5"
+ },
+ {
+  "kepid": "8655712",
+  "ra": "301.212400",
+  "dec": "44.749359",
+  "kepmag": "10.958",
+  "distance": 0.38515589178784004,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0086/008655712/kplr008655712-2012088054726_llc.fits",
+  "sha": "2ee568c5da7c1a20d9c5a7334549f3f9a193c0eaa4747e4d59d741bc119c1aa9"
+ },
+ {
+  "kepid": "8655750",
+  "ra": "301.227840",
+  "dec": "44.763100",
+  "kepmag": "12.526",
+  "distance": 0.38880451408627126,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0086/008655750/kplr008655750-2012088054726_llc.fits",
+  "sha": "311aabcd89945f0b1b385d0c619abb0e7af9ae0c010aeef41c4ed579d70b7637"
+ },
+ {
+  "kepid": "8590577",
+  "ra": "301.064910",
+  "dec": "44.613991",
+  "kepmag": "12.064",
+  "distance": 0.3891556375136779,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008590577/kplr008590577-2012088054726_llc.fits",
+  "error": "404"
+ },
+ {
+  "kepid": "8396230",
+  "ra": "301.033420",
+  "dec": "44.359440",
+  "kepmag": "11.582",
+  "distance": 0.3916241412881963,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008396230/kplr008396230-2012088054726_llc.fits",
+  "sha": "f19eeff803a1136e700dcad089e2afbd9cd953723bfe42ff93efbeb5bba1e13a"
+ },
+ {
+  "kepid": "8719897",
+  "ra": "301.308650",
+  "dec": "44.806961",
+  "kepmag": "12.392",
+  "distance": 0.39455374597297127,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0087/008719897/kplr008719897-2012088054726_llc.fits",
+  "sha": "aa321467a220d43a4301a8c2c738ebb4b2fa2bcbe3fb9e93ecb7a1171450615b"
+ },
+ {
+  "kepid": "8590527",
+  "ra": "301.048220",
+  "dec": "44.603031",
+  "kepmag": "11.634",
+  "distance": 0.39592537799807104,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008590527/kplr008590527-2012088054726_llc.fits",
+  "sha": "5b5af603b50650d66a89b6affa75ace127e228613655ddf3c2f832e18a1149bf"
+ },
+ {
+  "kepid": "8590594",
+  "ra": "301.071810",
+  "dec": "44.642658",
+  "kepmag": "11.325",
+  "distance": 0.3971555185852976,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008590594/kplr008590594-2012088054726_llc.fits",
+  "sha": "c75ea50deb756f5176a7c508ff1561ec9cc84676c9ea0d45e1268fa74af35d47"
+ },
+ {
+  "kepid": "8396259",
+  "ra": "301.044100",
+  "dec": "44.313412",
+  "kepmag": "12.217",
+  "distance": 0.3985442060616557,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008396259/kplr008396259-2012088054726_llc.fits",
+  "sha": "b9e5cc7cd33d4a6c9313768b2200ed84c54b0a98aa206bc41cb17789aa85f984"
+ },
+ {
+  "kepid": "8265332",
+  "ra": "301.173650",
+  "dec": "44.158283",
+  "kepmag": "12.730",
+  "distance": 0.40907837190233387,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0082/008265332/kplr008265332-2012088054726_llc.fits",
+  "sha": "422029d863570ecf101a3506bd894dc70a977c4135fa789a7f232a1c85265a1b"
+ },
+ {
+  "kepid": "8396105",
+  "ra": "300.998900",
+  "dec": "44.373032",
+  "kepmag": "12.819",
+  "distance": 0.41253229539201314,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008396105/kplr008396105-2012088054726_llc.fits",
+  "sha": "a985dc7e6345890cdbfd6f2ac9e098f0c9c57dab8221870b11f94e1addf0e9c4"
+ },
+ {
+  "kepid": "8265278",
+  "ra": "301.162230",
+  "dec": "44.150249",
+  "kepmag": "11.386",
+  "distance": 0.42054212594555884,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0082/008265278/kplr008265278-2012088054726_llc.fits",
+  "sha": "95e31e620b061ecb0d6ea1a2a929b17214c04660142bd02e1c5dc1381c56a1b9"
+ },
+ {
+  "kepid": "8590553",
+  "ra": "301.056120",
+  "dec": "44.671928",
+  "kepmag": "11.190",
+  "distance": 0.4211568818690793,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008590553/kplr008590553-2012088054726_llc.fits",
+  "sha": "a712fcbccd08dc27c6c2cc556fab3c833f4b6983061a14baa3c9555f47832103"
+ },
+ {
+  "kepid": "8720055",
+  "ra": "301.366610",
+  "dec": "44.855209",
+  "kepmag": "10.404",
+  "distance": 0.42243741590041706,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0087/008720055/kplr008720055-2012088054726_llc.fits",
+  "sha": "6c5c4353c171e3520f05703a601cb8f8309c587fa49f4e07df290323437bc840"
+ },
+ {
+  "kepid": "8265356",
+  "ra": "301.180360",
+  "dec": "44.133862",
+  "kepmag": "12.287",
+  "distance": 0.424140380493087,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0082/008265356/kplr008265356-2012088054726_llc.fits",
+  "sha": "b03a75f8fd379b88fc323a101dca6ad9b049b89c8c6098af72e496455007f8b8"
+ },
+ {
+  "kepid": "8265098",
+  "ra": "301.113620",
+  "dec": "44.180222",
+  "kepmag": "11.712",
+  "distance": 0.42491567117583107,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0082/008265098/kplr008265098-2012088054726_llc.fits",
+  "sha": "c88c1f5ceed5f6d36af58fb43600265886d6c8659d269948b16311e6eca0b956"
+ },
+ {
+  "kepid": "8265311",
+  "ra": "301.168520",
+  "dec": "44.137981",
+  "kepmag": "11.369",
+  "distance": 0.4265862029450376,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0082/008265311/kplr008265311-2012088054726_llc.fits",
+  "error": "404"
+ },
+ {
+  "kepid": "8265423",
+  "ra": "301.195860",
+  "dec": "44.115410",
+  "kepmag": "12.315",
+  "distance": 0.43151194935187526,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0082/008265423/kplr008265423-2012088054726_llc.fits",
+  "sha": "7c484c257df99b890fb00c98a8f4401c31f192e6c8792e55fe810c3c23e19108"
+ },
+ {
+  "kepid": "8265068",
+  "ra": "301.106320",
+  "dec": "44.171162",
+  "kepmag": "11.885",
+  "distance": 0.4348116690041214,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0082/008265068/kplr008265068-2012088054726_llc.fits",
+  "sha": "a6a62b44116cf400f0701bb58f4a7961f378a275b2adbe9600c869b212692f79"
+ },
+ {
+  "kepid": "8265022",
+  "ra": "301.095400",
+  "dec": "44.175323",
+  "kepmag": "11.302",
+  "distance": 0.43803604203742375,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0082/008265022/kplr008265022-2012088054726_llc.fits",
+  "error": "404"
+ },
+ {
+  "kepid": "8330744",
+  "ra": "301.059050",
+  "dec": "44.209179",
+  "kepmag": "12.151",
+  "distance": 0.43819192970926657,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008330744/kplr008330744-2012088054726_llc.fits",
+  "sha": "0aca85a7621bca833b42878cf96c659cd22b6ee81b070b6c004538a088262dbf"
+ },
+ {
+  "kepid": "8198467",
+  "ra": "301.219760",
+  "dec": "44.092812",
+  "kepmag": "12.639",
+  "distance": 0.439813058970554,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0081/008198467/kplr008198467-2012088054726_llc.fits",
+  "sha": "77b398e8247bc2b764c7e984ff60d330726f526424f5ce263b94b0f32e2f5461"
+ },
+ {
+  "kepid": "8265269",
+  "ra": "301.160250",
+  "dec": "44.123459",
+  "kepmag": "12.991",
+  "distance": 0.4414279639166096,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0082/008265269/kplr008265269-2012088054726_llc.fits",
+  "sha": "e734c2359005f3779e6a82b762fd4287a091cd868e9f62162fd248f1b6ffd210"
+ },
+ {
+  "kepid": "8265101",
+  "ra": "301.114140",
+  "dec": "44.154671",
+  "kepmag": "12.481",
+  "distance": 0.4417572539708294,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0082/008265101/kplr008265101-2012088054726_llc.fits",
+  "error": "404"
+ },
+ {
+  "kepid": "8330453",
+  "ra": "300.990840",
+  "dec": "44.275711",
+  "kepmag": "12.669",
+  "distance": 0.4482618245448045,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008330453/kplr008330453-2012088054726_llc.fits",
+  "sha": "b8214f21f692e2259739d94f4d4d017319d7d5dc14c990ed160bba09d38d66a6"
+ },
+ {
+  "kepid": "8395903",
+  "ra": "300.942960",
+  "dec": "44.381279",
+  "kepmag": "11.458",
+  "distance": 0.45023947029451333,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008395903/kplr008395903-2012088054726_llc.fits",
+  "sha": "3a3e437ea5d0386a83335adf0de5aa22588aae300ac9d4935cec0d5c54bcc8a9"
+ },
+ {
+  "kepid": "8330661",
+  "ra": "301.040410",
+  "dec": "44.206009",
+  "kepmag": "12.671",
+  "distance": 0.45101733693853413,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008330661/kplr008330661-2012088054726_llc.fits",
+  "error": "404"
+ },
+ {
+  "kepid": "8330598",
+  "ra": "301.025600",
+  "dec": "44.215099",
+  "kepmag": "11.805",
+  "distance": 0.4549380747465982,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008330598/kplr008330598-2012088054726_llc.fits",
+  "sha": "5f9e869dd44405338fde38af148944e286673eb92f270192b913d46f492b9943"
+ },
+ {
+  "kepid": "8264949",
+  "ra": "301.076570",
+  "dec": "44.164501",
+  "kepmag": "12.124",
+  "distance": 0.455337708351895,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0082/008264949/kplr008264949-2012088054726_llc.fits",
+  "sha": "ad876b7fb4ed2e97721888eeef243721e39f27ee54ee719265f75f5e9a4356b8"
+ },
+ {
+  "kepid": "8264896",
+  "ra": "301.062740",
+  "dec": "44.173458",
+  "kepmag": "12.607",
+  "distance": 0.45734223041499766,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0082/008264896/kplr008264896-2012088054726_llc.fits",
+  "error": "404"
+ },
+ {
+  "kepid": "8460993",
+  "ra": "300.922150",
+  "dec": "44.415039",
+  "kepmag": "11.203",
+  "distance": 0.46048212535054434,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008460993/kplr008460993-2012088054726_llc.fits",
+  "sha": "1ef09ab6285dba2194c112a4827f3033a04c57f53d09209cfd0a3c2d663c4d15"
+ },
+ {
+  "kepid": "8590391",
+  "ra": "300.992460",
+  "dec": "44.674938",
+  "kepmag": "10.675",
+  "distance": 0.4621395713964784,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008590391/kplr008590391-2012088054726_llc.fits",
+  "sha": "9604c4254930539916dddea896c8bf2b7d841393550009fbdd653d3d461534b1"
+ },
+ {
+  "kepid": "8525359",
+  "ra": "300.928130",
+  "dec": "44.544689",
+  "kepmag": "11.630",
+  "distance": 0.4622185759898051,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008525359/kplr008525359-2012088054726_llc.fits",
+  "sha": "a0e9351b4b38fdc20610bc85a39e754de3efdae4fb015cbff1b03d898ae8ae4a"
+ },
+ {
+  "kepid": "8395870",
+  "ra": "300.932370",
+  "dec": "44.344540",
+  "kepmag": "12.395",
+  "distance": 0.46531727357239383,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008395870/kplr008395870-2012088054726_llc.fits",
+  "sha": "a2ba3006a6e5cb314b9dbfbf07208e3b51aa4f0a0aa5c72292d1f1b2f86e59d3"
+ },
+ {
+  "kepid": "8590270",
+  "ra": "300.950470",
+  "dec": "44.619610",
+  "kepmag": "12.637",
+  "distance": 0.4668633706275331,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008590270/kplr008590270-2012088054726_llc.fits",
+  "sha": "f4f05bedcb500808d51f11f19599dfd090f4de5f531a967b3e8147654106d7b2"
+ },
+ {
+  "kepid": "8330371",
+  "ra": "300.969020",
+  "dec": "44.263031",
+  "kepmag": "10.852",
+  "distance": 0.4677263338683718,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008330371/kplr008330371-2012088054726_llc.fits",
+  "error": "404"
+ },
+ {
+  "kepid": "8265156",
+  "ra": "301.134280",
+  "dec": "44.100128",
+  "kepmag": "12.340",
+  "distance": 0.47127454911847944,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0082/008265156/kplr008265156-2012088054726_llc.fits",
+  "sha": "42ef8b96dd4f60b56c67d11ce6e763812507d953c0137de20e590e08c0deb491"
+ },
+ {
+  "kepid": "8264674",
+  "ra": "301.011870",
+  "dec": "44.198730",
+  "kepmag": "11.177",
+  "distance": 0.472081568805018,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0082/008264674/kplr008264674-2012088054726_llc.fits",
+  "sha": "cd494fbd57bb34ca87f257c3f8762fe11b51a314c871c070ab784669907ae049"
+ },
+ {
+  "kepid": "8395811",
+  "ra": "300.913480",
+  "dec": "44.372730",
+  "kepmag": "12.248",
+  "distance": 0.4724904289479021,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008395811/kplr008395811-2012088054726_llc.fits",
+  "sha": "84415cd0d5a04925d9381d325da12ce4a62731214bb2eb2ac9a5ef689df508dd"
+ },
+ {
+  "kepid": "7919847",
+  "ra": "299.981200",
+  "dec": "43.636230",
+  "kepmag": "12.945",
+  "distance": 1.4029586506130756,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0079/007919847/kplr007919847-2012088054726_llc.fits",
+  "sha": "eba939d08c2ff6127577c8e40c37e4f5e8f527ef640a376f549ae754a742a433"
+ },
+ {
+  "kepid": "7919558",
+  "ra": "299.914060",
+  "dec": "43.666130",
+  "kepmag": "11.703",
+  "distance": 1.4253261079562918,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0079/007919558/kplr007919558-2012088054726_llc.fits",
+  "sha": "c61db78fc27d203387dcd6337fd45cd1314d8722cb0bda7982e589f49651e06e"
+ },
+ {
+  "kepid": "7918880",
+  "ra": "299.759550",
+  "dec": "43.694069",
+  "kepmag": "10.619",
+  "distance": 1.5043260977969206,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0079/007918880/kplr007918880-2012088054726_llc.fits",
+  "error": "404"
+ },
+ {
+  "kepid": "7987659",
+  "ra": "299.800260",
+  "dec": "43.769520",
+  "kepmag": "11.909",
+  "distance": 1.4410301638246519,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0079/007987659/kplr007987659-2012088054726_llc.fits",
+  "sha": "d739b714a9a8695e9a5e6a447e6650083182a5d781cff5076fcd2e0257656372"
+ },
+ {
+  "kepid": "7987414",
+  "ra": "299.745910",
+  "dec": "43.762989",
+  "kepmag": "11.907",
+  "distance": 1.4785579994713238,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0079/007987414/kplr007987414-2012088054726_llc.fits",
+  "error": "404"
+ },
+ {
+  "kepid": "7987514",
+  "ra": "299.769870",
+  "dec": "43.796909",
+  "kepmag": "12.146",
+  "distance": 1.447287945587063,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0079/007987514/kplr007987514-2012088054726_llc.fits",
+  "sha": "1b8cb980feec76ba50b5b1a8b242ee912b6d2c90e7938c90490ba10a6147bf6f"
+ },
+ {
+  "kepid": "8056337",
+  "ra": "299.741610",
+  "dec": "43.825047",
+  "kepmag": "12.994",
+  "distance": 1.4526345744451936,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0080/008056337/kplr008056337-2012088054726_llc.fits",
+  "sha": "b35878264d4961bddb15260447e40a40018bf804ede31a4ada39f18e93d83099"
+ },
+ {
+  "kepid": "8055809",
+  "ra": "299.613160",
+  "dec": "43.861919",
+  "kepmag": "10.373",
+  "distance": 1.5209593088232893,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0080/008055809/kplr008055809-2012088054726_llc.fits",
+  "sha": "ef5e4df8c1164c6132285acf845ff2ddf5fb5efbc1189aff24307922b01002d7"
+ },
+ {
+  "kepid": "8124622",
+  "ra": "299.650600",
+  "dec": "43.959991",
+  "kepmag": "10.827",
+  "distance": 1.4589914601528802,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0081/008124622/kplr008124622-2012088054726_llc.fits",
+  "sha": "683b614a63544261a55736d6d2fdf046da737af594f049d5fce5e144a85cb94b"
+ },
+ {
+  "kepid": "8192892",
+  "ra": "299.722780",
+  "dec": "44.075581",
+  "kepmag": "12.635",
+  "distance": 1.3727641112250273,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0081/008192892/kplr008192892-2012088054726_llc.fits",
+  "sha": "da9f875c42c92db117dd6efc49c48558da8dad245d54a61222114f69410cdb01"
+ },
+ {
+  "kepid": "8325764",
+  "ra": "299.645450",
+  "dec": "44.274899",
+  "kepmag": "10.741",
+  "distance": 1.3838116369527815,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008325764/kplr008325764-2012088054726_llc.fits",
+  "sha": "dfddd80350bd36754bbe72d9f65e915fcba334df5fff886a86475e75a48b11fb"
+ },
+ {
+  "kepid": "8391545",
+  "ra": "299.663240",
+  "dec": "44.376160",
+  "kepmag": "12.935",
+  "distance": 1.3602997025080594,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0083/008391545/kplr008391545-2012088054726_llc.fits",
+  "sha": "8026196886b0b19a055e2413aa7d7b2f4da4ca6946451a9c1965e74d49732f39"
+ },
+ {
+  "kepid": "8456813",
+  "ra": "299.735170",
+  "dec": "44.488884",
+  "kepmag": "11.898",
+  "distance": 1.3056606168879177,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008456813/kplr008456813-2012088054726_llc.fits",
+  "sha": "165424d852b1e57a963e523bfc3ff69b9cf70563bc3dd3d0d8fa3bab59b8a6b0"
+ },
+ {
+  "kepid": "8585664",
+  "ra": "299.718260",
+  "dec": "44.642132",
+  "kepmag": "12.391",
+  "distance": 1.3285793120343143,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0085/008585664/kplr008585664-2012088054726_llc.fits",
+  "sha": "947f0a51ada5528a7c07b9a196f15887136038fa1ef095946bdb759b67982119"
+ },
+ {
+  "kepid": "8714686",
+  "ra": "299.734280",
+  "dec": "44.894711",
+  "kepmag": "12.661",
+  "distance": 1.3730194003485183,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0087/008714686/kplr008714686-2012088054726_llc.fits",
+  "sha": "14680d51510809a8894bdacbb3b2e6550dee8e5a10eed5ea3efb364eefffa635"
+ },
+ {
+  "kepid": "8843313",
+  "ra": "299.657380",
+  "dec": "45.051270",
+  "kepmag": "12.927",
+  "distance": 1.4788807757816151,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0088/008843313/kplr008843313-2012088054726_llc.fits",
+  "sha": "9b6a16529158b2060f6802acb30d14121164754b383531f8d00990688312ec60"
+ },
+ {
+  "kepid": "8843610",
+  "ra": "299.742130",
+  "dec": "45.078129",
+  "kepmag": "11.535",
+  "distance": 1.4351274063352508,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0088/008843610/kplr008843610-2012088054726_llc.fits",
+  "sha": "4d86ba0da2a4057faa47d523d647217fa6849230633826ce385a593966e107fb"
+ },
+ {
+  "kepid": "8979694",
+  "ra": "299.602260",
+  "dec": "45.200298",
+  "kepmag": "12.631",
+  "distance": 1.5776395011662978,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0089/008979694/kplr008979694-2012088054726_llc.fits",
+  "sha": "b939b8e610663fd9a0ad8a672a2832355cf2ed299480d1ddb0aad5f990896eb0"
+ },
+ {
+  "kepid": "8911558",
+  "ra": "299.843900",
+  "dec": "45.190529",
+  "kepmag": "11.323",
+  "distance": 1.4238116410702615,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0089/008911558/kplr008911558-2012088054726_llc.fits",
+  "sha": "2bc2478e4305b20d6eda7eb3a71ad8044044ca10c60596de620a6dd09d0e837c"
+ },
+ {
+  "kepid": "9049219",
+  "ra": "299.683780",
+  "dec": "45.300652",
+  "kepmag": "12.779",
+  "distance": 1.5771990201042876,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0090/009049219/kplr009049219-2012088054726_llc.fits",
+  "sha": "c62df9d92124e681836fa2400513e0ca565e32d8aecfdfffa5c76e59273bbed3"
+ },
+ {
+  "kepid": "9049512",
+  "ra": "299.765660",
+  "dec": "45.351250",
+  "kepmag": "12.458",
+  "distance": 1.5565391457891171,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0090/009049512/kplr009049512-2012088054726_llc.fits",
+  "sha": "a1458e1e79cdeb6b2c4b2af1db72fc3c93eaf7239568bd6d5f39088378cf33ce"
+ },
+ {
+  "kepid": "8981188",
+  "ra": "300.006650",
+  "dec": "45.284973",
+  "kepmag": "11.353",
+  "distance": 1.3799794965638468,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0089/008981188/kplr008981188-2012088054726_llc.fits",
+  "sha": "20e18da00957d6c48054e7968d4ef9d51a95986473a7399e37dea1fd88c6e357"
+ },
+ {
+  "kepid": "8981568",
+  "ra": "300.105040",
+  "dec": "45.290829",
+  "kepmag": "11.938",
+  "distance": 1.3284920785318746,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0089/008981568/kplr008981568-2012088054726_llc.fits",
+  "sha": "d27c1de75395fe557460baaa849cdaa2444b94445a5e4fa0587173008299bf2d"
+ },
+ {
+  "kepid": "9115725",
+  "ra": "299.885100",
+  "dec": "45.459942",
+  "kepmag": "11.061",
+  "distance": 1.554983746881934,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0091/009115725/kplr009115725-2012088054726_llc.fits",
+  "sha": "cb20623508234f207710a722350cae2059f5e234dd11e1dc91a2d40370d70093"
+ },
+ {
+  "kepid": "9051076",
+  "ra": "300.170170",
+  "dec": "45.309090",
+  "kepmag": "12.480",
+  "distance": 1.3046244905887086,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0090/009051076/kplr009051076-2012088054726_llc.fits",
+  "sha": "22b4b46f0aa7db0570a2de5bdc360d0d974f25d64ab1a17099d40f253faa076c"
+ },
+ {
+  "kepid": "9051235",
+  "ra": "300.217220",
+  "dec": "45.356098",
+  "kepmag": "11.543",
+  "distance": 1.3110594697952236,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0090/009051235/kplr009051235-2012088054726_llc.fits",
+  "sha": "d8ee00852aac0f5317722ee24ead28e7529a10d74eae94e78347f368fb5584e6"
+ },
+ {
+  "kepid": "9180003",
+  "ra": "300.043240",
+  "dec": "45.535530",
+  "kepmag": "11.476",
+  "distance": 1.5232852470706622,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0091/009180003/kplr009180003-2012088054726_llc.fits",
+  "sha": "2e3918960f449918628b337072b4272ded93fa5dc71b1a0c5eb19df4b6711e22"
+ },
+ {
+  "kepid": "9243421",
+  "ra": "300.022890",
+  "dec": "45.604710",
+  "kepmag": "12.849",
+  "distance": 1.582445181926313,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0092/009243421/kplr009243421-2012088054726_llc.fits",
+  "sha": "0b46be0e6892ce1d1af58c948a0819c40f1ea555708fbb5f66b609378cb8be1b"
+ },
+ {
+  "kepid": "9243795",
+  "ra": "300.126340",
+  "dec": "45.633549",
+  "kepmag": "12.732",
+  "distance": 1.5545801070686514,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0092/009243795/kplr009243795-2012088054726_llc.fits",
+  "sha": "14787d23d0239fc764f950d09759bb1d4fdf2a494808c6ddf077f1bdbf0fff62"
+ },
+ {
+  "kepid": "9181143",
+  "ra": "300.349980",
+  "dec": "45.543869",
+  "kepmag": "11.901",
+  "distance": 1.3852115435584729,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0091/009181143/kplr009181143-2012088054726_llc.fits",
+  "sha": "1efd254adccdc7bf4d9adae2b5e83c94cbec4b0fda0a8468d906a0a7346d8d3b"
+ },
+ {
+  "kepid": "9181442",
+  "ra": "300.423490",
+  "dec": "45.583481",
+  "kepmag": "11.748",
+  "distance": 1.3854547805098478,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0091/009181442/kplr009181442-2012088054726_llc.fits",
+  "sha": "b3ad1e3c1706014092c022026389e194d5b431e61a9e82b1390adfa4f04e5f4d"
+ },
+ {
+  "kepid": "9306620",
+  "ra": "300.342470",
+  "dec": "45.764740",
+  "kepmag": "12.909",
+  "distance": 1.5665215270632111,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0093/009306620/kplr009306620-2012088054726_llc.fits",
+  "sha": "71503698e4a0dd322cde6639fec14570fa1d9a04ac4aa24e2008168116acee39"
+ },
+ {
+  "kepid": "9307073",
+  "ra": "300.479490",
+  "dec": "45.722012",
+  "kepmag": "10.864",
+  "distance": 1.478885178625521,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0093/009307073/kplr009307073-2012088054726_llc.fits",
+  "sha": "cd8b3ffccab59640aacfa75288a019a71b93a43ddc042269c3f0e9c950e26a9e"
+ },
+ {
+  "kepid": "9245283",
+  "ra": "300.568270",
+  "dec": "45.654049",
+  "kepmag": "10.080",
+  "distance": 1.3886265473853352,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0092/009245283/kplr009245283-2012088054726_llc.fits",
+  "sha": "7694ae6d0f4104ff8ad7d93590045223cc9671239da1a5e89be8749c59eef9aa"
+ },
+ {
+  "kepid": "9245440",
+  "ra": "300.608800",
+  "dec": "45.664322",
+  "kepmag": "12.706",
+  "distance": 1.3832697402359142,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0092/009245440/kplr009245440-2012088054726_llc.fits",
+  "sha": "5659a0bc12d82c5053737da4e9e8da8f72f5f986dc2425e86b8504f1f5234d7a"
+ },
+ {
+  "kepid": "9245879",
+  "ra": "300.725740",
+  "dec": "45.644585",
+  "kepmag": "12.031",
+  "distance": 1.327258874117802,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0092/009245879/kplr009245879-2012088054726_llc.fits",
+  "sha": "2275845da6e2a411c3c6539c1cf5322cfcaa73abf6310f9845814e473474fb3f"
+ },
+ {
+  "kepid": "9307887",
+  "ra": "300.735290",
+  "dec": "45.787018",
+  "kepmag": "12.400",
+  "distance": 1.4530737237494629,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0093/009307887/kplr009307887-2012088054726_llc.fits",
+  "sha": "87b79f8d606ebcc785079f6aa6ec83b996718536ccf7acf7e4e3f079325d67ac"
+ },
+ {
+  "kepid": "9308124",
+  "ra": "300.802700",
+  "dec": "45.721481",
+  "kepmag": "12.045",
+  "distance": 1.3741655386624276,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0093/009308124/kplr009308124-2012088054726_llc.fits",
+  "sha": "75ef9acb35ed461c4493df212e069abcb98aeca082bb28fe3d68c74a10f5ee28"
+ },
+ {
+  "kepid": "9430843",
+  "ra": "300.752590",
+  "dec": "45.935616",
+  "kepmag": "11.162",
+  "distance": 1.5855016132800244,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0094/009430843/kplr009430843-2012088054726_llc.fits",
+  "error": "404"
+ },
+ {
+  "kepid": "9246604",
+  "ra": "300.920720",
+  "dec": "45.688240",
+  "kepmag": "12.109",
+  "distance": 1.3125653915626596,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0092/009246604/kplr009246604-2012088054726_llc.fits",
+  "error": "404"
+ }
+]

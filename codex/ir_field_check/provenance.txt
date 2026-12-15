@@ -1,0 +1,7 @@
+infraredmotion/controls.csv 26df2c5ea73ee44b7afd611f7f90c49ce949e7861cbc0a1aa5de462dbdd850ca
+infraredcolor/controlcolor.csv e78a8ef1981ce3dcb8a34c0ab2396146a05e64d34954dff70ae4a445a386121e
+infraredmotion/gaia.csv b93d356e6bf85b991312a6b6aa28a7c6d147a1b07b1a5a11fcafac3691a3d8d5
+infraredcolor/unwise.csv 1be391a15a7e84967917d90cdf763d6a22fbdcfbccb9b2fe93f723290b2599fe
+infraredmotion/unwise.csv 12082b7551b07960832de86766e74b2a7039dd13a4cce5ce839f3561727cf1d6
+listed 130 raw_rows 5043 color_controls 128 retained 128 excluded {'pairs_10': 1, 'pairs_11': 1}
+included color table rows 4352 of 4352

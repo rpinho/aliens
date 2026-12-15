@@ -1,0 +1,6 @@
+08b827b3 matched [('1SCI', np.int64(105), np.int64(102))] header WCS 94.712 106.935
+requested [(0, 'NIR_J'), (1, 'NIR_H'), (6, 'NIR_J')] EUC_NIR_C-LARGEFLAT_H_20250414T184528.455820Z.fits.gz
+31ad6806 matched [('18SCI', np.int64(105), np.int64(103))] header WCS 95.456 106.19
+requested [(12, 'VIS'), (17, 'NIR_Y'), (18, 'NIR_Y')] EUC_NIR_C-LARGEFLAT_Y_20250414T184505.762567Z.fits.gz
+c58169ec matched [('14SCI', np.int64(105), np.int64(103))] header WCS 94.622 106.646
+requested [(13, 'NIR_Y'), (14, 'NIR_H')] EUC_NIR_C-LARGEFLAT_H_20250414T184528.455820Z.fits.gz

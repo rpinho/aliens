@@ -1,0 +1,37 @@
+[
+ {
+  "key": "visits",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+obs_collection%2Cobs_id%2Cinstrument_name%2Cem_min%2Cem_max%2Ct_min%2Ct_max+FROM+ivoa.obscore+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C78.44380169%2C-25.186525%29%2Cs_region%29+AND+obs_collection+IN+%28%27wise_allsky%27%2C%27wise_3bandcryo%27%29",
+  "sha": "4d1354848527444bb7b96d94f3f3de610634c8b83767d4f4b06c251c636c28a3"
+ },
+ {
+  "key": "log",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+1+%2A+FROM+allsky_4band_p1bm_frm",
+  "sha": "5aa93a46a37ab1d59faedcf8695e18564ea11c4cf72ca3ae583920a5814ddac8"
+ },
+ {
+  "key": "trilog",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+1+%2A+FROM+allsky_3band_p1bm_frm",
+  "sha": "9f937d58216eb80e5f2d75edb5a24a1fa82ca5f22a77a08a5791ef0529caf064"
+ },
+ {
+  "key": "trimeta",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+table_name+FROM+TAP_SCHEMA.tables+WHERE+table_name+LIKE+%27%253band%25frm%25%27",
+  "sha": "1bff85fa968db963e05486f3a55f7e5b71446ae981a2a89bf66c5e8c882222bb"
+ },
+ {
+  "key": "gaias",
+  "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cruwe+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C78.44380169%2C-25.186525%2C0.48%29%29+AND+phot_g_mean_mag%3C19+AND+pmra+IS+NOT+NULL",
+  "sha": "ceb29353b281f4589dca6cdf8aac68165ccc289acbbf253a247e3c2b811374d0"
+ },
+ {
+  "key": "gemini",
+  "url": "https://archive.gemini.edu/jsonsummary/ra=78.4438/dec=-25.18652/sr=600",
+  "error": "403 Client Error: Access Forbidden for This Resource for url: https://archive.gemini.edu/jsonsummary/ra=78.4438/dec=-25.18652/sr=600"
+ },
+ {
+  "key": "mastcheck",
+  "url": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+COUNT%28%2A%29+AS+n+FROM+ivoa.obscore+WHERE+obs_collection%3D%27JWST%27+AND+s_ra+BETWEEN+78.243+AND+78.644+AND+s_dec+BETWEEN+-25.387+AND+-24.986",
+  "sha": "9ae66e3bab420820f5c6309acfc88f514da53a349060f7de86cce8ccc974e106"
+ }
+]

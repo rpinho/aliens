@@ -1,0 +1,50 @@
+cache/72331.json: OK
+cache/72331.npy: OK
+cache/72333.json: OK
+cache/72333.npy: OK
+cache/72335.json: OK
+cache/72335.npy: OK
+cache/72337.json: OK
+cache/72337.npy: OK
+cache/72339.json: OK
+cache/72339.npy: OK
+cache/72341.json: OK
+cache/72341.npy: OK
+deliver/times.json: OK
+deliver/interim.json: OK
+2048 injected, shifted, rate-corrupt, random pairs, time-reversed 2048 0 0 19 111
+early 2048 perfect lines with rounded training bins, worst-row misses (bins) [12, 1560, 474, 2]
+late 2048 perfect lines with rounded training bins, worst-row misses (bins) [22, 1418, 595, 13]
+off 2048 perfect lines with rounded training bins, worst-row misses (bins) [75, 1973]
+largest linear, quadratic bin magnitudes over box 2518.1796349766814 21169.554473297638
+strict upper bounds after gate, linear and quadratic bins 1008.9582834510073 1091.7307349595026
+2048 injected, wide random noise, row scramble, correct peak, wrong frequency 2048 0 0 2048 0
+compact peaks, perturbation fits [-7, -46, -84] 27 27
+early worst-row displacements [1, 8, 6, 6, 3, 3]
+late worst-row displacements [1, 8, 4, 8, 0, 6]
+off worst-row displacements [1, 16, 10]
+early preliminary compact forecast (68.78283, 0, True)
+perturbation score range, count passing nominal threshold 12.75761 213.12625 27
+compact peaks, perturbation fits [-7, -46, -84] 27 27
+early worst-row displacements [1, 8, 6, 6, 3, 3]
+late worst-row displacements [1, 8, 4, 8, 0, 6]
+off worst-row displacements [1, 16, 10]
+largest row fraction 0.0753439457752881 dominant scan 0.7998985905205126
+positive 76 96 median 3.1246997000095122
+clipped (17.23275, 0, True)
+full ge 6 best shifts [-3 -4 -2 -5 -1 -6  0 -7  1 -8  2 -9]
+27 HIP47513 48.043 (0.59975, 830, False) pred 107.71 best 101 0.14 8.34 local 101 0.14 8.34 row extrema 10 -1.38 2.92
+28 HIP46367 55.302 (3.75656, 1, False) pred 89.96 best 85 0.14 100.48 local 85 0.14 100.48 row extrema 10 -1.32 5.52
+29 HIP47513 48.043 (-0.71916, 2302, False) pred 72.26 best 68 0.12 19.67 local 68 0.12 19.67 row extrema 8 -1.9 1.71
+30 HIP46447 54.565 (17.94736, 0, True) pred 54.66 best 51 0.14 159.05 local 51 0.14 159.05 row extrema 16 2.17 20.46
+31 HIP47513 48.043 (11.61351, 0, True) pred 37.06 best 35 0.14 13.25 local 35 0.14 13.25 row extrema 16 1.77 8.43
+32 HIP46454 53.142 (141.22685, 0, True) pred 19.61 best 19 0.14 111.73 local 19 0.14 111.73 row extrema 16 38.82 90.54
+shuffled ge 293 4096
+early linear fit [-0.0474472  -6.45831576] Hz/s 0.13453670352857916 early residual [-0.15193843  0.45458228  0.01365579 -0.52216511 -0.05798601  0.26385148] training residual [-0.54168424 -3.95628273 -5.51683157]
+removed scan 27 (75.21428, 0, True)
+removed scan 28 (72.12732, 0, True)
+removed scan 29 (74.48775, 0, True)
+removed scan 30 (68.29948, 0, True)
+removed scan 31 (70.91532, 0, True)
+removed scan 32 (14.37064, 0, True)
+early-only center residual Hz [1.536, 11.218, 15.643]

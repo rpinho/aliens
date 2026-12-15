@@ -1,0 +1,56 @@
+{
+ "center_freq": 2300.390625,
+ "decl": 39.2794427778,
+ "file_type": "HDF5",
+ "id": 67675,
+ "md5sum": "63963931d59b92cbe2a49df3e83ac6bc",
+ "mjd": 57823.30351851852,
+ "quality": "Ungraded",
+ "ra": 191.2453291667,
+ "size": 17374670457,
+ "target": "HIP62207",
+ "telescope": "GBT",
+ "tempX": "Unknown",
+ "tempY": "Unknown",
+ "url": "https://bldata.berkeley.edu/pipeline/AGBT17A_999_21/holding/spliced_blc0001020304050607_guppi_57823_26225_HIP62207_0012.gpuspec.0000.h5",
+ "utc": "Sat, 11 Mar 2017 07:17:04 GMT",
+ "header": {
+  "DIMENSION_LABELS": [
+   "frequency",
+   "feed_id",
+   "time"
+  ],
+  "az_start": 0.0,
+  "data_type": 1,
+  "fch1": 2802.83203125,
+  "foff": -2.7939677238464355e-06,
+  "machine_id": 20,
+  "nbits": 32,
+  "nchans": 359661568,
+  "nifs": 1,
+  "source_name": "HIP62207",
+  "src_dej": 39.27944277777778,
+  "src_raj": 12.749688611111111,
+  "telescope_id": 6,
+  "tsamp": 18.253611008,
+  "tstart": 57823.30353009259,
+  "za_start": 0.0
+ },
+ "shape": [
+  16,
+  1,
+  359661568
+ ],
+ "chunks": [
+  1,
+  1,
+  1048576
+ ],
+ "reads": [
+  [
+   0,
+   65536,
+   "8ef69536a3e6685360d986d4e601d77548b39b6e07e419b5456a9d6e2dd3a843"
+  ]
+ ]
+}

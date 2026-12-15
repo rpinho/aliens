@@ -1,0 +1,8 @@
+relative 0 gaussian target 2.222 controls 69 abs >= target 1 similar 38 1
+relative 0 empirical target 2.022 controls 69 abs >= target 3 similar 38 3
+relative 1 gaussian target 1.07 controls 35 abs >= target 29 similar 20 16
+relative 1 empirical target 2.079 controls 35 abs >= target 15 similar 20 8
+loose_relative 0 gaussian target 2.129 controls 72 abs >= target 2 similar 39 2
+loose_relative 0 empirical target 2.024 controls 72 abs >= target 3 similar 39 3
+loose_relative 1 gaussian target -5.14 controls 47 abs >= target 2 similar 28 2
+loose_relative 1 empirical target -3.577 controls 47 abs >= target 7 similar 28 5

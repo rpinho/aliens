@@ -1,0 +1,92 @@
+table_name,column_name,description
+gaiadr4.nss_resolved_pair,physical_flags,Physical flags characterising the solution
+gaiadr4.nss_resolved_pair,solution_id,Solution Identifier
+gaiadr4.nss_resolved_pair,correlations,Vector form of the upper triangle of the correlation matrix
+gaiadr4.nss_resolved_pair,delta_bic_not_retained_models,Delta BIC with respect to the other (non-adopted) models
+gaiadr4.nss_resolved_pair,solution_type,NSS model adopted
+gaiadr4.nss_resolved_pair,derivative_acceleration_ra_diff_error,Standard error of the difference in the time derivative of the acceleration in right ascension
+gaiadr4.nss_resolved_pair,dec_diff_error,Standard error on the declination offset between the secondary and the primary source
+gaiadr4.nss_resolved_pair,acceleration_dec_diff_error,Standard error of the difference in acceleration in declination
+gaiadr4.nss_resolved_pair,pmra_diff_error,Standard error in the difference in proper motion in right ascension between the secondary and the primary source
+gaiadr4.nss_resolved_pair,acceleration_dec_diff,Difference in acceleration in declination between the secondary and the primary source
+gaiadr4.nss_resolved_pair,pmra_primary,Proper motion in right ascension direction of the primary source
+gaiadr4.nss_resolved_pair,ra_offset_diff,Difference in the offsets in right ascension
+gaiadr4.nss_resolved_pair,ra_primary_offset_error,Standard error of right ascension offset of the primary source
+gaiadr4.nss_resolved_pair,dec_offset_diff,Difference in the offsets in declination
+gaiadr4.nss_resolved_pair,acceleration_ra_diff,Difference in acceleration in right ascension between the secondary and the primary source
+gaiadr4.nss_resolved_pair,dec_offset_diff_error,Standard error of difference of declination offsets beween the secondary and primary sources
+gaiadr4.nss_resolved_pair,dec_primary_error,Standard error of declination of the primary source
+gaiadr4.nss_resolved_pair,dec_primary_offset_error,Standard error of declination offset of the primary source
+gaiadr4.nss_resolved_pair,derivative_acceleration_dec_diff,Difference in time derivative of the acceleration (jerk) in declination between the secondary and the primary source
+gaiadr4.nss_resolved_pair,derivative_acceleration_ra_diff,Difference in time derivative of the acceleration (jerk) in right ascension between the secondary and the primary source
+gaiadr4.nss_resolved_pair,ra_diff_error,Standard error on the right ascension offset between the secondary and the primary source
+gaiadr4.nss_resolved_pair,derivative_acceleration_dec_diff_error,Standard error of the difference in the time derivative of the acceleration in declination
+gaiadr4.nss_resolved_pair,pmra_primary_error,Standard error of proper motion in right ascension direction of the primary source
+gaiadr4.nss_resolved_pair,acceleration_ra_diff_error,Standard error of the difference in acceleration in right ascension
+gaiadr4.nss_resolved_pair,pmdec_primary,Proper motion in declination direction of the primary source
+gaiadr4.nss_resolved_pair,ra_offset_diff_error,Standard error of difference of right ascension offsets beween the secondary and primary sources
+gaiadr4.nss_resolved_pair,pmdec_diff,Difference in proper motion in declination between the secondary and the primary source
+gaiadr4.nss_resolved_pair,pmdec_diff_error,Standard error in the difference in proper motion in declination between the secondary and the primary source
+gaiadr4.nss_resolved_pair,pmdec_primary_error,Standard error of proper motion in declination direction of the primary source
+gaiadr4.nss_resolved_pair,pmra_diff,Difference in proper motion in right ascension between the secondary and the primary source
+gaiadr4.nss_resolved_pair,ra_primary_error,Standard error of right ascension of the primary source
+gaiadr4.nss_resolved_pair,dec_diff,Declination offset between the secondary and the primary source
+gaiadr4.nss_resolved_pair,dec_primary,Declination of the primary source
+gaiadr4.nss_resolved_pair,dec_primary_offset,Offset in declination between the primary component and its reference position
+gaiadr4.nss_resolved_pair,ra_diff,Right ascension offset between the secondary and the primary source
+gaiadr4.nss_resolved_pair,ra_primary,Right ascension of the primary source
+gaiadr4.nss_resolved_pair,ra_primary_offset,Offset in right ascension between the primary component and its reference position
+gaiadr4.nss_resolved_pair,bic,BIC of the solution
+gaiadr4.nss_resolved_pair,astrometric_n_good_obs_al_primary,Total astrometric transit observations in AL actually used for the primary source
+gaiadr4.nss_resolved_pair,num_used_primary,Number of used (binned CCD) along-scan transits used for the primary source
+gaiadr4.nss_resolved_pair,astrometric_n_obs_al_primary,Total astrometric transit observations in AL considered for the primary source
+gaiadr4.nss_resolved_pair,fractional_mass_from_derivative_acceleration,Fractional mass derived from the derivative of the acceleration
+gaiadr4.nss_resolved_pair,n_outliers,Number of outliers of the solution
+gaiadr4.nss_resolved_pair,derivative_acceleration_dec_primary,Time derivative of the accel. in DEC of the primary source
+gaiadr4.nss_resolved_pair,accelerations_angle,Angle between primary and secondary acceleration vectors at the reference epoch
+gaiadr4.nss_resolved_pair,derivative_acceleration_dec_primary_error,Standard error of Time derivative of the acceleration (jerk) in declination of the primary source
+gaiadr4.nss_resolved_pair,chi2_with_astrometric_jitter,chi2 with astrometric jitter for the solution
+gaiadr4.nss_resolved_pair,astrometric_n_good_obs_al_secondary,Total astrometric transit observations in AL actually used for the secondary source
+gaiadr4.nss_resolved_pair,curvature_relative_motion_significance,Significance of the relative-motion curvature
+gaiadr4.nss_resolved_pair,derivative_acceleration_ra_primary,Time derivative of the accel. in RA of the primary source
+gaiadr4.nss_resolved_pair,gof_with_astrometric_jitter,Goodness of fit with astrometric jitter
+gaiadr4.nss_resolved_pair,tuwe_primary,Transit unit-weight error for the primary
+gaiadr4.nss_resolved_pair,flags,Quality flags for the achieved NSS solution
+gaiadr4.nss_resolved_pair,acceleration_ra_primary,Acceleration in RA of the primary source
+gaiadr4.nss_resolved_pair,astrometric_jitter,Uncorrelated astrometric jitter term
+gaiadr4.nss_resolved_pair,astrometric_n_obs_al_secondary,Total astrometric transit observations in AL considered for the secondary source
+gaiadr4.nss_resolved_pair,curvature_relative_motion,Curvature of the relative motion
+gaiadr4.nss_resolved_pair,derivative_acceleration_ra_primary_error,Standard error of Time derivative of the acceleration (jerk) in right ascension of the primary source
+gaiadr4.nss_resolved_pair,fractional_mass_from_acceleration,Fractional mass derived from the acceleration
+gaiadr4.nss_resolved_pair,gof_without_astrometric_jitter,Goodness of fit without astrometric jitter
+gaiadr4.nss_resolved_pair,parallax_significance,Significance of the parallax
+gaiadr4.nss_resolved_pair,primary_inv_companion_mass_low_lim,Lower limit on mass of invisible companion to primary
+gaiadr4.nss_resolved_pair,rv_primary_used_in_astrometry,Radial velocity used for perspective acceleration correction
+gaiadr4.nss_resolved_pair,perspective_accel_in_secondary,Set if the input data of the secondary component has been modified to account for the perspective acceleration correction
+gaiadr4.nss_resolved_pair,acceleration_dec_primary_error,Standard error of Acceleration in DEC of the primary source
+gaiadr4.nss_resolved_pair,separation,Angular separation at the reference epoch
+gaiadr4.nss_resolved_pair,rv_used,Availability and use of radial velocity
+gaiadr4.nss_resolved_pair,obj_func_value,Value of the objective function at the solution
+gaiadr4.nss_resolved_pair,acceleration_ra_primary_error,Standard error of Acceleration in RA of the primary source
+gaiadr4.nss_resolved_pair,acceleration_dec_primary,Acceleration in DEC of the primary source
+gaiadr4.nss_resolved_pair,total_mass_from_separation_au,Total mass
+gaiadr4.nss_resolved_pair,num_used_secondary,Number of used (binned CCD) along-scan transits used for the secondary source
+gaiadr4.nss_resolved_pair,efficiency,"The efficiency of the solution, measuring the total amount of correlation between the fitted parameters"
+gaiadr4.nss_resolved_pair,tuwe_secondary,Transit unit-weight error for the secondary
+gaiadr4.nss_resolved_pair,standard_dev_residual_al_primary,Standard deviation of the AL residuals for component 1
+gaiadr4.nss_resolved_pair,secondary_inv_companion_mass_low_lim,Lower limit on mass of invisible companion to secondary
+gaiadr4.nss_resolved_pair,perspective_accel_in_primary,Set if the input data of the primary component has been modified to account for the perspective acceleration correction
+gaiadr4.nss_resolved_pair,radius_vector_acceleration_angle,Angle between separation vector and acceleration vector (of primary) at the reference epoch
+gaiadr4.nss_resolved_pair,rv_secondary_used_in_astrometry,Radial velocity used for perspective acceleration correction
+gaiadr4.nss_resolved_pair,significance_of_additional_parameters,significance of parameters added in the present model
+gaiadr4.nss_resolved_pair,standard_dev_residual_al_secondary,Standard deviation of the AL residuals for component 2
+gaiadr4.nss_resolved_pair,dec_barycentre,Barycentre declination at the reference epoch
+gaiadr4.nss_resolved_pair,parallax,Parallax of the primary source
+gaiadr4.nss_resolved_pair,parallax_error,Standard error of parallax of the primary source
+gaiadr4.nss_resolved_pair,pmdec_barycentre,Average proper motion of barycentre in declination
+gaiadr4.nss_resolved_pair,pmra_barycentre,Average proper motion of barycentre in right ascension
+gaiadr4.nss_resolved_pair,position_angle,Position angle of the secondary as seen from the primary at the reference epoch
+gaiadr4.nss_resolved_pair,ra_barycentre,Barycentre right ascension at the reference epoch
+gaiadr4.nss_resolved_pair,separation_au,Linear separation at the reference epoch
+gaiadr4.nss_resolved_pair,source_id,Source Identifier for the primary source
+gaiadr4.nss_resolved_pair,source_id_secondary,Source Identifier for the secondary source

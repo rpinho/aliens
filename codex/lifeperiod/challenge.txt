@@ -1,0 +1,5 @@
+Q13 peak depth divided by quarter median 0.00366834
+P5 midpoint finite SAP flags (array([ 384, 8448, 8576], dtype=int32), array([ 1,  2, 17]))
+2461419.8 2027-01-14T07:14:09.142
+2461421.8 2027-01-16T07:14:13.069
+2461421.46 2027-01-15T23:04:36.420

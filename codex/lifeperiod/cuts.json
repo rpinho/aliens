@@ -1,0 +1,17 @@
+[
+ {
+  "sector": 75,
+  "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=301.564386&dec=44.456886&x=5&y=5&units=px&sector=75",
+  "sha": "8eca8a7ae5170bf87bd8807f23f52feca1ebd3d2f914a0bcb5571b54718842b5"
+ },
+ {
+  "sector": 81,
+  "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=301.564386&dec=44.456886&x=5&y=5&units=px&sector=81",
+  "sha": "f9a077efc25bf6975564ca44179af6644045ba614264aa7000fb019785758b90"
+ },
+ {
+  "sector": 82,
+  "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=301.564386&dec=44.456886&x=5&y=5&units=px&sector=82",
+  "sha": "f3d2877e2107a05bd0cc26855ed5fb3ee5353296e5ab9c53fe66a11beb7c8c70"
+ }
+]

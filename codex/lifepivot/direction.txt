@@ -1,0 +1,13 @@
+Z 0.38 S/N, N, excess, angle, max control, count, pass 30.32 27 0.12314 0 0.08547 0 True
+Z 0.3 S/N, N, excess, angle, max control, count, pass 30.32 27 0.11615 0 0.07039 0 True
+Z 0.5 S/N, N, excess, angle, max control, count, pass 30.32 27 0.1277 0 0.10512 0 True
+Y 0.38 S/N, N, excess, angle, max control, count, pass 17.94 28 0.18463 0 0.15402 0 True
+Y 0.3 S/N, N, excess, angle, max control, count, pass 17.94 28 0.1741 0 0.15407 0 True
+Y 0.5 S/N, N, excess, angle, max control, count, pass 17.94 28 0.1874 0 0.15779 0 True
+J no valid target, usable 28
+H no valid target, usable 27
+Ks no valid target, usable 25
+J1 no valid target, usable 28
+J2 no valid target, usable 26
+J3 no valid target, usable 13
+J4 no valid target, usable 26

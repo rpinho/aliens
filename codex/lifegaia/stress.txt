@@ -1,0 +1,28 @@
+visits 98
+clusters 62
+extra uas 0 false /4096 24
+amp 0.0341 any, correct maximum above threshold, >=9 advantage 4064 2712 0
+amp 0.0504 any, correct maximum above threshold, >=9 advantage 4096 3046 9
+amp 0.0667 any, correct maximum above threshold, >=9 advantage 4096 3286 124
+extra uas 30 false /4096 28
+amp 0.0341 any, correct maximum above threshold, >=9 advantage 2482 1437 0
+amp 0.0504 any, correct maximum above threshold, >=9 advantage 3967 2508 0
+amp 0.0667 any, correct maximum above threshold, >=9 advantage 4096 2757 0
+extra uas 60 false /4096 46
+amp 0.0341 any, correct maximum above threshold, >=9 advantage 633 328 0
+amp 0.0504 any, correct maximum above threshold, >=9 advantage 1895 1065 0
+amp 0.0667 any, correct maximum above threshold, >=9 advantage 3261 1975 0
+visits 91
+clusters 58
+extra uas 0 false /4096 52
+amp 0.0341 any, correct maximum above threshold, >=9 advantage 3963 2602 0
+amp 0.0504 any, correct maximum above threshold, >=9 advantage 4095 2991 11
+amp 0.0667 any, correct maximum above threshold, >=9 advantage 4096 3244 101
+extra uas 30 false /4096 54
+amp 0.0341 any, correct maximum above threshold, >=9 advantage 1968 1115 0
+amp 0.0504 any, correct maximum above threshold, >=9 advantage 3713 2307 0
+amp 0.0667 any, correct maximum above threshold, >=9 advantage 4089 2762 1
+extra uas 60 false /4096 45
+amp 0.0341 any, correct maximum above threshold, >=9 advantage 475 236 0
+amp 0.0504 any, correct maximum above threshold, >=9 advantage 1463 826 0
+amp 0.0667 any, correct maximum above threshold, >=9 advantage 2723 1613 0

@@ -1,0 +1,56 @@
+{
+ "data": [
+  {
+   "center_freq": 1475.09765625,
+   "decl": 14.97528,
+   "file_type": "HDF5",
+   "id": 517174,
+   "md5sum": "eaf294a9f5f5968e4c31e984645cfd80",
+   "mjd": 57543.201944444445,
+   "quality": "Ungraded",
+   "ra": 210.73666,
+   "size": 15359401782,
+   "target": "HIP68634",
+   "telescope": "GBT",
+   "tempX": "Unknown",
+   "tempY": "Unknown",
+   "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_213/holding/spliced_blc0001020304050607_guppi_57543_17448_HIP68634_0057.gpuspec.0000.h5",
+   "utc": "Sat, 04 Jun 2016 04:50:48 GMT"
+  },
+  {
+   "center_freq": 1475.09765625,
+   "decl": 14.97528,
+   "file_type": "HDF5",
+   "id": 517175,
+   "md5sum": "88d254902b67a04d983df12d115bcc57",
+   "mjd": 57543.201944444445,
+   "quality": "Ungraded",
+   "ra": 210.73666,
+   "size": 241910613,
+   "target": "HIP68634",
+   "telescope": "GBT",
+   "tempX": "Unknown",
+   "tempY": "Unknown",
+   "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_213/holding/spliced_blc0001020304050607_guppi_57543_17448_HIP68634_0057.gpuspec.0002.h5",
+   "utc": "Sat, 04 Jun 2016 04:50:48 GMT"
+  },
+  {
+   "center_freq": 1475.09765625,
+   "decl": 14.97528,
+   "file_type": "HDF5",
+   "id": 517176,
+   "md5sum": "4933a3aab19df6d6329ba057f8fec224",
+   "mjd": 57543.201944444445,
+   "quality": "Ungraded",
+   "ra": 210.73666,
+   "size": 715938561,
+   "target": "HIP68634",
+   "telescope": "GBT",
+   "tempX": "Unknown",
+   "tempY": "Unknown",
+   "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_213/holding/spliced_blc0001020304050607_guppi_57543_17448_HIP68634_0057.gpuspec.8.0001.h5",
+   "utc": "Sat, 04 Jun 2016 04:50:48 GMT"
+  }
+ ],
+ "result": "success"
+}

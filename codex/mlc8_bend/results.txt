@@ -1,0 +1,9 @@
+2048 synthetic exact, rounded, mismatched, reversed, noise [np.int64(2048), np.int64(1172), np.int64(32), np.int64(0), np.int64(0)]
+midpoint channel error [-4.4100e-01  3.4003e+02 -1.1000e-02 -4.2830e+00 -4.9920e+00 -7.1040e+00]
+all 7.450299148407481 0 5 True
+first 9.046786995560279 0 3 True
+last 0.7672382447731637 660 2 False
+drop scores [4.4062 5.9082 6.3907 7.8672 7.5581 8.1303]
+scan and row shuffle ties or exceedances 3 21
+integer 27 passed 9 at least nominal 4 score percentiles [-1.296  0.922 11.691]
+fractional 4096 passed 3008 at least nominal 1493 score percentiles [ 1.229  6.58  13.707]

@@ -1,0 +1,45 @@
+4096 white noise planted scrambled [   2 4096    0]
+elapsed s [2403 2753 3103 3454 3805 4152 4523 4861 5199 5543 5887 6222] primary bin relative [-212 -215 -218 -221 -224 -227 -230 -233 -236 -239 -242 -245]
+scans ['HIP100511', 'HIP99452', 'HIP100511', 'HIP99464', 'HIP100511', 'HIP99607']
+lastpair 3 score, stronger shifts, votes, clock rank, pass 4.14928 7 6 1 True
+scan scores [1.6018 2.407  1.4313 1.3503 1.387  2.0726]
+mean row win fraction 0.611455 displacements winning half or more 13
+injection 0.5 power screen only 363
+injection 1 power screen only 2858
+injection 2 power screen only 3010
+lastpair 1 score, stronger shifts, votes, clock rank, pass 4.14934 2 6 2 True
+lastpair 5 score, stronger shifts, votes, clock rank, pass 4.50628 6 6 2 True
+linear 3 score, stronger shifts, votes, clock rank, pass 3.58594 9 4 5 False
+quadratic 3 score, stronger shifts, votes, clock rank, pass 1.7179 149 6 142 False
+published 3 score, stronger shifts, votes, clock rank, pass -0.37767 1941 3 495 False
+minus1 3 score, stronger shifts, votes, clock rank, pass 5.47369 4 6 1 True
+plus1 3 score, stronger shifts, votes, clock rank, pass 2.7599 17 4 54 False
+scans ['HIP101955', 'HIP100962', 'HIP101955', 'HIP101046', 'HIP101955', 'HIP101114']
+lastpair 3 score, stronger shifts, votes, clock rank, pass 3.8147 15 6 17 False
+scan scores [2.5001 1.3692 2.1047 0.7208 1.0712 1.7362]
+mean row win fraction 0.597657 displacements winning half or more 21
+injection 0.5 power screen only 341
+injection 1 power screen only 2827
+injection 2 power screen only 3010
+lastpair 1 score, stronger shifts, votes, clock rank, pass 1.72187 157 5 123 False
+lastpair 5 score, stronger shifts, votes, clock rank, pass 4.23387 17 6 9 False
+linear 3 score, stronger shifts, votes, clock rank, pass 0.10271 1384 4 462 False
+quadratic 3 score, stronger shifts, votes, clock rank, pass -0.11804 1656 3 330 False
+published 3 score, stronger shifts, votes, clock rank, pass 0.29715 1176 4 395 False
+minus1 3 score, stronger shifts, votes, clock rank, pass 2.67731 20 6 50 False
+plus1 3 score, stronger shifts, votes, clock rank, pass 3.94431 17 6 10 False
+9 HIP100511 peak relative Hz, drift, score, block rank 981.084 -0.04 4.167 16
+10 HIP99452 peak relative Hz, drift, score, block rank 615.304 0.08 4.384 8
+11 HIP100511 peak relative Hz, drift, score, block rank 470.694 0.07 4.101 15
+12 HIP99464 peak relative Hz, drift, score, block rank 1176.734 0.04 4.477 4
+13 HIP100511 peak relative Hz, drift, score, block rank 388.464 0.1 4.085 16
+14 HIP99607 peak relative Hz, drift, score, block rank 337.425 -0.06 4.844 2
+15 HIP101955 peak relative Hz, drift, score, block rank 1120.024 0.09 4.047 18
+16 HIP100962 peak relative Hz, drift, score, block rank 1037.794 -0.1 4.174 10
+17 HIP101955 peak relative Hz, drift, score, block rank 368.615 0.06 4.065 21
+18 HIP101046 peak relative Hz, drift, score, block rank 476.365 0.16 4.489 9
+19 HIP101955 peak relative Hz, drift, score, block rank 663.508 -0.1 5.225 3
+20 HIP101114 peak relative Hz, drift, score, block rank 1094.504 0.2 3.862 23
+secondary qualifying displacement -5600 relative Hz [16068.8 16068.8 16068.8 16068.8 16068.8 16068.8 16068.8 16068.8 16068.8
+ 16068.8 16068.8 16068.8] max error 0.0 peak scores [24.69 21.2  24.27 21.89 23.94 25.22 33.1  40.73 40.96 38.69 42.73 41.74]
+central wins each half, max error, pass, control passes 0 0 279.8868 False 1

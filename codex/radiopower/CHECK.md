@@ -1,0 +1,5 @@
+# Stress tests after reading sweep.csv
+
+1. Recheck all late primary offsets at each primary amplitude using direct seven-channel addition, with fixed and then recalculated per-row scaling for a subset. Run independent planted amplitude, zero, half-cycle and random row controls with two seeds. Check known leakage when a shuffled template overlaps the tested channels.
+2. Scans 39, 41 and 43 share pointing HIP66459. Compare just 41 and 43 to a profile from 39 alone and the weaker 40 alone. Inspect same-pointing and other late scans separately. Quantify spread under resampling four-row contiguous blocks within the 39–40 scans. This is descriptive drift in fitted profile strength, with too few independent scans for precise uncertainty.
+3. As an exploratory stress test, evaluate nearby deviations up to ±128 channels using one offset throughout 41–44, with common-shift control maxima over disjoint intervals. Include individual late scans. Never refit the original line or report a detection from a scan of offsets.

@@ -1,0 +1,12 @@
+injection 0 hits and scrambled 0 0
+injection 12 hits and scrambled 4096 0
+tested offsets 1006589 cells over 8 0
+max coincident old new all 0 0 0 pass old new both 0 0 0
+coarse repeated feature bins ≥8 strong rows on ≥3 scans, lower edges
+[(520192, 18, 14), (649216, 15, 3), (737280, 5, 1)]
+per scan >8 count old new [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+spacing 87500 scans 18 peak 3.6493 as strong 3594 of 4096
+spacing 87500 scans 14 peak 3.8281 as strong 2515 of 4096
+spacing 87547 scans 18 peak 3.9597 as strong 2235 of 4096
+spacing 87547 scans 14 peak 3.9544 as strong 1905 of 4096
+randomized max repeated, trials pass 0 0

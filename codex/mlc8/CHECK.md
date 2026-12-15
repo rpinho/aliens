@@ -1,0 +1,1 @@
+Before opening the first array, added descriptive sign checks. Anchor both published drifts at 1724970630 Hz at the first scan start. Reversing time for sensitivity reverses the rows in each scan. The Ma paper uses a snippet center. Assess the numerical rates on a common reference as a counterfactual, never interpret the snippet center as a precisely measured carrier.

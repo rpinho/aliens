@@ -1,0 +1,1 @@
+https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+jd_time%2Cbjd_fov1+AS+bjd%2Cra_fov1+AS+ra%2Cdec_fov1+AS+dec%2Cscan_angle_fov1+AS+theta%2Cparallax_factor_al_fov1+AS+pf+FROM+gaiadr4.commanded_scan_law+WHERE+ra_fov1+BETWEEN+300.36+AND+302.77+AND+dec_fov1+BETWEEN+43.65+AND+45.26

@@ -1,0 +1,21 @@
+separations deg [26.7105 28.3722 26.7106 29.0346 26.7106 28.2578 17.9273 14.4561 17.9273
+ 19.4832 17.9273 15.4049]
+direct check 4.149281
+direct check 3.814702
+original 6 0 global 4.1493 7 6 local 4.2561 0 best offset -1
+original 6 6 global 3.8147 15 6 local 3.5934 0 best offset 1
+original 12 0 global 5.5062 10 12 local 5.6805 0 best offset -1
+time stronger and equal 0 fraction overlap 0.0824
+rows stronger and equal 1054 fraction overlap 0.7022
+channel 6 0 global 3.3609 2 6 local 3.8182 0 best offset -1
+channel 6 6 global 3.2103 13 6 local 2.8438 0 best offset 3
+channel 12 0 global 4.7417 5 12 local 4.8867 0 best offset -1
+median31 6 0 global 4.0085 7 6 local 4.1385 0 best offset -1
+median31 6 6 global 2.7849 22 6 local 2.8027 0 best offset 1
+median31 12 0 global 4.8585 6 12 local 4.9712 0 best offset -1
+median101 6 0 global 3.7702 7 6 local 4.1246 0 best offset -1
+median101 6 6 global 3.5948 14 6 local 3.5841 0 best offset 1
+median101 12 0 global 5.1601 11 12 local 5.124 0 best offset -1
+median301 6 0 global 4.0683 7 6 local 4.3148 0 best offset -1
+median301 6 6 global 3.7876 15 6 local 3.6486 0 best offset 1
+median301 12 0 global 5.5367 12 12 local 5.8334 0 best offset -1

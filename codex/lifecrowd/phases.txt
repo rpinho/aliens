@@ -1,0 +1,19 @@
+26 sources. CROWDSAP, FLFRCSAP 0.91961336 0.69966525
+offset 0 SAP delta [ 0.492  0.375 -0.455 -0.387] common [-0.014 -0.024  0.036  0.018] corrected [ 0.507  0.399 -0.491 -0.404] controls 25 signs 4 scale>= 2
+offset 0 PDC delta [ 0.459  0.428 -0.438 -0.337] common [-0.027 -0.05   0.03   0.035] corrected [ 0.486  0.477 -0.468 -0.372] controls 25 signs 1 scale>= 2
+offset -5 SAP delta [ 0.429  0.401 -0.425 -0.4  ] common [-0.034 -0.018  0.026  0.036] corrected [ 0.463  0.42  -0.451 -0.436] controls 25 signs 3 scale>= 2
+offset -5 PDC delta [ 0.427  0.472 -0.37  -0.359] common [-0.035 -0.051  0.034  0.053] corrected [ 0.462  0.523 -0.404 -0.412] controls 25 signs 2 scale>= 1
+offset 5 SAP delta [ 0.477  0.473 -0.474 -0.446] common [-0.006 -0.017  0.03   0.036] corrected [ 0.483  0.49  -0.505 -0.482] controls 25 signs 3 scale>= 2
+offset 5 PDC delta [ 0.494  0.44  -0.483 -0.398] common [-0.025 -0.041  0.027  0.029] corrected [ 0.519  0.481 -0.511 -0.427] controls 25 signs 1 scale>= 2
+offset -15 SAP delta [ 0.424  0.422 -0.403 -0.366] common [-0.012 -0.021  0.029  0.043] corrected [ 0.436  0.443 -0.432 -0.409] controls 25 signs 3 scale>= 1
+offset -15 PDC delta [ 0.498  0.483 -0.356 -0.387] common [-0.036 -0.029  0.039  0.076] corrected [ 0.533  0.512 -0.395 -0.463] controls 25 signs 2 scale>= 1
+offset 15 SAP delta [ 0.505  0.494 -0.389 -0.453] common [ 0.001 -0.024  0.036  0.039] corrected [ 0.504  0.518 -0.425 -0.492] controls 25 signs 4 scale>= 2
+offset 15 PDC delta [ 0.496  0.514 -0.455 -0.476] common [-0.009 -0.026  0.037  0.025] corrected [ 0.505  0.54  -0.493 -0.5  ] controls 25 signs 2 scale>= 3
+offset -30 SAP delta [ 0.314  0.25  -0.386 -0.377] common [-0.013 -0.014  0.049  0.052] corrected [ 0.327  0.264 -0.435 -0.429] controls 25 signs 3 scale>= 3
+offset -30 PDC delta [ 0.373  0.299 -0.39  -0.376] common [-0.022 -0.028  0.093  0.104] corrected [ 0.395  0.327 -0.483 -0.48 ] controls 25 signs 2 scale>= 3
+offset 30 SAP delta [ 0.766  0.629 -0.369 -0.381] common [ 0.005 -0.001  0.061  0.044] corrected [ 0.761  0.63  -0.43  -0.425] controls 25 signs 2 scale>= 1
+offset 30 PDC delta [ 0.888  0.717 -0.487 -0.449] common [-0.013 -0.012  0.021  0.025] corrected [ 0.901  0.729 -0.508 -0.474] controls 25 signs 4 scale>= 2
+SAP raw phase controls 82 align 13 projection 1.02448 at least actual 0 opposite at least 0
+SAP corrected phase controls 82 align 13 projection 1.07953 at least actual 0 opposite at least 0
+PDC raw phase controls 82 align 14 projection 1.0 at least actual 0 opposite at least 0
+PDC corrected phase controls 82 align 14 projection 1.0839 at least actual 0 opposite at least 0

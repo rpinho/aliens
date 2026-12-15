@@ -1,0 +1,3 @@
+# Status
+
+Read the companion-spectrum audit and astrometry report. PLAN.md preceded the first inspection of the new cutouts. Native calibrated southern DR9 and DR10 coadds, all-source models, inverse variance, Tractor catalogs and DR10.1 photo-z sweeps acquired. Raw hashes in manifest.csv. The 7847 field lacks i coverage. All tests use g, r and z for comparisons. The photo-z test uses i when available, with the alternative documented. The discovery of catalog companions prompted opposite-aperture tests, the conditional neighbor count, the sensitivity injections and throughput estimates. All choices are exploratory. The chart and numerical tables are complete. No posting or outbound messages.

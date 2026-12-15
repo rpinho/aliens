@@ -1,0 +1,9 @@
+Z Z 2016-03-05T09:03:53.310 1258674 None position discrepancy pixels 0.000142
+Y Y 2016-03-05T08:37:48.880 1258674 None position discrepancy pixels 0.000142
+J J 2016-03-05T08:24:16.706 1258674 1258677 position discrepancy pixels 0.000142
+H H 2016-03-07T08:48:43.020 1258677 None position discrepancy pixels 0.000142
+Ks Ks 2016-03-07T08:15:34.816 1258677 None position discrepancy pixels 0.000142
+J1 J 2016-03-05T08:24:16.706 1258674 None position discrepancy pixels 0.000142
+J2 J 2016-03-07T09:10:23.309 1258677 None position discrepancy pixels 0.000142
+J3 J 2016-03-05T08:26:39.086 1258674 1258677 position discrepancy pixels 0.000143
+J4 J 2016-03-05T08:28:50.913 1258674 1258677 position discrepancy pixels 0.000144

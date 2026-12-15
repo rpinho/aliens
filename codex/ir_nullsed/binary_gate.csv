@@ -1,0 +1,6 @@
+case,stars,n,positive,median_margin
+observed,85,85,0,-0.229412178
+direct,85,10000,0,-0.229412178
+pairs,85,10000,0,-0.228693085
+scramble,85,10000,0,-0.229412178
+added,85,10000,1,1.02058782

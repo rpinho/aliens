@@ -1,0 +1,56 @@
+[
+ {
+  "label": "Z",
+  "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2020-03-02T18%3A38%3A39.424&CIRCLE=225.88119570+0.13643149+0.075",
+  "size": 2128320,
+  "sha": "80157708a2723321e31add6187bdf4c799184435637ed55ff0c0788ca0e4d37b"
+ },
+ {
+  "label": "Y",
+  "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2020-03-02T18%3A38%3A39.409&CIRCLE=225.88119570+0.13643149+0.075",
+  "size": 2125440,
+  "sha": "e8d76222518650ec19cbfe4a431284cb600ace1d9dd7ae397fadb10125cd0500"
+ },
+ {
+  "label": "J",
+  "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2020-03-02T18%3A38%3A39.405&CIRCLE=225.88119570+0.13643149+0.075",
+  "size": 2136960,
+  "sha": "5465db348ca04b72ddf5ec1580e7a406f2332bae211dfc3cd9c66454dcd7d18a"
+ },
+ {
+  "label": "H",
+  "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2020-03-02T18%3A38%3A39.398&CIRCLE=225.88119570+0.13643149+0.075",
+  "size": 2111040,
+  "sha": "2e2c387bee8811ed426cadf4ef32108110f4b4250ddce728d817fbe3373d9f10"
+ },
+ {
+  "label": "Ks",
+  "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2020-03-02T18%3A38%3A39.418&CIRCLE=225.88119570+0.13643149+0.075",
+  "size": 2122560,
+  "sha": "4af5672133bbe4a66e74b6ece30ee73a1960a2e099ef199f56f9228ba483c0f9"
+ },
+ {
+  "label": "J1",
+  "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2020-03-02T18%3A38%3A39.388&CIRCLE=225.88119570+0.13643149+0.075",
+  "size": 2139840,
+  "sha": "6fb65d41978a6551af490b49133aed08c83ad0d4f0fc76fea0a29633166a95ce"
+ },
+ {
+  "label": "J2",
+  "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2020-03-02T18%3A38%3A39.413&CIRCLE=225.88119570+0.13643149+0.075",
+  "size": 2134080,
+  "sha": "71454badea3dd40c079b54d119c387bafc71626b72afb93cc1f2981536cf1257"
+ },
+ {
+  "label": "J3",
+  "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2020-03-02T18%3A38%3A39.386&CIRCLE=225.88119570+0.13643149+0.075",
+  "size": 1618560,
+  "sha": "e0daffec79c90f55a2decd2c3169e5d5efa3bd4522b71370f9d2ef0e3598df27"
+ },
+ {
+  "label": "J4",
+  "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2020-03-02T18%3A38%3A39.428&CIRCLE=225.88119570+0.13643149+0.075",
+  "size": 2165760,
+  "sha": "b2a665691b59e40905fdcb0bdc3b205b68b81ac143e1932aad8bdddd8c3eefee"
+ }
+]

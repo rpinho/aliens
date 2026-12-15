@@ -1,0 +1,37 @@
+[
+ {
+  "key": "irsa_0",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+DISTINCT+obs_collection%2Cinstrument_name+FROM+ivoa.obscore+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C78.4438324%2C-25.186575%29%2Cs_region%29",
+  "sha256": "2f77cb362646f85eae4db2e4317df0b9e29a3c4d5a989aa2e180064c59de70c0"
+ },
+ {
+  "key": "irsa_1",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+DISTINCT+obs_collection%2Cinstrument_name+FROM+ivoa.obscore+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C78.4439125%2C-25.18633888888889%29%2Cs_region%29",
+  "sha256": "2f77cb362646f85eae4db2e4317df0b9e29a3c4d5a989aa2e180064c59de70c0"
+ },
+ {
+  "key": "irsa_2",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+DISTINCT+obs_collection%2Cinstrument_name+FROM+ivoa.obscore+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C78.4443%2C-25.186491666666665%29%2Cs_region%29",
+  "sha256": "2f77cb362646f85eae4db2e4317df0b9e29a3c4d5a989aa2e180064c59de70c0"
+ },
+ {
+  "key": "akari",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+5+%2A+FROM+akari_irc+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C78.44380169%2C-25.186525%2C0.01667%29%29",
+  "sha256": "67e084db9974d3b39bf963a60f834ee8a2f33c59830e1d48529965da88f76df3"
+ },
+ {
+  "key": "allwise",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+designation%2Cra%2Cdec%2Cw1mpro%2Cw2mpro%2Cw3mpro%2Cw4mpro%2Cw1snr%2Cw3snr%2Cw4snr%2Ccc_flags%2Cext_flg%2Cnb+FROM+allwise_p3as_psd+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C78.44380169%2C-25.186525%2C0.59%29%29+AND+%28w3snr%3E%3D5+OR+w1snr%3E%3D100%29",
+  "sha256": "17d8077447fec520b408bf95422ee51d9dacf69b114a61258b52c948ffb33629"
+ },
+ {
+  "key": "gaia",
+  "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cruwe+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C78.44380169%2C-25.186525%2C0.6%29%29+AND+phot_g_mean_mag%3C19+AND+pmra+IS+NOT+NULL",
+  "error": "503 Server Error: 503 for url: https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cruwe+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C78.44380169%2C-25.186525%2C0.6%29%29+AND+phot_g_mean_mag%3C19+AND+pmra+IS+NOT+NULL"
+ },
+ {
+  "key": "frames",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+scan_id%2Cframe_num%2Cband%2Cscangrp%2Cmjd_obs%2Cqual_frame%2Csaa_sep%2Cmoon_sep%2Cqual_scan+FROM+allsky_4band_p1bm_frm+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C78.44380169%2C-25.186525%29%2Cs_region%29+AND+band+in+%281%2C3%29",
+  "sha256": "f82d759e4e7d64856851a7b4187801c373f68431b56e8ab5d703bfef342426f6"
+ }
+]

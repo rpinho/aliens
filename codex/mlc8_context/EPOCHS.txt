@@ -1,0 +1,17 @@
+2048 channel recoveries, shifted offsets and epoch reversals
+start seconds [6379, 6729, 7078, 7425, 7772, 8116, 8647, 9023, 9397, 9782, 10165, 10527]
+MJD offsets relative seconds [('57543.10165', Decimal('135.56000')), ('57543.1000', Decimal('-7.0000')), ('57543.10008101852', Decimal('1.2800E-7'))]
+channel spacing Hz -2.835503418452676000000 half bin 1.417751709226338000000 scan duration s 287.779586048
+band center at 70991616 1724972561.400520311235584000
+nearest label bin 1724970630.422692344963228000 1725 MHz outside top of cutout by Hz 6141.133303690714980000
+peak 1724970650.2712164 Hz, error at mid Hz 0.41442483681996 opposite sign error 38.40133019515596
+peak 1724970760.8558495 Hz, error at mid Hz 7.499058156474324 opposite sign error 243.48596351481032
+peak 1724970868.6049795 Hz, error at mid Hz 9.264188057676012 opposite sign error 448.003093416012
+reference offset s 0 first peak residual Hz 0.414424836819960000
+reference offset s 8.993112064 first peak residual Hz 1.655474301651960000
+reference offset s 143.889793024 first peak residual Hz 20.271216274131960000
+reference offset s -7 first peak residual Hz -0.551575163180040000
+One-second rounding shifts by 0.04866860646399999857108348464 bins
+Predicted first midpoint 1724970649.856791437312 local estimate start 1724970630.414424836819960000
+Early-only predicted start 1724970629.376810335031514424
+2,048-bin half-span Hz 5807.111000991080448000000 start label difference Hz 1931

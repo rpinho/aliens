@@ -1,0 +1,1 @@
+Check for alias misses by using reported times rather than names. Query all GBT observations starting within ±0.1 day of Franz, S13 candidate times. Include a known F22-04 match for control. No raw power analysis. Candidate identifiers are hypotheses requiring verification by frequency headers or independently matching figure pixels.

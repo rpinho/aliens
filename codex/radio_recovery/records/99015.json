@@ -1,0 +1,56 @@
+{
+ "center_freq": 3094.0546875,
+ "decl": -28.3777777778,
+ "file_type": "HDF5",
+ "id": 99015,
+ "md5sum": "6131981452b81fc9c8db04e583d3a90c",
+ "mjd": 57840.13631944444,
+ "quality": "Ungraded",
+ "ra": 344.4129166667,
+ "size": 12037621051,
+ "target": "HIP113368_S",
+ "telescope": "Parkes",
+ "tempX": "NULL",
+ "tempY": "NULL",
+ "url": "http://blpd8.ssl.berkeley.edu/dl/Parkes_57840_11779_HIP113368_S_fine.h5",
+ "utc": "Tue, 28 Mar 2017 03:16:18 GMT",
+ "header": {
+  "DIMENSION_LABELS": [
+   "frequency",
+   "feed_id",
+   "time"
+  ],
+  "az_start": 0.0,
+  "data_type": 1,
+  "fch1": 2743.95703125,
+  "foff": 2.7939677238464355e-06,
+  "machine_id": 20,
+  "nbits": 32,
+  "nchans": 250609664,
+  "nifs": 1,
+  "source_name": "HIP113368_S",
+  "src_dej": -28.377777777777776,
+  "src_raj": 22.960861111111114,
+  "telescope_id": 6,
+  "tsamp": 18.253611008,
+  "tstart": 57840.13633101852,
+  "za_start": 0.0
+ },
+ "shape": [
+  16,
+  1,
+  250609664
+ ],
+ "chunks": [
+  1,
+  1,
+  1048576
+ ],
+ "reads": [
+  [
+   0,
+   65536,
+   "573245e63a42afa67e31bf8dec191339769fb6683befb5236cde9f81f0de0756"
+  ]
+ ]
+}

@@ -1,0 +1,12 @@
+C screen True origin False null upper (0.0027683978055590306, 'shuffled_moment') power lower (0.9919292873406297, 'r2500') nuisance upper (0.8096633108207776, 'flux_shift')
+Y stationary exclusion False null upper (0.003528948606048362, 'r2500') power lower (0.0644435455302238, 'co_located')
+5 mas per visit, first sampled midpoint radius (mas) meeting C power 0 tested [0]
+10 mas per visit, first sampled midpoint radius (mas) meeting C power 0 tested [0, 500, 1000, 2000]
+15 mas per visit, first sampled midpoint radius (mas) meeting C power None tested [0]
+20 mas per visit, first sampled midpoint radius (mas) meeting C power 500 tested [0, 500, 750, 1000, 1250, 1750, 2000]
+30 mas per visit, first sampled midpoint radius (mas) meeting C power None tested [0]
+40 mas per visit, first sampled midpoint radius (mas) meeting C power None tested [0]
+50 mas per visit, first sampled midpoint radius (mas) meeting C power 1250 tested [0, 250, 500, 750, 1000, 1250, 1500, 1750, 2000, 2500, 3000]
+75 mas per visit, first sampled midpoint radius (mas) meeting C power None tested [0]
+100 mas per visit, first sampled midpoint radius (mas) meeting C power None tested [0, 500, 750, 1000, 1250, 1750, 2000]
+200 mas per visit, first sampled midpoint radius (mas) meeting C power None tested [0, 500, 1000, 2000]

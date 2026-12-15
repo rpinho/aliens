@@ -1,0 +1,2 @@
+pdc 43 declining pairs 42 largest positive adjacent fractional change -0.00011644425105306055
+sap 43 declining pairs 42 largest positive adjacent fractional change -2.6916364673224003e-05

@@ -1,0 +1,507 @@
+[
+  {
+    "name": "dust.xml",
+    "url": "https://irsa.ipac.caltech.edu/cgi-bin/DUST/nph-dust?locstr=43.54827286+5.88271224+eq+j2000&regSize=2",
+    "sha256": "390b0bd039dadbec9c06b44b2b09955766018c7649a5f81e7b933869e9a729c1"
+  },
+  {
+    "name": "vega.fits",
+    "url": "https://ssb.stsci.edu/trds/calspec/alpha_lyr_stis_011.fits",
+    "sha256": "60aebf5c193223f69061cd176d6309730c3210051fffad0dd6ad44475199ceaa"
+  },
+  {
+    "name": "twomass.csv",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+designation%2Cra%2Cdec%2Cj_m%2Ch_m%2Ck_m%2Cj_cmsig%2Ch_cmsig%2Ck_cmsig%2Cph_qual%2Ccc_flg+FROM+fp_psc+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C43.54827286%2C5.88271224%2C0.88%29%29%3D1+AND+j_m%3C15.5",
+    "sha256": "c992efa86aa49aebc7fa64e27748cb3c8de1d85127e7a4b5a2000f578a591def"
+  },
+  {
+    "name": "Gbp.xml",
+    "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=GAIA/GAIA3.Gbp",
+    "sha256": "84bb0910753d4815c8638a0ea7a16cee8b75ede88ef4b188044f265afb2a5fd8"
+  },
+  {
+    "name": "Grp.xml",
+    "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=GAIA/GAIA3.Grp",
+    "sha256": "d0c353d2d27eec571448fb90174d352f4ade323658049f9094ae626164a5c4b2"
+  },
+  {
+    "name": "J.xml",
+    "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=2MASS/2MASS.J",
+    "sha256": "b4ed648ed9dd575234e84322dac582e34f5cb069f53fcab58cf6e32a9b3cd17f"
+  },
+  {
+    "name": "H.xml",
+    "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=2MASS/2MASS.H",
+    "sha256": "1d91e40c2943dcdc76226a7cdbbafaf7a23a8bd2a6395c2f14660d105702cf9f"
+  },
+  {
+    "name": "Ks.xml",
+    "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=2MASS/2MASS.Ks",
+    "sha256": "ac4009af55a5dabbebfc04a40440075d41c36aceb78da3f240a314b8998ec7ac"
+  },
+  {
+    "name": "ckp00_3500.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_3500.fits",
+    "sha256": "21947bfde2cc8bdbda4a92f4ba9b8654b76b048f1140a400264415998a63290d"
+  },
+  {
+    "name": "ckp00_3750.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_3750.fits",
+    "sha256": "3d8798501620b8e07715ec3e04aa590cbd052d77265a90e5988b0912705a749b"
+  },
+  {
+    "name": "ckp00_4000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_4000.fits",
+    "sha256": "9015ecd2129b7467db5e46ed4909b8b990f650328635855fd4bc4a2bbff1f948"
+  },
+  {
+    "name": "ckp00_4250.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_4250.fits",
+    "sha256": "1ba4619b038d78268d9196fab5a7a571688a2c2c0cb491415f94c0d98772d789"
+  },
+  {
+    "name": "ckp00_4500.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_4500.fits",
+    "sha256": "a1b405f4ddbbfaa76bce9d72262df75a1d39a25dc48c2769f46f4fe0b4c725af"
+  },
+  {
+    "name": "ckp00_4750.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_4750.fits",
+    "sha256": "bad44ba513e6f957d70c6b114fbf7460e2e075274c3fae02eadf69793b7a06e0"
+  },
+  {
+    "name": "ckp00_5000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_5000.fits",
+    "sha256": "c89b206bb254360ff10cabfd0f6bab333e630129feafae6ad34f7300a93c5da5"
+  },
+  {
+    "name": "ckp00_5250.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_5250.fits",
+    "sha256": "a64cb9e01d34527cbe6722157420f162773c53f929a2812e410abb204c4b51ef"
+  },
+  {
+    "name": "ckp00_5500.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_5500.fits",
+    "sha256": "41dfc5930fd13336ab0b41bd9505baf3c78e0aa57a92af3d34b9eab724da96bf"
+  },
+  {
+    "name": "ckp00_5750.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_5750.fits",
+    "sha256": "ebee9553c6e35d6cb529ebf783cc0501169861af3493f947141bc6c925ff3b94"
+  },
+  {
+    "name": "ckp00_6000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_6000.fits",
+    "sha256": "d8465b2ee70276f64ab32e8797dea8734f0d0c91b1f9cd8d643d66c5bd652a19"
+  },
+  {
+    "name": "ckp00_6250.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_6250.fits",
+    "sha256": "9240b010a43fc05a30b15fce70b9e44dc70061ea6e290ecf4fa985508f45e571"
+  },
+  {
+    "name": "ckp00_6500.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_6500.fits",
+    "sha256": "40898a828d1752938684f7907c741ecd641562e7196ef7a26b42309c988d44bb"
+  },
+  {
+    "name": "ckp00_6750.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_6750.fits",
+    "sha256": "6319b393d140ce059eeb8d9ecc3be008dfea664fee2bfb5e63a11e21e0c995a6"
+  },
+  {
+    "name": "ckp00_7000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_7000.fits",
+    "sha256": "b0e753298a4d1fb957dd96f529554c997fd498e95f7449c670dfc089e336562d"
+  },
+  {
+    "name": "ckp00_7250.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_7250.fits",
+    "sha256": "0f5767ecca56595876fa52533bc9c0a58f1667295f044ec3dc1308974cf17552"
+  },
+  {
+    "name": "ckp00_7500.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_7500.fits",
+    "sha256": "533d1523139f48982091604bec8da4a4656f96b3630113c048edea6b92fb6b79"
+  },
+  {
+    "name": "ckp00_7750.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_7750.fits",
+    "sha256": "4eab1287eda3bd476142187c87b72e8801e2a984f2e7a026d19394f08eea897e"
+  },
+  {
+    "name": "ckp00_8000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_8000.fits",
+    "sha256": "ad1e8854fad7db30839cba1d184edb84afacc41ac2b321f6e173b3249cd13f4f"
+  },
+  {
+    "name": "ckp00_8500.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_8500.fits",
+    "sha256": "d2430a19d8fa3bd6d688d36b8a16a4e3c8174e7aa9faf3d4eca2d2404e963035"
+  },
+  {
+    "name": "ckp00_9000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_9000.fits",
+    "sha256": "d8fe7295837fd238a9753c57ef575029b6dda35ab802c47db54cdda98cd95fc3"
+  },
+  {
+    "name": "ckp00_9500.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_9500.fits",
+    "sha256": "f1bb39ee8b393f404e9c71a5ca77e21ba9793843568cb3a58a3ff7d7e4bd2e64"
+  },
+  {
+    "name": "ckp00_10000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_10000.fits",
+    "sha256": "6c1fbee0d652d071b2e5f352598753b34dd71d684e6adff66f2fec4646b7b50d"
+  },
+  {
+    "name": "ckp00_11000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_11000.fits",
+    "sha256": "7e9d8edb30b71f6241eaedf1bb439b7f163e608e6f713eaa38ed95a7726e7684"
+  },
+  {
+    "name": "ckp00_12000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_12000.fits",
+    "sha256": "26bd62252067b007187bdc545c8e941b3d37e3b5cd03358931eb749a8fdf98d3"
+  },
+  {
+    "name": "ckp00_14000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_14000.fits",
+    "sha256": "769aba1ef7b66285f4ec1bab571e6a9199d8c5116d25544901419a591a7b1b7c"
+  },
+  {
+    "name": "ckp00_16000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_16000.fits",
+    "sha256": "eaafbf715c590b4d470dbc6d6d86facd6d8bd45d137db0f210fddc2c4b12444a"
+  },
+  {
+    "name": "ckp00_18000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_18000.fits",
+    "sha256": "9502b9853c0f05f93515a0467d33fa2e20189a6d7b3c4e864ba37a9944596a72"
+  },
+  {
+    "name": "ckp00_20000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_20000.fits",
+    "sha256": "9ddda643af3867817d0b71e0764cdb4535f72ac9bd2f8e8b032d5d28b51446b2"
+  },
+  {
+    "name": "ckp00_25000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_25000.fits",
+    "sha256": "13f528d9aa8968baddcff72a013949dad5294766faad231dfba4454a2e70a9df"
+  },
+  {
+    "name": "ckp00_30000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp00/ckp00_30000.fits",
+    "sha256": "f266edb8ff252a93723b283163918f9b48df76065dcaf17a4b92b4c4fdb9b4fd"
+  },
+  {
+    "name": "ckm10_3500.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_3500.fits",
+    "sha256": "d7e97746933a38faa8152c245c8546fd6fd1f0186cb254b2d496621933763ffd"
+  },
+  {
+    "name": "ckm10_3750.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_3750.fits",
+    "sha256": "d1535c6335d55742ffb147f9ab98d2ae4a717b33e1ad96a013be3104b64f53f6"
+  },
+  {
+    "name": "ckm10_4000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_4000.fits",
+    "sha256": "0480fe7bb718df1e10063dfad06e428e5af30440d54c7323061c37939a47908b"
+  },
+  {
+    "name": "ckm10_4250.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_4250.fits",
+    "sha256": "51cf10a63ddad7ca6123d872aed33290e0cfc222460d83b25883de83ac8bedab"
+  },
+  {
+    "name": "ckm10_4500.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_4500.fits",
+    "sha256": "50b64021aa61ce443a22e234175f16019770af7e6f4ba60f47d8127a35ccee9a"
+  },
+  {
+    "name": "ckm10_4750.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_4750.fits",
+    "sha256": "dd423cd4cf7f93206b522d54a8745c4f9cd22b7023718b75577facd4d8f92869"
+  },
+  {
+    "name": "ckm10_5000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_5000.fits",
+    "sha256": "2fcfb4181873faae6838f33fef66be4e95e9d8c0716b8a351b3057b5ff411025"
+  },
+  {
+    "name": "ckm10_5250.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_5250.fits",
+    "sha256": "92dde27529def2ccd11a7e80e1c40caf006798f127dcba2a2add45189617d8e7"
+  },
+  {
+    "name": "ckm10_5500.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_5500.fits",
+    "sha256": "025b8e4aed1439319be171b241b0b27621ccdf1c44218fcaf0d9c949fb528287"
+  },
+  {
+    "name": "ckm10_5750.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_5750.fits",
+    "sha256": "165b5a27ba6b63cf7dcbb05aca6bf55a7eb9941dfd2a26d0b027a9d76752ad73"
+  },
+  {
+    "name": "ckm10_6000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_6000.fits",
+    "sha256": "deb5b70004d7a6708d4da73dbcf6cbd6b8748c01926490c24e9b112e7cd38997"
+  },
+  {
+    "name": "ckm10_6250.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_6250.fits",
+    "sha256": "d20aa3fb86d6115b0e86fd39cc951bf11c0392853f7d67d7f442462e46c1d79b"
+  },
+  {
+    "name": "ckm10_6500.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_6500.fits",
+    "sha256": "23f0379a4931b03d59e8b0ea99243108a3315abed709023c5f270602e0073c5d"
+  },
+  {
+    "name": "ckm10_6750.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_6750.fits",
+    "sha256": "b6722b14bc84df2ef744d7adfb4588a8b9799d55bbd5a1f94db0515716a289c4"
+  },
+  {
+    "name": "ckm10_7000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_7000.fits",
+    "sha256": "2ade83d47d3c85509189a275359616e22b19504839b8f858af9c5f38e5c3fcd6"
+  },
+  {
+    "name": "ckm10_7250.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_7250.fits",
+    "sha256": "b69bac6b6f139f5602f679abc99df3b5c55444573c3317e8d26f329a2125a1d6"
+  },
+  {
+    "name": "ckm10_7500.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_7500.fits",
+    "sha256": "c1968cd2826e0eac4ffe39fd9a730d7049cefe1395e3c94991be79e18204c730"
+  },
+  {
+    "name": "ckm10_7750.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_7750.fits",
+    "sha256": "43516d40298515e5a255466f1f45f549237d5335b2a28d27b45dced9345970f3"
+  },
+  {
+    "name": "ckm10_8000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_8000.fits",
+    "sha256": "2115c06e2bd0cb306954c2e441d5257484e6918dc836ca71df3c489966315ce6"
+  },
+  {
+    "name": "ckm10_8500.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_8500.fits",
+    "sha256": "1c4e15789c6dc4a0e47b892e96c2ad7a79bf1a1a672ec3b6d3f6f7a5c3f1fdf8"
+  },
+  {
+    "name": "ckm10_9000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_9000.fits",
+    "sha256": "2ae10cadf06535080e02fa51f6d50448cc6c911e5e89b3bc5e164792b547aa19"
+  },
+  {
+    "name": "ckm10_9500.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_9500.fits",
+    "sha256": "732af8b45026c6f0fc6554f56014491a067aae08154c5dfbb7833bd374d4c5f9"
+  },
+  {
+    "name": "ckm10_10000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_10000.fits",
+    "sha256": "67d549c119fa74f7e5c38f5010df8f8a8911e9d88421eb7d2c663a281e93263f"
+  },
+  {
+    "name": "ckm10_11000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_11000.fits",
+    "sha256": "e6caedd7cadea4aa51c7b31847eb19805ea9a70df384b97f2c648cf8c430a0be"
+  },
+  {
+    "name": "ckm10_12000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_12000.fits",
+    "sha256": "da9f72b3bb378c1672d8819e9f7f987f6aefb3ca05fb5b83383bed88474c8eef"
+  },
+  {
+    "name": "ckm10_14000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_14000.fits",
+    "sha256": "3faceb21a4b15ad21162de91837eb51202069b858858a444b2b196ed7bf52866"
+  },
+  {
+    "name": "ckm10_16000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_16000.fits",
+    "sha256": "9d14a2626ea2812d66fadfe7f77b753644162852474eb1d40b57ea28e4ffd55b"
+  },
+  {
+    "name": "ckm10_18000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_18000.fits",
+    "sha256": "3878439f3c79fcb75e34461442e9e12222c72276f5270ae8a5dc1204eb452139"
+  },
+  {
+    "name": "ckm10_20000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_20000.fits",
+    "sha256": "796c0dcfd890d14a07e2bc542750dbabe2932249c97d97b377c02a5d40c14027"
+  },
+  {
+    "name": "ckm10_25000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_25000.fits",
+    "sha256": "7b390eab1d25ca7f279bb6efef0aea969b40f23ba67ca20d6365826318c7db89"
+  },
+  {
+    "name": "ckm10_30000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckm10/ckm10_30000.fits",
+    "sha256": "422e4fcd13b1fdd280a5be1c21abd646d8a3cf0a9777252362f24e59fd71c6e6"
+  },
+  {
+    "name": "ckp05_3500.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_3500.fits",
+    "sha256": "d35d15c4d1ca1d27a5de57bfcf4bc2b6bb6b9c686501f39af99ad3b87aa50032"
+  },
+  {
+    "name": "ckp05_3750.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_3750.fits",
+    "sha256": "f83c9c81cf4fcf970f637b88192e84a60d9b08dff26739a56d4cc61f3299f581"
+  },
+  {
+    "name": "ckp05_4000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_4000.fits",
+    "sha256": "6a3ee9c3a696665e8708d440832269955af75f61c8221257a8a850a569b9a2ad"
+  },
+  {
+    "name": "ckp05_4250.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_4250.fits",
+    "sha256": "f09b38ca3177ab1610dc19d7ac7b731ade94c1414d1f5d5989cfc43738c6f179"
+  },
+  {
+    "name": "ckp05_4500.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_4500.fits",
+    "sha256": "e89f09d8f34060c530561803c1f1bb0ca0058042709481b4a2e5671f4013a770"
+  },
+  {
+    "name": "ckp05_4750.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_4750.fits",
+    "sha256": "775a88220171b884fee294fd4cd7df4929ba96a93221bed3ba33427cb1af67d0"
+  },
+  {
+    "name": "ckp05_5000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_5000.fits",
+    "sha256": "2c4be3d6b5fcaa366f1ba83e4c28d495633ec88242000b0eaa9d467b4f508f51"
+  },
+  {
+    "name": "ckp05_5250.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_5250.fits",
+    "sha256": "150c390fa9a37de3e7ac5620ea3aae90982eaa2678926c29cb31472d5f818967"
+  },
+  {
+    "name": "ckp05_5500.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_5500.fits",
+    "sha256": "abf2c5545d756d74c632fd8c6943d1df01c85d1fd3707432d054b1a31ff6c58e"
+  },
+  {
+    "name": "ckp05_5750.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_5750.fits",
+    "sha256": "3ae336432c0475fc6b9226fcec3f7426c79fe9186f662b266bd290fb57cd8063"
+  },
+  {
+    "name": "ckp05_6000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_6000.fits",
+    "sha256": "853bad46498b936be9f1f2b9fad290fc944bfe7e9db6ca000a32dedeb54a217c"
+  },
+  {
+    "name": "ckp05_6250.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_6250.fits",
+    "sha256": "2d81bed081ac07f8aae151e485fd30387744cd8f6ecb4f4f12fbeacc72523f79"
+  },
+  {
+    "name": "ckp05_6500.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_6500.fits",
+    "sha256": "1d660a80f9f50b950774630342d031a681ba35cab638df7ee57cc16930ff2e18"
+  },
+  {
+    "name": "ckp05_6750.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_6750.fits",
+    "sha256": "b31067a2cd8fa68962aa101edda5be05f4a44b0ca29c80132eec5570ea64eaf6"
+  },
+  {
+    "name": "ckp05_7000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_7000.fits",
+    "sha256": "feb3c72a7878cb0ccf9ed754c199e6423eb3f430ad7f344904e2d2a3ac14ebd8"
+  },
+  {
+    "name": "ckp05_7250.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_7250.fits",
+    "sha256": "e5c80f5045ac27ffd8802e466043b00f2bf6c69800dbfa82bb41971114d40e5b"
+  },
+  {
+    "name": "ckp05_7500.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_7500.fits",
+    "sha256": "77d96cc197abd8a2cfb2aebe18ef480afaf64b5b281c60f442a36e6533487c0c"
+  },
+  {
+    "name": "ckp05_7750.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_7750.fits",
+    "sha256": "f79e5423d55ffebc487899c08186f27b4847003a0c9c0ae8d16ced3805e8bdcc"
+  },
+  {
+    "name": "ckp05_8000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_8000.fits",
+    "sha256": "dc619562315fb19581fd2cb8374cecc21a71e85adaa3f11842a72e26c14d0a25"
+  },
+  {
+    "name": "ckp05_8500.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_8500.fits",
+    "sha256": "312d98198e1e9c47cfa82a65a035b3d41bc8188988781f89d9ff74453c244eb2"
+  },
+  {
+    "name": "ckp05_9000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_9000.fits",
+    "sha256": "8c540f524fe446b48c3a0e5e263773fb80703dfff8eb23d9d56b96bd3912113d"
+  },
+  {
+    "name": "ckp05_9500.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_9500.fits",
+    "sha256": "c4bb681e42ea40b69e45d7fa27a3dd7e92979efebf738c7f3f990f80a57f6464"
+  },
+  {
+    "name": "ckp05_10000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_10000.fits",
+    "sha256": "5b829f23bf939a0db4e1aee80947e86cfe72eb1594819691b0d74b45f27c0003"
+  },
+  {
+    "name": "ckp05_11000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_11000.fits",
+    "sha256": "b74bcec4acf54118a7e5b329c852bcb311426569dd1737d437bbe96b2b6a69b7"
+  },
+  {
+    "name": "ckp05_12000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_12000.fits",
+    "sha256": "b4602cc5b5d846a81bc0e696d2144faee9c1ccc4971f6bcbf93a710f10d83aa3"
+  },
+  {
+    "name": "ckp05_14000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_14000.fits",
+    "sha256": "666e956c0ef48bb150159bc9f72dfa127bc44f8b625f7e3caae83c40d911faa1"
+  },
+  {
+    "name": "ckp05_16000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_16000.fits",
+    "sha256": "6af1ac8e0ba99cb80cac4fc2ff59356895fb1aef996c419ef13e801ce7da8183"
+  },
+  {
+    "name": "ckp05_18000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_18000.fits",
+    "sha256": "c63452d545c43515d897b235fc55b9ebd07dc7913ad8fc11ed69e7d341db57c8"
+  },
+  {
+    "name": "ckp05_20000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_20000.fits",
+    "sha256": "7ac6ba934d39d54f27617274b3f0b87c7b1ca211ccfdce5e7b4f7624a5b49870"
+  },
+  {
+    "name": "ckp05_25000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_25000.fits",
+    "sha256": "21f6dec48d506558520ade423bbdcfcc0810c5c7370cfe49626734361a60fcae"
+  },
+  {
+    "name": "ckp05_30000.fits",
+    "url": "https://ssb.stsci.edu/trds/grid/ck04models/ckp05/ckp05_30000.fits",
+    "sha256": "bb654a8aac48b5346da0520d0e21c722e1f639bd6500f220ec449d23bf8b4df8"
+  }
+]

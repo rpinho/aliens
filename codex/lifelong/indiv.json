@@ -1,0 +1,72 @@
+[
+ {
+  "i": 0,
+  "url": "https://eas.esac.esa.int/sas-cutout/cutout?filepath=/data/euclid/repository_dr1/DR1/R1/NIR/3779/EUC_NIR_W-CAL-IMAGE_J-3779-2_20250617T132649.549814Z.fits&collection=NISP&obsid=3779&POS=CIRCLE,78.44374,-25.18643,0.008",
+  "sha": "08b827b3af6a247394098f73c61662fad3867cc8ea2a40e203c0272ed14d784f"
+ },
+ {
+  "i": 1,
+  "url": "https://eas.esac.esa.int/sas-cutout/cutout?filepath=/data/euclid/repository_dr1/DR1/R1/NIR/3779/EUC_NIR_W-CAL-IMAGE_H-3779-2_20250617T132836.037765Z.fits&collection=NISP&obsid=3779&POS=CIRCLE,78.44374,-25.18643,0.008",
+  "sha": "08b827b3af6a247394098f73c61662fad3867cc8ea2a40e203c0272ed14d784f"
+ },
+ {
+  "i": 6,
+  "url": "https://eas.esac.esa.int/sas-cutout/cutout?filepath=/data/euclid/repository_dr1/DR1/R1/NIR/3779/EUC_NIR_W-CAL-IMAGE_J-3779-0_20250617T132649.506258Z.fits&collection=NISP&obsid=3779&POS=CIRCLE,78.44374,-25.18643,0.008",
+  "sha": "08b827b3af6a247394098f73c61662fad3867cc8ea2a40e203c0272ed14d784f"
+ },
+ {
+  "i": 10,
+  "url": "https://eas.esac.esa.int/sas-cutout/cutout?filepath=/data/euclid/repository_dr1/DR1/R1/NIR/3779/EUC_NIR_W-CAL-IMAGE_H-3779-3_20250617T132835.778952Z.fits&collection=NISP&obsid=3779&POS=CIRCLE,78.44374,-25.18643,0.008",
+  "sha": null
+ },
+ {
+  "i": 11,
+  "url": "https://eas.esac.esa.int/sas-cutout/cutout?filepath=/data/euclid/repository_dr1/DR1/R2/NIR/3779/EUC_NIR_W-CAL-IMAGE_Y-3779-0_20250718T105538.263340Z.fits&collection=NISP&obsid=3779&POS=CIRCLE,78.44374,-25.18643,0.008",
+  "sha": null
+ },
+ {
+  "i": 12,
+  "url": "https://eas.esac.esa.int/sas-cutout/cutout?filepath=/data/euclid/repository_dr1/DR1/R1/VIS_QUAD/3779/EUC_VIS_SWL-DET-003779-00-2-0000000__20250609T055417.608928Z.fits&collection=VIS&obsid=3779&POS=CIRCLE,78.44374,-25.18643,0.008",
+  "sha": "31ad6806688b227560f6be021ffc3d364bfd8f95f30b259d78d240847e05b98b"
+ },
+ {
+  "i": 13,
+  "url": "https://eas.esac.esa.int/sas-cutout/cutout?filepath=/data/euclid/repository_dr1/DR1/R2/NIR/3779/EUC_NIR_W-CAL-IMAGE_Y-3779-3_20250718T105538.195522Z.fits&collection=NISP&obsid=3779&POS=CIRCLE,78.44374,-25.18643,0.008",
+  "sha": "c58169ec25923e5107fecd6d889ed38c28f09afbb57eb8640e5a86d22709f057"
+ },
+ {
+  "i": 14,
+  "url": "https://eas.esac.esa.int/sas-cutout/cutout?filepath=/data/euclid/repository_dr1/DR1/R1/NIR/3779/EUC_NIR_W-CAL-IMAGE_H-3779-1_20250617T132835.760437Z.fits&collection=NISP&obsid=3779&POS=CIRCLE,78.44374,-25.18643,0.008",
+  "sha": "c58169ec25923e5107fecd6d889ed38c28f09afbb57eb8640e5a86d22709f057"
+ },
+ {
+  "i": 15,
+  "url": "https://eas.esac.esa.int/sas-cutout/cutout?filepath=/data/euclid/repository_dr1/DR1/R1/NIR/3779/EUC_NIR_W-CAL-IMAGE_J-3779-1_20250617T132649.530051Z.fits&collection=NISP&obsid=3779&POS=CIRCLE,78.44374,-25.18643,0.008",
+  "sha": null
+ },
+ {
+  "i": 16,
+  "url": "https://eas.esac.esa.int/sas-cutout/cutout?filepath=/data/euclid/repository_dr1/DR1/R1/NIR/3779/EUC_NIR_W-CAL-IMAGE_J-3779-3_20250617T132649.619164Z.fits&collection=NISP&obsid=3779&POS=CIRCLE,78.44374,-25.18643,0.008",
+  "sha": null
+ },
+ {
+  "i": 17,
+  "url": "https://eas.esac.esa.int/sas-cutout/cutout?filepath=/data/euclid/repository_dr1/DR1/R2/NIR/3779/EUC_NIR_W-CAL-IMAGE_Y-3779-2_20250718T105538.201264Z.fits&collection=NISP&obsid=3779&POS=CIRCLE,78.44374,-25.18643,0.008",
+  "sha": "31ad6806688b227560f6be021ffc3d364bfd8f95f30b259d78d240847e05b98b"
+ },
+ {
+  "i": 18,
+  "url": "https://eas.esac.esa.int/sas-cutout/cutout?filepath=/data/euclid/repository_dr1/DR1/R2/NIR/3779/EUC_NIR_W-CAL-IMAGE_Y-3779-1_20250718T105538.178446Z.fits&collection=NISP&obsid=3779&POS=CIRCLE,78.44374,-25.18643,0.008",
+  "sha": "31ad6806688b227560f6be021ffc3d364bfd8f95f30b259d78d240847e05b98b"
+ },
+ {
+  "i": 19,
+  "url": "https://eas.esac.esa.int/sas-cutout/cutout?filepath=/data/euclid/repository_dr1/DR1/R1/NIR/3779/EUC_NIR_W-CAL-IMAGE_H-3779-0_20250617T132835.867147Z.fits&collection=NISP&obsid=3779&POS=CIRCLE,78.44374,-25.18643,0.008",
+  "sha": null
+ },
+ {
+  "i": 21,
+  "url": "https://eas.esac.esa.int/sas-cutout/cutout?filepath=/data/euclid/repository_dr1/DR1/R1/VIS_QUAD/3779/EUC_VIS_SWL-DET-003779-01-2-0000000__20250609T055555.631973Z.fits&collection=VIS&obsid=3779&POS=CIRCLE,78.44374,-25.18643,0.008",
+  "sha": null
+ }
+]

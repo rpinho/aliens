@@ -1,0 +1,19 @@
+# A nearby drifting line fails to track MLc8 over three hours
+
+The spacing between MLc8 and its nearby companion rose from **247,852 to 248,783 Hz** between the first and last scan. The spacing seen during the three HIP 62207 observations missed every one of 14 additional scan centers by more than two channels. A fixed frequency ratio failed all 14 too. These observations weaken two simple ways of connecting the lines. A changing receiver, variable interference or unrelated signals remain possible.
+
+## What the cached data contain
+
+No extra traffic was needed. The 490 previously acquired ranges for the 14 additional observations contain full 1,048,576-channel storage chunks at all 16 row times. These include a complete 1,033,216-channel FFT interval around the digital center. We reconstructed all 32 observations from 1,120 hashed ranges totaling 1,618,196,275 bytes. Every central window matched its previous hash. Both nearby regions matched the earlier 18 extracts. A separate LZ4 and bit-plane decoder reproduced four full chunks and 16,384 individual aperture sums.
+
+## Common drift and other signals
+
+- The three-channel companion search scored above six on all 32 observations. Its single-channel version chose a center within two bins on 28. The result includes the unreliable MLc8 peak at scan 36. A constant spacing learned on scans 33, 35 and 37 predicted a pooled score of −1.97 on additional scans 26 and 45–57. A fixed ratio gave −2.02. The reflected window never scored above 5.55 at either width. [All measurements](nearby.txt)
+- Among 59 adjacent row pairs strong on both lines, MLc8 had no jump exceeding four channels and the companion had one. This offers little power to test simultaneous jumps. The within-scan shift correlation was −0.21. Of 4,096 paired permutations, 496 produced at least as large a magnitude. Scan-level slope and amplitude correlations were also unexceptional under shuffling within six-scan blocks.
+- Excluding neighborhoods of MLc8, the digital center and the nearby line left 1,006,589 translations of the fitted MLc8 trajectory. The largest normalized three-channel sum anywhere among those translations was 6.48. No other feature cleared the planned score of eight even once. Nearby interference following a different drift can escape this test. At a relaxed cutoff of five, 2,046 cells passed and no offset repeated on more than two scans. Of 4,096 circular-shift controls, 3,537 matched or exceeded that recurrence. The empirical scale was about 1.26, so these scores should not be read as Gaussian significance. [Sweep](census.txt) and [sensitivity](stress.txt)
+- Neither family at multiples of 87,500 or 87,547 bins stood out against 4,096 sets of nonharmonic offsets. A separate coarse screen allowing arbitrary motion inside 2,048-bin blocks identified only the three known regions in at least eight rows on at least three scans. The final half block was padded below threshold.
+- The synthetic test uses 128 translation cells per scan and known injected scores. All 4,096 bright injections passed and no noise-only or scrambled cases did. These controls exercise the coincidence rule. They do not establish telescope sensitivity to every other possible signal.
+
+## Replay
+
+Run `sh replay.sh` with Python 3.13, NumPy 2.5.5 and SciPy 1.18.1 alongside [radiostability](../radiostability/README.md), [radioclock](../radioclock/README.md), mlc8, radionext and radioarc. The portable replay uses cached compact windows and precomputed full-band tail and control summaries. For every raw cell, run `sh replay.sh PATH_TO_WORK` where the directory contains mlc8/cache, radionext/cache and radioarc/cache. This also needs sparse files, offline uv dependencies h5py, hdf5plugin, SciPy and requests, plus Homebrew liblz4. It regenerates and rechecks the portable files. [Plan](PLAN.md), [additional checks](STRESS.md), [raw hashes](extract.txt) and [independent decoder](independent.txt).

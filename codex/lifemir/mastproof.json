@@ -1,0 +1,17 @@
+[
+ {
+  "key": "mastproof0",
+  "url": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+COUNT%28%2A%29+AS+n+FROM+ivoa.obscore+WHERE+obs_collection%3D%27JWST%27+AND+s_ra+BETWEEN+78.243+AND+78.644+AND+s_dec+BETWEEN+-25.387+AND+-24.986+AND+CONTAINS%28POINT%28%27ICRS%27%2C78.4438324%2C-25.186575%29%2Cs_region%29%3D1",
+  "error": "400 Client Error: Bad Request for url: https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+COUNT%28%2A%29+AS+n+FROM+ivoa.obscore+WHERE+obs_collection%3D%27JWST%27+AND+s_ra+BETWEEN+78.243+AND+78.644+AND+s_dec+BETWEEN+-25.387+AND+-24.986+AND+CONTAINS%28POINT%28%27ICRS%27%2C78.4438324%2C-25.186575%29%2Cs_region%29%3D1"
+ },
+ {
+  "key": "mastproof1",
+  "url": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+COUNT%28%2A%29+AS+n+FROM+ivoa.obscore+WHERE+obs_collection%3D%27JWST%27+AND+s_ra+BETWEEN+78.243+AND+78.644+AND+s_dec+BETWEEN+-25.387+AND+-24.986+AND+CONTAINS%28POINT%28%27ICRS%27%2C78.4439125%2C-25.18633888888889%29%2Cs_region%29%3D1",
+  "error": "400 Client Error: Bad Request for url: https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+COUNT%28%2A%29+AS+n+FROM+ivoa.obscore+WHERE+obs_collection%3D%27JWST%27+AND+s_ra+BETWEEN+78.243+AND+78.644+AND+s_dec+BETWEEN+-25.387+AND+-24.986+AND+CONTAINS%28POINT%28%27ICRS%27%2C78.4439125%2C-25.18633888888889%29%2Cs_region%29%3D1"
+ },
+ {
+  "key": "mastproof2",
+  "url": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+COUNT%28%2A%29+AS+n+FROM+ivoa.obscore+WHERE+obs_collection%3D%27JWST%27+AND+s_ra+BETWEEN+78.243+AND+78.644+AND+s_dec+BETWEEN+-25.387+AND+-24.986+AND+CONTAINS%28POINT%28%27ICRS%27%2C78.4443%2C-25.186491666666665%29%2Cs_region%29%3D1",
+  "error": "400 Client Error: Bad Request for url: https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+COUNT%28%2A%29+AS+n+FROM+ivoa.obscore+WHERE+obs_collection%3D%27JWST%27+AND+s_ra+BETWEEN+78.243+AND+78.644+AND+s_dec+BETWEEN+-25.387+AND+-24.986+AND+CONTAINS%28POINT%28%27ICRS%27%2C78.4443%2C-25.186491666666665%29%2Cs_region%29%3D1"
+ }
+]

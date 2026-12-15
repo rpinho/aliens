@@ -1,0 +1,27 @@
+sector, available BJD, finite times
+14 2458683.35078 2458710.20662 18654
+15 2458711.36218 2458737.4119 17981
+41 2459419.98667 2459446.58128 18348
+54 2459769.89589 2459796.13107 18035
+55 2459797.09775 2459824.26572 18909
+75 2460339.77863 2460367.47798 11694
+81 2460506.55061 2460533.17815 11076
+82 2460533.39115 2460559.24728 10898
+-4 timestamps overlap 0 clearance hours 16810.67707
+-4 flux overlap 0 clearance hours 16810.67707
+-3 timestamps overlap 3 clearance hours -0.58643
+-3 flux overlap 2 clearance hours -0.096
+-2 timestamps overlap 0 clearance hours 1600.21451
+-2 flux overlap 0 clearance hours 1600.21451
+-1 timestamps overlap 0 clearance hours 25731.00383
+-1 flux overlap 0 clearance hours 25731.13717
+0 timestamps overlap 636 clearance hours -10.59852
+0 flux overlap 636 clearance hours -10.59852
+1 timestamps overlap 0 clearance hours 596.07986
+1 flux overlap 0 clearance hours 596.07986
+2 timestamps overlap 0 clearance hours 9821.64514
+2 flux overlap 0 clearance hours 9821.64514
+full gap hours= 18 days 1119.3610763359 1119.5375231723
+full gap hours= 21 days 1119.3819096692 1119.516689839
+full gap hours= 24 days 1119.4027430026 1119.4958565057
+4096 planted and 4096 displaced dates passed

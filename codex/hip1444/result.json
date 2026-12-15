@@ -1,0 +1,14 @@
+{
+  "1": {
+    "pass_all": false,
+    "drift": -0.08750396847009301,
+    "peak_error": 15.181020877394303,
+    "printed_law": false
+  },
+  "3": {
+    "pass_all": false,
+    "drift": -0.08575293831508662,
+    "peak_error": 16.125021330108552,
+    "printed_law": false
+  }
+}

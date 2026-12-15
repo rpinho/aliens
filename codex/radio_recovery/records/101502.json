@@ -1,0 +1,56 @@
+{
+ "center_freq": 3094.0546875,
+ "decl": -55.7588888889,
+ "file_type": "HDF5",
+ "id": 101502,
+ "md5sum": "6bae890dcd2e7ebbb54a54730033ce44",
+ "mjd": 57956.35337962963,
+ "quality": "Ungraded",
+ "ra": 213.30625,
+ "size": 12043882802,
+ "target": "HIP69454_R",
+ "telescope": "Parkes",
+ "tempX": "NULL",
+ "tempY": "NULL",
+ "url": "http://blpd8.ssl.berkeley.edu/dl/Parkes_57956_30532_HIP69454_R_fine.h5",
+ "utc": "Sat, 22 Jul 2017 08:28:52 GMT",
+ "header": {
+  "DIMENSION_LABELS": [
+   "frequency",
+   "feed_id",
+   "time"
+  ],
+  "az_start": 0.0,
+  "data_type": 1,
+  "fch1": 2743.95703125,
+  "foff": 2.7939677238464355e-06,
+  "machine_id": 20,
+  "nbits": 32,
+  "nchans": 250609664,
+  "nifs": 1,
+  "source_name": "HIP69454_R",
+  "src_dej": -55.75888888888889,
+  "src_raj": 14.220416666666667,
+  "telescope_id": 6,
+  "tsamp": 18.253611008,
+  "tstart": 57956.35337962963,
+  "za_start": 0.0
+ },
+ "shape": [
+  16,
+  1,
+  250609664
+ ],
+ "chunks": [
+  1,
+  1,
+  1048576
+ ],
+ "reads": [
+  [
+   0,
+   65536,
+   "80a68c0d2945c442c622401c7391a9b8809f380f7d79736258afaa6e68cb856f"
+  ]
+ ]
+}

@@ -1,0 +1,19 @@
+obs_collection,instrument_name
+euclid_dr1_DpdNirStackedFrame,NISP
+euclid_dr1_DpdVisStackedFrame,VIS
+euclid_dr1_wide_DpdMerBksMosaic,DECam
+euclid_dr1_wide_DpdMerBksMosaic,NISP
+euclid_dr1_wide_DpdMerBksMosaic,VIS
+iras_iris,IRAS
+iras_issa,IRAS
+neowiser,WISE
+spherex_dr1,SPHEREx
+spherex_dr1_cube,SPHEREx
+spherex_qr3,SPHEREx
+twomass_allsky,2MASS Survey Camera
+twomass_full,2MASS Survey Camera
+twomass_sixdeg,2MASS Survey Camera
+wise_3bandcryo,WISE
+wise_allsky,WISE
+wise_allwise,WISE
+wise_prelim,WISE

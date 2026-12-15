@@ -1,0 +1,16 @@
+queries 114 failed 0 frames 2493
+G01 exposures 2262 remaining 0.0
+G02 exposures 28 remaining 0.0
+G03 exposures 12 remaining 0.0
+G04 exposures 15 remaining 0.0
+G05 exposures 15 remaining 0.0
+G06 exposures 16 remaining 0.0
+G07 exposures 16 remaining 0.29127
+G08 exposures 0 remaining 1.0
+G09 exposures 23 remaining 0.82137
+G10 exposures 24 remaining 0.0
+G11 exposures 0 remaining 1.0
+G12 exposures 0 remaining 1.0
+G13 exposures 0 remaining 1.0
+W4 exposures 0 remaining 1.0
+W5 exposures 38 remaining 0.35734

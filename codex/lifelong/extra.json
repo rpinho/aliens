@@ -1,0 +1,30 @@
+[
+ {
+  "i": 0,
+  "ra": 78.36274,
+  "dec": -25.251430000000003,
+  "url": "https://eas.esac.esa.int/sas-cutout/cutout?filepath=/data/euclid/repository_dr1/DR1/R2/MER/102048111/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE102048111-A21576_20250816T205240.595690Z_00.00.fits&collection=VIS&tileindex=102048111&POS=CIRCLE,78.362740,-25.251430,0.077",
+  "sha": null
+ },
+ {
+  "i": 1,
+  "ra": 78.36274,
+  "dec": -25.089430000000004,
+  "url": "https://eas.esac.esa.int/sas-cutout/cutout?filepath=/data/euclid/repository_dr1/DR1/R2/MER/102048111/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE102048111-A21576_20250816T205240.595690Z_00.00.fits&collection=VIS&tileindex=102048111&POS=CIRCLE,78.362740,-25.089430,0.077",
+  "sha": null
+ },
+ {
+  "i": 2,
+  "ra": 78.52474000000001,
+  "dec": -25.251430000000003,
+  "url": "https://eas.esac.esa.int/sas-cutout/cutout?filepath=/data/euclid/repository_dr1/DR1/R2/MER/102048111/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE102048111-A21576_20250816T205240.595690Z_00.00.fits&collection=VIS&tileindex=102048111&POS=CIRCLE,78.524740,-25.251430,0.077",
+  "sha": "3a72b76c15c06d8529cc96bb77624c1202b60cb58c9e37a6937e106996835a1d"
+ },
+ {
+  "i": 3,
+  "ra": 78.52474000000001,
+  "dec": -25.089430000000004,
+  "url": "https://eas.esac.esa.int/sas-cutout/cutout?filepath=/data/euclid/repository_dr1/DR1/R2/MER/102048111/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE102048111-A21576_20250816T205240.595690Z_00.00.fits&collection=VIS&tileindex=102048111&POS=CIRCLE,78.524740,-25.089430,0.077",
+  "sha": "e1adef2aafa2a37f32079649306018a7ad8985944cfed5d3274c87cbf3585cfe"
+ }
+]

@@ -1,0 +1,37 @@
+{
+ "members": [
+  "3_TIC241076290_dr_-0.03_freq_2186.553504.png",
+  "3_TIC409183335_dr_-3.93_freq_1373.910721.png",
+  "3_TIC409183335_dr_3.98_freq_1626.406280.png",
+  "3_TIC78154865_dr_-0.03_freq_2239.334617.png.png",
+  "Ncad_vs_fracObs_finalFinal.png",
+  "TargetPeriodsHist.png",
+  "aastex631.cls",
+  "freq_hist.png",
+  "main.bbl",
+  "main.bib",
+  "main.tex",
+  "snr_driftrate_byBand.png",
+  "snr_driftrate_hist.png",
+  "transiting-targets-map-with-shaded-region.png",
+  "transmitter_rate_vs_EIRP.png"
+ ],
+ "examples": {
+  "196": "  \\includegraphics[width=\\fw\\columnwidth]{3_TIC409183335_dr_-3.93_freq_1373.910721.png}",
+  "201": "  \\includegraphics[width=\\fw\\columnwidth]{3_TIC409183335_dr_3.98_freq_1626.406280.png}",
+  "207": "  \\includegraphics[width=\\fw\\columnwidth]{3_TIC241076290_dr_-0.03_freq_2186.553504.png}",
+  "212": "  %\\includegraphics[width=\\fw\\columnwidth]{3_TIC459942762_dr_0.08_freq_11109.661172.png}%",
+  "217": "  \\includegraphics[width=\\fw\\columnwidth]{3_TIC78154865_dr_-0.03_freq_2239.334617.png.png}%"
+ },
+ "target": [
+  "TIC459942762",
+  "430.01",
+  "4.018554669",
+  "4.540889327",
+  "66.5727",
+  "0.58644",
+  "12/21/2019 6:56",
+  "X"
+ ],
+ "journal_panels": 4
+}

@@ -1,0 +1,7 @@
+{
+  "url": "http://seti.berkeley.edu/opendata/api/query-files?target=%25&time-start=58905.96736&time-end=58906.16736&limit=500&telescopes=gbt",
+  "data": {
+    "data": [],
+    "result": "success"
+  }
+}

@@ -1,0 +1,9 @@
+method,control,draws,flagged_half,rate
+gauss,random_pair,10000,24,0.0024
+gauss,scramble,10000,230,0.023
+gauss,full,10000,225,0.0225
+gauss,half,10000,9747,0.9747
+moment,random_pair,10000,7,0.0007
+moment,scramble,10000,117,0.0117
+moment,full,10000,0,0
+moment,half,10000,9747,0.9747

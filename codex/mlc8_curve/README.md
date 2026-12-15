@@ -1,0 +1,7 @@
+# Can a changing drift rate rescue the prediction?
+
+None of the three locked forecasts passed all criteria. A quadratic through the nine early and on-target peaks had the best training residuals, yet only 49 of 96 later integrations had above-median power there. A joint straight line did better at 62 of 96. No displaced frequency track beat it, but only four of six scans were positive, and 29 of 720 scan permutations scored at least as high. The [plan](PLAN.md) required 64 rows, five positive scans and at most three such permutations. The prediction based on the target alone also missed. Neither narrowing nor widening the integration window rescued a forecast.
+
+The three-peak quadratic in [the separate diagnostic](../mlc8_bend/README.md) uses a different set of training scans. These tests share observations. Neither establishes a transmitter or excludes a changing signal.
+
+Run `sh replay.sh` with Python 3.12 and NumPy to reproduce the [locked forecasts](forecast.json) and [results](late.csv). In 2,048 synthetic trials with a reduced set of time shuffles all planted signals passed the joint time and power checks. Six scrambled patterns passed, as did zero noise-only and zero frequency-shifted patterns. The row and scan counts alone had admitted 124 scrambled cases. The simulation is a check of the rules on artificial data. It cannot calibrate false alarms in the original archive.

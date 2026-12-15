@@ -1,0 +1,86 @@
+[
+ {
+  "scan": 27,
+  "channel": 202661018,
+  "center_hz": 1351623521.9239006,
+  "target": "HIP47513",
+  "reported_snr": 33.80320394755622
+ },
+ {
+  "scan": 28,
+  "channel": 202661012,
+  "center_hz": 1351623538.9369211,
+  "target": "HIP46367",
+  "reported_snr": 37.08876448503796
+ },
+ {
+  "scan": 29,
+  "channel": 202661005,
+  "center_hz": 1351623558.7854452,
+  "target": "HIP47513",
+  "reported_snr": 48.8507759430709
+ },
+ {
+  "scan": 30,
+  "channel": 202660999,
+  "center_hz": 1351623575.7984657,
+  "target": "HIP46447",
+  "reported_snr": 63.856579524633524
+ },
+ {
+  "scan": 31,
+  "channel": 202660992,
+  "center_hz": 1351623595.6469896,
+  "target": "HIP47513",
+  "reported_snr": 61.71130653652968
+ },
+ {
+  "scan": 32,
+  "channel": 202660985,
+  "center_hz": 1351623615.4955134,
+  "target": "HIP46454",
+  "reported_snr": 169.21441416116102
+ },
+ {
+  "scan": 39,
+  "channel": 202660922,
+  "center_hz": 1351623794.1322289,
+  "target": "HIP66459",
+  "reported_snr": 5.032844323262537
+ },
+ {
+  "scan": 40,
+  "channel": 202660922,
+  "center_hz": 1351623794.1322289,
+  "target": "HIP65343",
+  "reported_snr": 5.787297833863465
+ },
+ {
+  "scan": 41,
+  "channel": 202660915,
+  "center_hz": 1351623813.9807527,
+  "target": "HIP66459",
+  "reported_snr": 8.726825982134512
+ },
+ {
+  "scan": 42,
+  "channel": 202660899,
+  "center_hz": 1351623859.3488073,
+  "target": "HIP65430",
+  "reported_snr": 5.170873507372004
+ },
+ {
+  "scan": 43,
+  "channel": 202660900,
+  "center_hz": 1351623856.513304,
+  "target": "HIP66459",
+  "reported_snr": 10.990295246186415
+ },
+ {
+  "scan": 44,
+  "channel": 202660892,
+  "center_hz": 1351623879.1973314,
+  "target": "HIP65451",
+  "reported_snr": 7.389151211445755
+ }
+]

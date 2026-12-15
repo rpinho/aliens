@@ -1,0 +1,4 @@
+case,n,witnesses,rate,LPchecks
+variable,3000,3000,1,20
+impossible,3000,0,0,20
+signs,10000,10000,1,20

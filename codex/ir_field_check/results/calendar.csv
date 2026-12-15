@@ -1,0 +1,5 @@
+sample,mode,alternatives,observed,p,q95
+raw,rotations,71,19.977275,0.13888889,33.220527
+raw,calendar_shuffle,4999,19.977275,0.402,32.906623
+corrected,rotations,71,2.6611921,0.027777778,2.4106099
+corrected,calendar_shuffle,4999,2.6611921,0.0732,2.7787732

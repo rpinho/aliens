@@ -1,0 +1,492 @@
+[
+ {
+  "visit": "0a_02290a_076",
+  "b": 1,
+  "file": "02290a076-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/0a/02290a/076/02290a076-w1-int-1b.fits",
+  "sha": "2cc15f38fdf713e62cb0dd33e5b373dbdb6e047046b44e750049025fa3f253aa"
+ },
+ {
+  "visit": "0a_02290a_076",
+  "b": 3,
+  "file": "02290a076-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/0a/02290a/076/02290a076-w3-int-1b.fits",
+  "sha": "9c9714c94bc85a37a53e337c9b0c22e10d81aae3662a178e00f126fbeca71d9b"
+ },
+ {
+  "visit": "0a_02290a_077",
+  "b": 1,
+  "file": "02290a077-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/0a/02290a/077/02290a077-w1-int-1b.fits",
+  "sha": "3ccbfbcaf9dc173ac10af1c49d140493dc5f409df01e97cb1982237f8669c0a3"
+ },
+ {
+  "visit": "0a_02290a_077",
+  "b": 3,
+  "file": "02290a077-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/0a/02290a/077/02290a077-w3-int-1b.fits",
+  "sha": "dee0699c2324c0e2f54375e0c0ffa0f917730c691e66a2617f286d195ca89b12"
+ },
+ {
+  "visit": "0a_02310a_076",
+  "b": 1,
+  "file": "02310a076-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/0a/02310a/076/02310a076-w1-int-1b.fits",
+  "sha": "362be675813c56bfd64c3f4f2deed70a39c637c9bd180a51141a6740d034ac2a"
+ },
+ {
+  "visit": "0a_02310a_076",
+  "b": 3,
+  "file": "02310a076-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/0a/02310a/076/02310a076-w3-int-1b.fits",
+  "sha": "f32af2d54dd16da259e7747437f30171467c98f52fea6869a9016d1039df5082"
+ },
+ {
+  "visit": "0a_02310a_077",
+  "b": 1,
+  "file": "02310a077-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/0a/02310a/077/02310a077-w1-int-1b.fits",
+  "sha": "ee3a570ccb653e8847e063df0a01716cf341ec1ebc41e1f291a41feb20ab655c"
+ },
+ {
+  "visit": "0a_02310a_077",
+  "b": 3,
+  "file": "02310a077-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/0a/02310a/077/02310a077-w3-int-1b.fits",
+  "sha": "88198e6d786cab001bb2ccc40ff9ccfd2d8e80439aa2d7e7f0680ad0f0c1a78f"
+ },
+ {
+  "visit": "1a_02301a_052",
+  "b": 1,
+  "file": "02301a052-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/1a/02301a/052/02301a052-w1-int-1b.fits",
+  "sha": "f6ddae0e5d85836b8f5a6f63704a25edca137f79d41ebf52e07814f8b902e92d"
+ },
+ {
+  "visit": "1a_02301a_052",
+  "b": 3,
+  "file": "02301a052-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/1a/02301a/052/02301a052-w3-int-1b.fits",
+  "sha": "c758acadb9b8bffd171905d2021ce4e5670589c70a6b1cb012dca0a280e24961"
+ },
+ {
+  "visit": "1a_02301a_053",
+  "b": 1,
+  "file": "02301a053-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/1a/02301a/053/02301a053-w1-int-1b.fits",
+  "sha": "fe3a9e5ef76023244af3806e47b025e2024f6df8f51bf1ba95cdd2198cbb39d2"
+ },
+ {
+  "visit": "1a_02301a_053",
+  "b": 3,
+  "file": "02301a053-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/1a/02301a/053/02301a053-w3-int-1b.fits",
+  "sha": "4a7a331c19e639fb591b798552f33583ac0b740c7d206e78bbcdc88fb382a1ca"
+ },
+ {
+  "visit": "1a_02321a_053",
+  "b": 1,
+  "file": "02321a053-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/1a/02321a/053/02321a053-w1-int-1b.fits",
+  "sha": "80480356e759fe63051a17cb112ecc90a522190e81194618165f994994ce0232"
+ },
+ {
+  "visit": "1a_02321a_053",
+  "b": 3,
+  "file": "02321a053-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/1a/02321a/053/02321a053-w3-int-1b.fits",
+  "sha": "553f03fa6a23d55a66d57b8abd9ec4a30ea46c6db3e1959eef2f9d17e7de3433"
+ },
+ {
+  "visit": "2a_02282a_076",
+  "b": 1,
+  "file": "02282a076-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/2a/02282a/076/02282a076-w1-int-1b.fits",
+  "sha": "37e6453391790b7527ae48f5dd2a4ea79268ca9c860facfdcf61c253c59a4a9f"
+ },
+ {
+  "visit": "2a_02282a_076",
+  "b": 3,
+  "file": "02282a076-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/2a/02282a/076/02282a076-w3-int-1b.fits",
+  "sha": "01aa951828cbbc1e1e56787d14b53418e9647d1c8620af7b79b242435ac887dd"
+ },
+ {
+  "visit": "2a_02302a_077",
+  "b": 1,
+  "file": "02302a077-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/2a/02302a/077/02302a077-w1-int-1b.fits",
+  "sha": "4fac53f09f328af09b9cbf232976757b73559f0cba9638d345f62373675125f0"
+ },
+ {
+  "visit": "2a_02302a_077",
+  "b": 3,
+  "file": "02302a077-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/2a/02302a/077/02302a077-w3-int-1b.fits",
+  "sha": "7f0afbc7bc6d31bba0d791f0cfa50b6687f4176681b087297822fa4c623d6738"
+ },
+ {
+  "visit": "3a_02313a_052",
+  "b": 1,
+  "file": "02313a052-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/3a/02313a/052/02313a052-w1-int-1b.fits",
+  "sha": "ca5104d01a3d7b1eadb4790d48e8de4ece517ba96c7a5448c24e90ac0221ad97"
+ },
+ {
+  "visit": "3a_02313a_052",
+  "b": 3,
+  "file": "02313a052-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/3a/02313a/052/02313a052-w3-int-1b.fits",
+  "sha": "0fb815e40901e5ec1ef6f320c28508aa0f06683f2bb37147f61d174cf30fbc22"
+ },
+ {
+  "visit": "4b_02294b_077",
+  "b": 1,
+  "file": "02294b077-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/4b/02294b/077/02294b077-w1-int-1b.fits",
+  "sha": "94a3b6d2ea38215871b48d84cc7e1fb7646ac7fa20cfb626f71a761804a6381a"
+ },
+ {
+  "visit": "4b_02294b_077",
+  "b": 3,
+  "file": "02294b077-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/4b/02294b/077/02294b077-w3-int-1b.fits",
+  "sha": "1e6c02538fa92e5a03c456bd08ba8471873ab2fc2b2a7b07bef770e2c2919043"
+ },
+ {
+  "visit": "5a_02305a_053",
+  "b": 1,
+  "file": "02305a053-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/5a/02305a/053/02305a053-w1-int-1b.fits",
+  "sha": "e4e69b7d4434436ab90e1eaafa82381964aa94113fa6b3c72b6bf56b01deb679"
+ },
+ {
+  "visit": "5a_02305a_053",
+  "b": 3,
+  "file": "02305a053-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/5a/02305a/053/02305a053-w3-int-1b.fits",
+  "sha": "a0a0f93de973882d6108b612cbbdd3a450dc1466a9db3e55124f032c1df236a4"
+ },
+ {
+  "visit": "5a_02325a_053",
+  "b": 1,
+  "file": "02325a053-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/5a/02325a/053/02325a053-w1-int-1b.fits",
+  "sha": "78a665dca398fd1cca8b5484c704623d7dd15f3e890ac34f07778959b8502d6a"
+ },
+ {
+  "visit": "5a_02325a_053",
+  "b": 3,
+  "file": "02325a053-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/5a/02325a/053/02325a053-w3-int-1b.fits",
+  "sha": "b5d6863d1a37b697260c2d6acaa45cbf8c958f75946614f7d75c676cd4dd10d7"
+ },
+ {
+  "visit": "6a_02306a_076",
+  "b": 1,
+  "file": "02306a076-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/6a/02306a/076/02306a076-w1-int-1b.fits",
+  "sha": "02a3700bba20b2c9b7efb0817d29e123d51838473396cd122398a0a10181c6ed"
+ },
+ {
+  "visit": "6a_02306a_076",
+  "b": 3,
+  "file": "02306a076-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/6a/02306a/076/02306a076-w3-int-1b.fits",
+  "sha": "a6a2d3aee23e5f27ab4a9c32c58c60353510b99e92a46a5a300bef87c5e1f5b2"
+ },
+ {
+  "visit": "6b_02286b_076",
+  "b": 1,
+  "file": "02286b076-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/6b/02286b/076/02286b076-w1-int-1b.fits",
+  "sha": "dcf120eec58c8c6dc0bbd2a646d910a0b8543fe5f098fa3c2140ada69321d6dc"
+ },
+ {
+  "visit": "6b_02286b_076",
+  "b": 3,
+  "file": "02286b076-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/6b/02286b/076/02286b076-w3-int-1b.fits",
+  "sha": "f2cc2ab005724da86580f6126df5c8574fae9276ed00947f34df90976d2444ed"
+ },
+ {
+  "visit": "7a_02297a_052",
+  "b": 1,
+  "file": "02297a052-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/7a/02297a/052/02297a052-w1-int-1b.fits",
+  "sha": "2e914a37ceb0b90a63748db4a0f511c3d798d942f3467db180ed040acb79fd88"
+ },
+ {
+  "visit": "7a_02297a_052",
+  "b": 3,
+  "file": "02297a052-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/7a/02297a/052/02297a052-w3-int-1b.fits",
+  "sha": "2ce7ec6b1f959c23abf38e23f8f58e2e34d05e71a8e7c465234397288859137c"
+ },
+ {
+  "visit": "7a_02317a_052",
+  "b": 1,
+  "file": "02317a052-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/7a/02317a/052/02317a052-w1-int-1b.fits",
+  "sha": "8af48141ec9ebf809447d93d756d829e8b6c61bdc38a8490a2ad8275a2e3db88"
+ },
+ {
+  "visit": "7a_02317a_052",
+  "b": 3,
+  "file": "02317a052-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/7a/02317a/052/02317a052-w3-int-1b.fits",
+  "sha": "63b419ed538716f82f89a6a75119e87a8f2b00ff32b3422bb819219b72533fc5"
+ },
+ {
+  "visit": "7a_02317a_053",
+  "b": 1,
+  "file": "02317a053-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/7a/02317a/053/02317a053-w1-int-1b.fits",
+  "sha": "d5eacc430d12f6d7caad9080dbbbc97d18744177d2233c420dd5fdd37cebebbc"
+ },
+ {
+  "visit": "7a_02317a_053",
+  "b": 3,
+  "file": "02317a053-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/7a/02317a/053/02317a053-w3-int-1b.fits",
+  "sha": "05059bb916a1d0f15a765d7ec8cd5e77a2efdbef0d093f5403cc84d3c47535d3"
+ },
+ {
+  "visit": "8a_02298a_077",
+  "b": 1,
+  "file": "02298a077-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/8a/02298a/077/02298a077-w1-int-1b.fits",
+  "sha": "ff06b2befcc77fd12b682790f7d1cd7e4070f4201a535ab0fd89086f5c5df1ee"
+ },
+ {
+  "visit": "8a_02298a_077",
+  "b": 3,
+  "file": "02298a077-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/8a/02298a/077/02298a077-w3-int-1b.fits",
+  "sha": "cd30ccf467631b678bf5373baed37889fcf92290f631687b1c6797112f015478"
+ },
+ {
+  "visit": "9a_02309a_053",
+  "b": 1,
+  "file": "02309a053-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/9a/02309a/053/02309a053-w1-int-1b.fits",
+  "sha": "1634cfb292e36b576b0141dafa91839b8e9158b7ea36baeeaf94eda8bfb8e7de"
+ },
+ {
+  "visit": "9a_02309a_053",
+  "b": 3,
+  "file": "02309a053-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/allsky/images/4band_p1bm_frm/9a/02309a/053/02309a053-w3-int-1b.fits",
+  "sha": "0059be2427d320c3b7a9094f5177684f85a3b8fef9d6c112ba7fe22a5b27dd00"
+ },
+ {
+  "visit": "0a_08080a_202",
+  "b": 1,
+  "file": "08080a202-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/0a/08080a/202/08080a202-w1-int-1b.fits",
+  "sha": "4a821afe2b3feffa50911a1e119d192cac1abd15048cc52de54a5be9be3e7f5b"
+ },
+ {
+  "visit": "0a_08080a_202",
+  "b": 3,
+  "file": "08080a202-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/0a/08080a/202/08080a202-w3-int-1b.fits",
+  "sha": "0faae81f7b84e04ba336ab4ac7144dfd00060f36163857a29b8c3be3372c156b"
+ },
+ {
+  "visit": "1b_08061b_226",
+  "b": 1,
+  "file": "08061b226-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/1b/08061b/226/08061b226-w1-int-1b.fits",
+  "sha": "9940de728d37df62f587672208eceb98630f6defb10b5165ffe491f96267489e"
+ },
+ {
+  "visit": "1b_08061b_226",
+  "b": 3,
+  "file": "08061b226-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/1b/08061b/226/08061b226-w3-int-1b.fits",
+  "sha": "94a45a95a923dff8908c5b03e3b516980bf7ceddaff3c8523262219bba222e46"
+ },
+ {
+  "visit": "1b_08081b_226",
+  "b": 1,
+  "file": "08081b226-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/1b/08081b/226/08081b226-w1-int-1b.fits",
+  "sha": "ce575f7988a2530fdbf5b01e80e53f7559ef8a08bdcaee89ebc19ce1f1a01033"
+ },
+ {
+  "visit": "1b_08081b_226",
+  "b": 3,
+  "file": "08081b226-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/1b/08081b/226/08081b226-w3-int-1b.fits",
+  "sha": "8cdd6bf2ede4c22de354aba265806031746ebbf46f222cdead72e02b9a17eadd"
+ },
+ {
+  "visit": "2a_08092a_202",
+  "b": 1,
+  "file": "08092a202-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/2a/08092a/202/08092a202-w1-int-1b.fits",
+  "sha": "b353ddea0b8e6e2f9db70f8020424a6b7914e0a18e595c631e979f5f9be3ea08"
+ },
+ {
+  "visit": "2a_08092a_202",
+  "b": 3,
+  "file": "08092a202-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/2a/08092a/202/08092a202-w3-int-1b.fits",
+  "sha": "16c08a7a768b53012b7070d4a3d086b950e639a25cc10be11d98c841cb6b010d"
+ },
+ {
+  "visit": "3b_08073b_226",
+  "b": 1,
+  "file": "08073b226-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/3b/08073b/226/08073b226-w1-int-1b.fits",
+  "sha": "dc371b07db44993b47c91d4c3219160a9af6890a415636e8737b4bc10b9a9a9a"
+ },
+ {
+  "visit": "3b_08073b_226",
+  "b": 3,
+  "file": "08073b226-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/3b/08073b/226/08073b226-w3-int-1b.fits",
+  "sha": "5ed6f46f9cd3af005844b2fba6f82d5d91c7fc60260ba252ab6729952071947d"
+ },
+ {
+  "visit": "3b_08073b_227",
+  "b": 1,
+  "file": "08073b227-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/3b/08073b/227/08073b227-w1-int-1b.fits",
+  "sha": "913a621e6025d2012658c41819deb1d9de4033000542982cbc20b76d56a315cf"
+ },
+ {
+  "visit": "3b_08073b_227",
+  "b": 3,
+  "file": "08073b227-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/3b/08073b/227/08073b227-w3-int-1b.fits",
+  "sha": "39f075189c6c3420152c5731ac79b49fbf3df829fbb403ca470e000b590e280b"
+ },
+ {
+  "visit": "4a_08084a_201",
+  "b": 1,
+  "file": "08084a201-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/4a/08084a/201/08084a201-w1-int-1b.fits",
+  "sha": "730bbd5feebef0d8e6118cf716d83ce084e91fc092e2f9dc259cd573f97b97bd"
+ },
+ {
+  "visit": "4a_08084a_201",
+  "b": 3,
+  "file": "08084a201-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/4a/08084a/201/08084a201-w3-int-1b.fits",
+  "sha": "35e9a8f6ceb6a6248ef1bdf0373a4594926ec765a485640887cb4aa23642ecf4"
+ },
+ {
+  "visit": "4a_08084a_202",
+  "b": 1,
+  "file": "08084a202-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/4a/08084a/202/08084a202-w1-int-1b.fits",
+  "sha": "5ec95258f5c8faee7a86fd0800ff86a524e402191c33f923911f3de46a3b0e25"
+ },
+ {
+  "visit": "4a_08084a_202",
+  "b": 3,
+  "file": "08084a202-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/4a/08084a/202/08084a202-w3-int-1b.fits",
+  "sha": "14cc13e8ba56fcd4ebadbcb1b0c7761e1c722208879415524e7fe11413c0060b"
+ },
+ {
+  "visit": "4a_08104a_201",
+  "b": 1,
+  "file": "08104a201-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/4a/08104a/201/08104a201-w1-int-1b.fits",
+  "sha": "744ffd9ec779d25b18463493e81e0dd192d5e8e9b0e2d78a1cf80e716408ed8c"
+ },
+ {
+  "visit": "4a_08104a_201",
+  "b": 3,
+  "file": "08104a201-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/4a/08104a/201/08104a201-w3-int-1b.fits",
+  "sha": "14e17278161705d6a8a267a46eb803aabe41803b96869969743b04170af71e73"
+ },
+ {
+  "visit": "4a_08104a_202",
+  "b": 1,
+  "file": "08104a202-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/4a/08104a/202/08104a202-w1-int-1b.fits",
+  "sha": "62aa9795ab94c7354902cf7114abf1dba2cdf98af309b5083351ecb3aff219cc"
+ },
+ {
+  "visit": "4a_08104a_202",
+  "b": 3,
+  "file": "08104a202-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/4a/08104a/202/08104a202-w3-int-1b.fits",
+  "sha": "3a45b4a40e783392fd28056037d80fc8faf931f1642d8a4e4563170d1dc8c5aa"
+ },
+ {
+  "visit": "5b_08065b_227",
+  "b": 1,
+  "file": "08065b227-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/5b/08065b/227/08065b227-w1-int-1b.fits",
+  "sha": "4aaee0f22ae6d45bd9eda6bf57efc897055380a55c0fc207428419473f63ce52"
+ },
+ {
+  "visit": "5b_08065b_227",
+  "b": 3,
+  "file": "08065b227-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/5b/08065b/227/08065b227-w3-int-1b.fits",
+  "sha": "fdbbf198567e3ff599bbe9a87b71e3712be1ac202c0c670b9a43df920b1381e6"
+ },
+ {
+  "visit": "5b_08085b_226",
+  "b": 1,
+  "file": "08085b226-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/5b/08085b/226/08085b226-w1-int-1b.fits",
+  "sha": "3748590f1660ace377e3a7e300ff613907c1557330b0b563b9fb3add61a4c434"
+ },
+ {
+  "visit": "5b_08085b_226",
+  "b": 3,
+  "file": "08085b226-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/5b/08085b/226/08085b226-w3-int-1b.fits",
+  "sha": "b83014c3d32e5fd58b9aa0f90b1f81a3cd2886a6e75dfeb9f2bead56ef9f6329"
+ },
+ {
+  "visit": "6a_08076a_202",
+  "b": 1,
+  "file": "08076a202-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/6a/08076a/202/08076a202-w1-int-1b.fits",
+  "sha": "ff70417c3a2437c79ba93c4cfbdf18fcebeab338091353d5a76140d38484ce06"
+ },
+ {
+  "visit": "6a_08076a_202",
+  "b": 3,
+  "file": "08076a202-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/6a/08076a/202/08076a202-w3-int-1b.fits",
+  "sha": "08467a339942c55aa7516eefafdac6095c2ed3066b039c6adc104a7f4ca2ef5e"
+ },
+ {
+  "visit": "6a_08096a_202",
+  "b": 1,
+  "file": "08096a202-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/6a/08096a/202/08096a202-w1-int-1b.fits",
+  "sha": "510fe3a98019ce2d898a3c1693950cb029178a665e243aa742c5dfd09d043b72"
+ },
+ {
+  "visit": "6a_08096a_202",
+  "b": 3,
+  "file": "08096a202-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/6a/08096a/202/08096a202-w3-int-1b.fits",
+  "sha": "47b5d36b012222f06c431ca8fad5b2ec29addaa77ba2cf475b62d8bb9aaf403f"
+ },
+ {
+  "visit": "7b_08077b_226",
+  "b": 1,
+  "file": "08077b226-w1-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/7b/08077b/226/08077b226-w1-int-1b.fits",
+  "sha": "d888f2359ee3aa198ae9e2c45065771be3565489d0da394191f172a8d12ff835"
+ },
+ {
+  "visit": "7b_08077b_226",
+  "b": 3,
+  "file": "08077b226-w3-int-1b.fits",
+  "url": "https://nasa-irsa-wise.s3.us-west-2.amazonaws.com/wise/cryo-3band/images/3band_p1bm_frm/7b/08077b/226/08077b226-w3-int-1b.fits",
+  "sha": "43f9f92109197a2d456c48c39d6c01fd1f551470deeaeefc017c274743b3ae9d"
+ }
+]

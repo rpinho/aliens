@@ -1,0 +1,19 @@
+# Eight formerly unscored rows have readable Green Bank data
+
+**The largest omission here is a file format.** Seven Galactic Center entries and one stellar entry in the [frozen public table](https://github.com/rpinho/breakthrough-listen-soi-rfi-battery-2026/blob/d3516ca513014578ca03a418d3cdd929ca8ec218/results/scorecard.csv) lack public measurements there. A new search found the raw SIGPROC filterbank files and read real spectra at the stated frequencies. The original selector searched for HDF5 products. This is a recovery of data access. None of these results revises the public verdicts or identifies an astronomical source.
+
+## What we recovered
+
+- G21-01 through G21-07. [Gajjar et al., Figure 7](https://arxiv.org/pdf/2104.14148#page=16) gives three distinct observing starts. Each agrees with a Green Bank header to within 0.5 s. The scorecard says Figure 9. We used the actual plot labels in Figure 7. C03 alternates with C05, and C11 with C09. A00 and C01 alternate in the published view, with two intervening C07 scans omitted in that display. We preserved these additional scans. The printed C05 example at 4199.501373 MHz in panel (a) has no separate row among the seven Green Bank cases. The paper already favors interference.
+- F22-04. The target TIC459942762 has three on-source scans at MJD 58838, each followed by a different comparison star. The headers span 11,109.661172 MHz. The scorecard has no exact time for the published event, so this remains a candidate match. No claim is made that the line appears in this session.
+- P20-09 was the only unresolved Parkes case found here with complete, verified extra sequences beyond the first three under the legacy selector. P20-10 has a fourth sequence but already carried a secure interference verdict. P20-11 has zero in-band files among 109 readable fine headers, with 24 missing. The GBT case P24-06 has five in-band observing dates across receiver labels, including the previously reported date. These are dates, not confirmed six-scan sequences.
+
+[Case inventory](inventory.csv) · [Recovered scan times and channels](spans.csv)
+
+## Offline reproduction
+
+Run `sh verify.sh` in a copy with Python 3.13 and NumPy. This checks 4,096 planted and scrambled structures per test, independent signed frequency bounds and binary-header offsets, plus byte hashes for all 800 read ranges totaling 13,110,400 bytes. Across the eight retrieved cases the 50 windows use 26 unique files. Each window contains all 16 integrations over 4,097 channels with about 2.794 Hz spacing. Power is positive, finite and variable in every row. Header bytes are included for filterbank products. The HDF5 inventory saves derived headers and hashes. Range reads cannot establish the complete files' MD5s.
+
+[Breakthrough Listen Open Data](https://seti.berkeley.edu/opendata) supplies the records and signal data. Scripts fetch.py, scan.py, extra.py, power.py, franz.py and combine.py describe acquisition in that order, using requests, h5py and hdf5plugin plus sibling raw cache ../cache. Two Parkes header sets reuse the preceding radio_follow2 investigation. Dates are sorted by archive MJD, and trigger windows use actual header values. Query results are snapshots. Unreturned aliases, differently named files, missing headers and changes to archives remain possible. The 442 attempted files include neighboring comparison scans. Of 386 readable headers, only those matching the target and band count for an inventory hit. Separate GBT on-star files alone do not establish complete comparison sequences.
+
+The [source catalog code](https://github.com/rpinho/breakthrough-listen-soi-rfi-battery-2026/blob/d3516ca513014578ca03a418d3cdd929ca8ec218/src/catalog.py), literature table and scorecard are credited to Ricardo Pinho, CC BY 4.0. This independent follow-up uses unmodified copies for inspection and makes no external updates.

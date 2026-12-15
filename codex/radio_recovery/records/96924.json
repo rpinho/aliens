@@ -1,0 +1,18 @@
+{
+ "center_freq": 3009.09375,
+ "decl": -55.7588888889,
+ "file_type": "HDF5",
+ "id": 96924,
+ "md5sum": "81027d49fcf6a6ab9a24f99af9e29fd8",
+ "mjd": 58049.17340277778,
+ "quality": "Ungraded",
+ "ra": 213.30625,
+ "size": 15069673049,
+ "target": "HIP69454_R",
+ "telescope": "Parkes",
+ "tempX": "NULL",
+ "tempY": "NULL",
+ "url": "http://blpd8.ssl.berkeley.edu/dl2/Parkes_58049_14983_HIP69454_R_fine.h5",
+ "utc": "Mon, 23 Oct 2017 04:09:42 GMT",
+ "failed": "AssertionError((404, None))"
+}

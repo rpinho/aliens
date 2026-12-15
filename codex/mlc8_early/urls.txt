@@ -1,0 +1,7 @@
+72331 https://bldata.berkeley.edu/pipeline/AGBT16A_999_213/holding/spliced_blc0001020304050607_guppi_57543_06379_HIP47513_0027.gpuspec.0000.h5
+72333 https://bldata.berkeley.edu/pipeline/AGBT16A_999_213/holding/spliced_blc0001020304050607_guppi_57543_06729_HIP46367_0028.gpuspec.0000.h5
+72335 https://bldata.berkeley.edu/pipeline/AGBT16A_999_213/holding/spliced_blc0001020304050607_guppi_57543_07078_HIP47513_0029.gpuspec.0000.h5
+72337 https://bldata.berkeley.edu/pipeline/AGBT16A_999_213/holding/spliced_blc0001020304050607_guppi_57543_07425_HIP46447_0030.gpuspec.0000.h5
+72339 https://bldata.berkeley.edu/pipeline/AGBT16A_999_213/holding/spliced_blc0001020304050607_guppi_57543_07772_HIP47513_0031.gpuspec.0000.h5
+72341 https://bldata.berkeley.edu/pipeline/AGBT16A_999_213/holding/spliced_blc0001020304050607_guppi_57543_08116_HIP46454_0032.gpuspec.0000.h5
+72343 https://bldata.berkeley.edu/pipeline/AGBT16A_999_213/holding/spliced_blc0001020304050607_guppi_57543_08647_HIP62207_0033.gpuspec.0000.h5

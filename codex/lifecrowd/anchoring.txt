@@ -1,0 +1,2 @@
+roster available 8 4 change [ 0.507 -0.339 -0.231 -0.906  0.911  0.707 -0.533 -0.637] scale 1.1899 hits 6 closer 0 atleast 14 of 32 recovery signs 0.375
+crossfit available 9 4 change [-0.806  0.304 -0.209 -0.132  0.711  0.434 -0.374 -0.424] scale 0.5115 hits 6 closer 0 atleast 17 of 36 recovery signs 0.1667

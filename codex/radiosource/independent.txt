@@ -1,0 +1,4 @@
+26 full hash and 4096 direct apertures matched
+33 full hash and 4096 direct apertures matched
+47 full hash and 4096 direct apertures matched
+57 full hash and 4096 direct apertures matched

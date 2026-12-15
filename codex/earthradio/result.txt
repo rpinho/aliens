@@ -1,0 +1,9 @@
+astropy 8.0.3 numpy 2.5.5
+ra dec 191.24541666666664 39.279445833333334 time [   0.          749.99999993 1517.99999967] observed changes [  0.         110.58463001 218.33376002] expected [   0.          -86.32031784 -172.86376921]
+projected [   0.          -86.32149564 -172.86582243] rotation only [   0.          -83.66987023 -167.50204883] orbit only [ 0.         -2.6516254  -5.36377359]
+all sky max [  0.         133.42727833 270.69458822] gap [  0.         -22.84264832 -52.36082819]
+stress min max [   0.          -88.59054793 -177.52221506] [   0.          -84.00928548 -168.12662331]
+injected stationary, reversed, shuffled, identical permutations, extra slope passes 4096 0 674 674 0
+constant residual acceleration toward observer in m/s^2 0.044788170674964135
+matches False
+spherical spin plus orbit [   0.          -85.99489191 -172.19391126]

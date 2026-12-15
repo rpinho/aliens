@@ -1,0 +1,12 @@
+{
+ "allsky": {
+  "key": "allsky_meta",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+scan_id%2Cframe_num%2Cband%2Cscangrp%2Cmjd_obs%2Cqual_frame%2Csaa_sep%2Cmoon_sep%2Cqual_scan%2Cmagzp+FROM+allsky_4band_p1bm_frm+WHERE+scan_id+in+%28%2702282a%27%2C%2702286b%27%2C%2702290a%27%2C%2702294b%27%2C%2702297a%27%2C%2702298a%27%2C%2702301a%27%2C%2702302a%27%2C%2702305a%27%2C%2702306a%27%2C%2702309a%27%2C%2702310a%27%2C%2702313a%27%2C%2702317a%27%2C%2702321a%27%2C%2702325a%27%2C%27ab41%27%29+AND+band+in+%281%2C3%29+AND+crval1+BETWEEN+77.5+AND+79.5+AND+crval2+BETWEEN+-26+AND+-24",
+  "sha": "bf06882b2c46bb7d3d6ac615346282e0e5cc9a909cdd8cf0c131cc59fff9868f"
+ },
+ "3bandcryo": {
+  "key": "3bandcryo_meta",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+scan_id%2Cframe_num%2Cband%2Cscangrp%2Cmjd_obs%2Cqual_frame%2Csaa_sep%2Cmoon_sep%2Cqual_scan%2Cmagzp+FROM+allsky_3band_p1bm_frm+WHERE+scan_id+in+%28%2708061b%27%2C%2708065b%27%2C%2708073b%27%2C%2708076a%27%2C%2708077b%27%2C%2708080a%27%2C%2708081b%27%2C%2708084a%27%2C%2708085b%27%2C%2708092a%27%2C%2708096a%27%2C%2708104a%27%2C%27ab31%27%29+AND+band+in+%281%2C3%29+AND+crval1+BETWEEN+77.5+AND+79.5+AND+crval2+BETWEEN+-26+AND+-24",
+  "sha": "5489f591c575793f7486b62ac62ec8e44c3d630db96049db2ae1d54b1b390969"
+ }
+}

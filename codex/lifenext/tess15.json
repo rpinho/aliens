@@ -1,0 +1,5 @@
+{
+ "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0001/8533/6364/tess2019226182529-s0015-0000000185336364-0151-s_lc.fits",
+ "archive": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:TESS/product/tess2019226182529-s0015-0000000185336364-0151-s_lc.fits",
+ "sha": "f80cc148ebaffccf30e0b9e23121eb363357b95248b2f8154695864c88eb4479"
+}

@@ -1,0 +1,28 @@
+on 33 peak, strongest competitor, center, rate, tied tracks 20.890843456508527 5.215318848099974 -7 0.13 1
+on 35 peak, strongest competitor, center, rate, tied tracks 39.134156534108904 4.9440836129154695 -46 0.14 2
+on 37 peak, strongest competitor, center, rate, tied tracks 41.88111618300885 5.154534095276832 -84 0.14 2
+wide training gate True
+compact peaks, perturbation fits [-7, -46, -84] 27 27
+early worst-row displacements [1, 8, 6, 6, 3, 3]
+late worst-row displacements [1, 8, 4, 8, 0, 6]
+off worst-row displacements [1, 16, 10]
+compact vs wide [-7, -46, -84] [-7, -46, -84]
+early compact (68.78283, 0, True)
+early wide (68.78283, 0, True)
+early early (235.25334, 0, True)
+late missing [39, 40, 41, 42, 43, 44]
+off compact (5.99996, 0, True)
+off wide (5.99996, 0, True)
+off early (2.2117, 37, False)
+on 33 peak, strongest competitor, center, rate, tied tracks 20.890843456508527 5.215318848099974 -7 0.13 1
+on 35 peak, strongest competitor, center, rate, tied tracks 39.134156534108904 4.9440836129154695 -46 0.14 2
+on 37 peak, strongest competitor, center, rate, tied tracks 41.88111618300885 5.154534095276832 -84 0.14 2
+wide training gate True
+33 compact pixels verified 65536
+34 compact pixels verified 65536
+35 compact pixels verified 65536
+36 compact pixels verified 65536
+37 compact pixels verified 65536
+38 compact pixels verified 65536
+rate tie 35 0.14, 0.15
+rate tie 37 0.14, 0.15

@@ -1,0 +1,64 @@
+spectra a92a2b834234cb73a22e2ab93d085299e64cce768ed3ea97660e40c0f3193aa4
+predicted first and last relative bins [[-200, -210], [-214, -224], [-228, -238], [-241, -251], [-254, -264], [-267, -277], [-281, -291], [-294, -304], [-308, -318], [-321, -331], [-334, -344], [-348, -358]]
+scan 45 HIP68337 0.734446 rank 2
+scan 46 HIP67120 0.513018 rank 1532
+scan 47 HIP68337 0.611482 rank 229
+scan 48 HIP67142 0.383143 rank 3325
+scan 49 HIP68337 0.324429 rank 3483
+scan 50 HIP67155 0.590161 rank 372
+scan 51 HIP68469 0.435071 rank 2833
+scan 52 HIP67315 0.561429 rank 693
+scan 53 HIP68469 0.537179 rank 1057
+scan 54 HIP67344 0.518071 rank 1417
+scan 55 HIP68469 0.698607 rank 9
+scan 56 HIP67369 0.327571 rank 3473
+primary win 0.519551 rank 620 votes 8
+broken clocks at least as strong 1196 of 4096, percentiles [0.43591  0.508348 0.556733 0.581695]
+clock fixed point counts [1531 1494  747  241   66   14    3]
+primary pass False
+group 45 to 50 win 0.526113 rank 642 votes 4
+group 51 to 56 win 0.512988 rank 1165 votes 4
+group 45 to 47 win 0.619649 rank 8 votes 3
+group 48 to 50 win 0.432577 rank 3315 votes 1
+group 51 to 53 win 0.511226 rank 1374 votes 2
+group 54 to 56 win 0.51475 rank 1305 votes 2
+width 1 win 0.504603 rank 1443 votes 6
+width 5 win 0.554588 rank 19 votes 7
+shift -1 win 0.521241 rank 555 votes 7
+shift 1 win 0.552457 rank 22 votes 6
+omitting 45 win 0.500015 rank 1758 votes 7
+omitting 46 win 0.520144 rank 633 votes 7
+omitting 47 win 0.511193 rank 1077 votes 7
+omitting 48 win 0.531951 rank 249 votes 8
+omitting 49 win 0.537289 rank 153 votes 8
+omitting 50 win 0.513131 rank 964 votes 7
+omitting 51 win 0.527231 rank 388 votes 8
+omitting 52 win 0.515744 rank 830 votes 7
+omitting 53 win 0.517948 rank 726 votes 7
+omitting 54 win 0.519685 rank 641 votes 7
+omitting 55 win 0.503273 rank 1548 votes 7
+omitting 56 win 0.537003 rank 152 votes 8
+transition 0 passes 3 median 0.500055 center 0
+transition 0.25 passes 3127 median 0.605033 center 1
+transition 0.5 passes 3501 median 0.702949 center 1
+transition 1 passes 3501 median 0.856244 center 1
+transition 2 passes 3501 median 0.983205 center 1
+comparison 0 passes 3 median 0.500055 center 0
+comparison 0.25 passes 575 median 0.559458 center 0
+comparison 0.5 passes 3388 median 0.617506 center 1
+comparison 1 passes 3501 median 0.724921 center 1
+comparison 2 passes 3501 median 0.883586 center 1
+replacement first/last offsets [[4, 8], [4, 8]] opposite split wins [0.857271 0.891202] mean 0.874237 rank 1
+replacement gain 0.354686
+single 45 shift 2 peak 0.802396 rank 1
+single 46 shift 4 peak 0.849364 rank 1
+single 47 shift 4 peak 0.853578 rank 1
+single 48 shift 6 peak 0.905938 rank 1
+single 49 shift 6 peak 0.885729 rank 1
+single 50 shift 6 peak 0.854274 rank 1
+single 51 shift 6 peak 1.0 rank 1
+single 52 shift 7 peak 0.982808 rank 1
+single 53 shift 7 peak 0.999893 rank 1
+single 54 shift 6 peak 0.918345 rank 1
+single 55 shift 5 peak 0.999929 rank 1
+single 56 shift 5 peak 0.967616 rank 1

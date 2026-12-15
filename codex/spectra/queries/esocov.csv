@@ -1,0 +1,15 @@
+instrument_name,obs_id,obs_collection,obs_publisher_did,s_ra,s_dec,em_min,em_max,dataproduct_type,access_url,access_estsize
+VIRCAM,1258677,VIKING,ivo://eso.org/ID?ADP.2020-03-02T18:38:39.418,225.406314,0.482561,1.992E-6,2.301E-6,image,https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2020-03-02T18:38:39.418,113944
+VIRCAM,"1258674, 1258677",VIKING,ivo://eso.org/ID?ADP.2020-03-02T18:38:39.405,225.406216,0.482684,1.166E-6,1.339E-6,image,https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2020-03-02T18:38:39.405,116285
+OMEGACAM,919452,KIDS,ivo://eso.org/ID?ADP.2024-12-16T08:02:26.934,226.004639,0.512055,3.27E-7,3.83E-7,image,https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2024-12-16T08:02:26.934,1459016
+OMEGACAM,919461,KIDS,ivo://eso.org/ID?ADP.2024-12-16T08:02:26.946,226.002833,0.501499,6.82E-7,8.38E-7,image,https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2024-12-16T08:02:26.946,1497614
+VIRCAM,"1258674, 1258677",VIKING,ivo://eso.org/ID?ADP.2020-03-02T18:38:39.386,225.309725,0.48132,1.166E-6,1.339E-6,image,https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2020-03-02T18:38:39.386,44360
+VIRCAM,1258674,VIKING,ivo://eso.org/ID?ADP.2020-03-02T18:38:39.388,225.406323,0.482592,1.166E-6,1.339E-6,image,https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2020-03-02T18:38:39.388,115606
+VIRCAM,1258677,VIKING,ivo://eso.org/ID?ADP.2020-03-02T18:38:39.398,225.406356,0.482556,1.499E-6,1.791E-6,image,https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2020-03-02T18:38:39.398,113348
+VIRCAM,1258674,VIKING,ivo://eso.org/ID?ADP.2020-03-02T18:38:39.409,225.406311,0.482543,9.74E-7,1.067E-6,image,https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2020-03-02T18:38:39.409,114762
+VIRCAM,1258677,VIKING,ivo://eso.org/ID?ADP.2020-03-02T18:38:39.413,225.406355,0.482562,1.166E-6,1.339E-6,image,https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2020-03-02T18:38:39.413,113863
+VIRCAM,1258674,VIKING,ivo://eso.org/ID?ADP.2020-03-02T18:38:39.424,225.40634,0.482591,8.29E-7,9.27E-7,image,https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2020-03-02T18:38:39.424,115346
+OMEGACAM,919455,KIDS,ivo://eso.org/ID?ADP.2024-12-16T08:02:26.938,226.001,0.500972,4.06E-7,5.39E-7,image,https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2024-12-16T08:02:26.938,1500638
+OMEGACAM,1949433,KIDS,ivo://eso.org/ID?ADP.2024-12-16T08:02:26.950,225.998055,0.501305,6.82E-7,8.38E-7,image,https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2024-12-16T08:02:26.950,1500958
+VIRCAM,"1258674, 1258677",VIKING,ivo://eso.org/ID?ADP.2020-03-02T18:38:39.428,225.309729,0.57291,1.166E-6,1.339E-6,image,https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2020-03-02T18:38:39.428,44418
+OMEGACAM,919458,KIDS,ivo://eso.org/ID?ADP.2024-12-16T08:02:26.942,225.998222,0.504472,5.61E-7,6.97E-7,image,https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2024-12-16T08:02:26.942,1499857

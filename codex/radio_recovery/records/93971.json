@@ -1,0 +1,56 @@
+{
+ "center_freq": 1475.09765625,
+ "decl": -16.8463979844,
+ "file_type": "HDF5",
+ "id": 93971,
+ "md5sum": "44083b4b938742af5c582b87dce4af3a",
+ "mjd": 58452.84997685185,
+ "quality": "Ungraded",
+ "ra": 353.207000231,
+ "size": 15620150948,
+ "target": "HIP116215",
+ "telescope": "GBT",
+ "tempX": "Unknown",
+ "tempY": "Unknown",
+ "url": "https://bldata.berkeley.edu/pipeline/AGBT18B_999_71/holding/spliced_blc1011121314151617_guppi_58452_73438_HIP116215_0062.gpuspec.0000.h5",
+ "utc": "Fri, 30 Nov 2018 20:23:58 GMT",
+ "header": {
+  "DIMENSION_LABELS": [
+   "frequency",
+   "feed_id",
+   "time"
+  ],
+  "az_start": 0.0,
+  "data_type": 1,
+  "fch1": 1926.26953125,
+  "foff": -2.7939677238464355e-06,
+  "machine_id": 20,
+  "nbits": 32,
+  "nchans": 322961408,
+  "nifs": 1,
+  "source_name": "HIP116215",
+  "src_dej": -16.846397984375574,
+  "src_raj": 23.547133348732462,
+  "telescope_id": 6,
+  "tsamp": 18.253611008,
+  "tstart": 58452.84997685185,
+  "za_start": 0.0
+ },
+ "shape": [
+  16,
+  1,
+  322961408
+ ],
+ "chunks": [
+  1,
+  1,
+  1048576
+ ],
+ "reads": [
+  [
+   0,
+   65536,
+   "e2c993816aef4fdd673bc5eef2c23540db70cee75e762cd4ff54e4d6f870a126"
+  ]
+ ]
+}

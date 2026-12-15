@@ -1,0 +1,6 @@
+fixed frame target [2.131 0.816] night scatter [1.397 1.246] joint controls 254 matched 27 field scatter [1.585 1.247]
+fixed night target [1.922 0.962] night scatter [1.617 0.704] joint controls 254 matched 27 field scatter [1.915 1.517]
+kron frame target [2.235 0.859] night scatter [1.144 0.607] joint controls 254 matched 27 field scatter [1.794 1.097]
+kron night target [2.423 1.033] night scatter [0.838 0.461] joint controls 254 matched 27 field scatter [2.144 1.297]
+image frame target [1.69 0.09] night scatter [0.788 0.798] joint controls 249 matched 27 field scatter [2.586 1.244]
+image night target [2.471 0.076] night scatter [1.01  0.779] joint controls 249 matched 27 field scatter [1.998 1.533]

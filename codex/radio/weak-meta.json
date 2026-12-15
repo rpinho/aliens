@@ -1,0 +1,13 @@
+{
+  "source": "seti_radio_1213_referee/r2/_referee_audit/weak.npy",
+  "sha256": "2f3ed35a03be105c18a025931160538ccd46afb6744fd8428355d52f95f0b561",
+  "shape": [
+    16,
+    4001
+  ],
+  "reference_channel": 171821987,
+  "fch1_hz": 1926269531.25,
+  "foff_hz": -2.835503418452676,
+  "dt_seconds": 17.986224128,
+  "scan": "spliced_blc0001020304050607_guppi_57552_35550_HIP102362_0048.gpuspec.0000.h5"
+}

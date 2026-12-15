@@ -1,0 +1,9 @@
+method,family,n,flags_half,fraction
+gauss,full,10000,0,0
+gauss,scramble,10000,0,0
+gauss,pair,10000,0,0
+gauss,half,10000,10000,1
+moment,full,10000,0,0
+moment,scramble,10000,0,0
+moment,pair,10000,0,0
+moment,half,10000,10000,1

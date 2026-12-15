@@ -1,0 +1,4 @@
+VIS identical target pixels 5041
+NIR_H identical target pixels 5041
+NIR_J identical target pixels 5041
+NIR_Y identical target pixels 5041

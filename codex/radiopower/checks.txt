@@ -1,0 +1,28 @@
+direct 0 0
+direct 0.25 526
+direct 0.5 2967
+direct 1 3010
+direct 2 3010
+renormalize 13 rows of trials 0.25 0 0.00258
+renormalize 13 rows of trials 0.5 0 0.00879
+renormalize 13 rows of trials 1 0 0.0307
+997 matched half rolled shuffled, before and after [3, 4096, 3, 3, 1, 939]
+252 matched half rolled shuffled, before and after [2, 4096, 2, 2, 0, 958]
+scans [41 42 43 44] actual -0.30292
+copied [39] sum percent 35.2427 passes 3010
+copied [40] sum percent 17.7247 passes 3010
+copied [39 40] sum percent 26.4837 passes 3010
+scans [41 43] actual 0.01808
+copied [39] sum percent 35.2427 passes 3010
+copied [40] sum percent 17.7247 passes 2881
+copied [39 40] sum percent 26.4837 passes 3010
+scans [42 44] actual -0.47525
+copied [39] sum percent 35.2427 passes 3010
+copied [40] sum percent 17.7247 passes 2926
+copied [39 40] sum percent 26.4837 passes 3010
+block resampling min 2.5 50 97.5 max percent & passes [22.271 23.982 26.464 29.339 31.296] [3010 3010 3010 3010 3010]
+exploratory [41 42 43 44] peak channel offset, score, as strong of 46 15 5.1448 0
+exploratory [41] peak channel offset, score, as strong of 46 5 4.2698 2
+exploratory [42] peak channel offset, score, as strong of 46 10 4.8481 0
+exploratory [43] peak channel offset, score, as strong of 46 14 9.7561 0
+exploratory [44] peak channel offset, score, as strong of 46 18 5.3321 0

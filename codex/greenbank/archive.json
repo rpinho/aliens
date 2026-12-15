@@ -1,0 +1,122 @@
+[
+  {
+    "candidate": "P24-02",
+    "target": "HIP100064",
+    "mjd": 57529.385775462964,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_197/holding/spliced_blc0001020304050607_guppi_57529_33332_HIP100064_0003.gpuspec.0000.h5",
+    "md5sum": "6a45f762ecb6880f8f2aa053f6e8bed0",
+    "ra": 304.5137458333,
+    "decl": -12.1330552778,
+    "size": 15356032075
+  },
+  {
+    "candidate": "P24-02",
+    "target": "HIP99034",
+    "mjd": 57529.390625,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_197/holding/spliced_blc0001020304050607_guppi_57529_33750_HIP99034_0004.gpuspec.0000.h5",
+    "md5sum": "3f7f17106c8b859e0f988b647695cb96",
+    "ra": 301.5958208333,
+    "decl": 14.9116447222,
+    "size": 15407284631
+  },
+  {
+    "candidate": "P24-02",
+    "target": "HIP100064",
+    "mjd": 57529.395462962966,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_197/holding/spliced_blc0001020304050607_guppi_57529_34168_HIP100064_0005.gpuspec.0000.h5",
+    "md5sum": "7a31cfffb1b303177b2c4ef76aa7283f",
+    "ra": 304.5137375,
+    "decl": -12.1330533333,
+    "size": 15313987993
+  },
+  {
+    "candidate": "P24-02",
+    "target": "HIP99221",
+    "mjd": 57529.40011574074,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_197/holding/spliced_blc0001020304050607_guppi_57529_34570_HIP99221_0006.gpuspec.0000.h5",
+    "md5sum": "dd3be35e9e5330a7ba335122749dca70",
+    "ra": 302.1291541667,
+    "decl": 10.0625030556,
+    "size": 15321106469
+  },
+  {
+    "candidate": "P24-02",
+    "target": "HIP100064",
+    "mjd": 57529.404756944445,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_197/holding/spliced_blc0001020304050607_guppi_57529_34971_HIP100064_0007.gpuspec.0000.h5",
+    "md5sum": "8071d6a4d68cf8440af8e0dd107f3f05",
+    "ra": 304.5137375,
+    "decl": -12.1330627778,
+    "size": 15325732121
+  },
+  {
+    "candidate": "P24-02",
+    "target": "HIP99322",
+    "mjd": 57529.40954861111,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_197/holding/spliced_blc0001020304050607_guppi_57529_35386_HIP99322_0008.gpuspec.0000.h5",
+    "md5sum": "6786401857068a5fa60ff3d3232b9c90",
+    "ra": 302.3999875,
+    "decl": 14.2866647222,
+    "size": 15298453490
+  },
+  {
+    "candidate": "P24-03",
+    "target": "HIP54677",
+    "mjd": 57517.10172453704,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_182/holding/spliced_blc0001020304050607_guppi_57517_08789_HIP54677_0009.gpuspec.0000.h5",
+    "md5sum": "b73746ce76a5fe4ab1da7b5a6ca61e8c",
+    "ra": 167.8908291667,
+    "decl": -13.6838894444,
+    "size": 15422770225
+  },
+  {
+    "candidate": "P24-03",
+    "target": "HIP53759",
+    "mjd": 57517.10658564815,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_182/holding/spliced_blc0001020304050607_guppi_57517_09209_HIP53759_0010.gpuspec.0000.h5",
+    "md5sum": "e5585d05a1c3e0ec54eadccc1bfab20e",
+    "ra": 164.975,
+    "decl": 17.3169525,
+    "size": 15379104171
+  },
+  {
+    "candidate": "P24-03",
+    "target": "HIP54677",
+    "mjd": 57517.11142361111,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_182/holding/spliced_blc0001020304050607_guppi_57517_09628_HIP54677_0011.gpuspec.0000.h5",
+    "md5sum": "c63fb28ca2d568742a9d009233393bd9",
+    "ra": 167.8908,
+    "decl": -13.6838952778,
+    "size": 15410668965
+  },
+  {
+    "candidate": "P24-03",
+    "target": "HIP53820",
+    "mjd": 57517.11609953704,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_182/holding/spliced_blc0001020304050607_guppi_57517_10032_HIP53820_0012.gpuspec.0000.h5",
+    "md5sum": "97a1128e5c055d98b0a761354f7a5104",
+    "ra": 165.1708291667,
+    "decl": 12.6377738889,
+    "size": 15443243208
+  },
+  {
+    "candidate": "P24-03",
+    "target": "HIP54677",
+    "mjd": 57517.120775462965,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_182/holding/spliced_blc0001020304050607_guppi_57517_10436_HIP54677_0013.gpuspec.0000.h5",
+    "md5sum": "5ac88b6a4937b33913adf51fdaa919b9",
+    "ra": 167.890825,
+    "decl": -13.6838916667,
+    "size": 15392278077
+  },
+  {
+    "candidate": "P24-03",
+    "target": "HIP53839",
+    "mjd": 57517.12541666667,
+    "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_182/holding/spliced_blc0001020304050607_guppi_57517_10836_HIP53839_0014.gpuspec.0000.h5",
+    "md5sum": "ca9cf6dbeabb6824e1965b5e484066ef",
+    "ra": 165.208325,
+    "decl": 12.0813955556,
+    "size": 15442080802
+  }
+]

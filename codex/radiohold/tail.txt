@@ -1,0 +1,2 @@
+grid scans 41-44, hits, total, score min/median/max 0 11452 [-2.76191  0.24858  1.74122]
+both scans 41-44, hits, total, score min/median/max 0 31 [1.046   1.32295 1.53029]

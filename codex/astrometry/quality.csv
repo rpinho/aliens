@@ -1,0 +1,3 @@
+source_id,astrometric_params_solved,ruwe,visibility_periods_used,ipd_frac_multi_peak,phot_bp_rp_excess_factor,duplicated_source,classprob_dsc_combmod_galaxy,classprob_dsc_combmod_star,classprob_dsc_combmod_quasar,parallax_pmra_corr,parallax_pmdec_corr,parallax,parallax_error,pmra,pmra_error,pmdec,pmdec_error,pmra_pmdec_corr
+2537169058718372992,3,,13,0,0.96542424,false,1.7224167E-5,0.9963599,0.0033113658,,,,,,,,,
+4419500147626172544,95,1.0758677,11,0,1.1881483,false,6.232648E-7,0.42924842,0.57074946,0.19052914,0.18260163,2.443292668140038,1.1795591,-3.671421952536105,1.6681329,1.0835383063287305,1.8213997,-0.30896956

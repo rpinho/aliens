@@ -1,0 +1,18 @@
+{
+ "center_freq": 3009.09375,
+ "decl": -31.1688888889,
+ "file_type": "HDF5",
+ "id": 95678,
+ "md5sum": "e045a1a7591e31c25b5f8acb3f88f39f",
+ "mjd": 57944.299733796295,
+ "quality": "Ungraded",
+ "ra": 173.6229166667,
+ "size": 14970013159,
+ "target": "HIP56452_S",
+ "telescope": "Parkes",
+ "tempX": "NULL",
+ "tempY": "NULL",
+ "url": "http://blpd8.ssl.berkeley.edu/dl2/Parkes_57944_25898_HIP56452_S_fine.h5",
+ "utc": "Mon, 10 Jul 2017 07:11:37 GMT",
+ "failed": "(404, None)"
+}

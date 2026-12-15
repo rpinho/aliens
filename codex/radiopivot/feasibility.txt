@@ -1,0 +1,2 @@
+local grid best max residual 0.416904 period 3989.3238 passing 1107 period range [ 3293.359 11298.524]
+stellar grid best max residual 2.228975 period 172800.0 passing 0 period range []

@@ -1,0 +1,7 @@
+independent replication 48 aperture-source rows exactly within 1e-9 of original study
+strict >=3 comparisons 11 hits 2 closer 0
+strict full comparisons 10 hits 1 closer 0
+broad >=3 comparisons 44 hits 6 closer 0
+broad full comparisons 40 hits 4 closer 0
+all >=3 comparisons 341 hits 9 closer 0
+all full comparisons 306 hits 6 closer 0

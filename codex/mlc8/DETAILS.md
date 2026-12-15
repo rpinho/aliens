@@ -1,0 +1,3 @@
+# Calibration details
+
+For the archive sensitivity test score 2,048 distinct misplaced tracks sampled at random from absolute offsets 64–5500 against the fixed original control band. When an injection overlaps a control column, add power to that column too. Randomized injections choose one wrong-frequency offset separately per row. Keep the count-above, pooled score and scan-direction gates together. For the 4,096 row permutations shuffle within each of the three off-target scans independently and count exceedances of the original pooled three-channel sum. The narrow cutout replay is diagnostic and has fewer channels. The core measurements come from the wider window.

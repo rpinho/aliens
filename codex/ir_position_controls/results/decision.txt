@@ -1,0 +1,4 @@
+A screen False origin False worst null upper (0.41973526497756647, 'shuffled_moment') worst power lower (0.9998710480273618, 'r2500') worst nuisance upper (0.9754508045901038, 'flux_scan')
+B screen False origin False worst null upper (0.02841840780066501, 'shuffled_moment') worst power lower (0.9306982748908372, 'r2000') worst nuisance upper (0.9587362665210823, 'flux_shift')
+Selected NONE
+Stationary exclusion False worst upper (0.00012895197263819165, 'r2500') power lower (0.002328618483141833, 'co_located')

@@ -1,0 +1,394 @@
+[
+ {
+  "center_freq": 3094.0546875,
+  "decl": -61.4277777778,
+  "file_type": "HDF5",
+  "id": 101672,
+  "md5sum": "a2eef23ef021d6add1d8ab305be24020",
+  "mjd": 57958.96707175926,
+  "quality": "Ungraded",
+  "ra": 49.455,
+  "size": 12049561159,
+  "target": "HIP15330_S",
+  "telescope": "Parkes",
+  "tempX": "NULL",
+  "tempY": "NULL",
+  "url": "http://blpd8.ssl.berkeley.edu/dl/Parkes_57958_83555_HIP15330_S_fine.h5",
+  "utc": "Mon, 24 Jul 2017 23:12:35 GMT",
+  "header": {
+   "DIMENSION_LABELS": [
+    "frequency",
+    "feed_id",
+    "time"
+   ],
+   "az_start": 0.0,
+   "data_type": 1,
+   "fch1": 2743.95703125,
+   "foff": 2.7939677238464355e-06,
+   "machine_id": 20,
+   "nbits": 32,
+   "nchans": 250609664,
+   "nifs": 1,
+   "source_name": "HIP15330_S",
+   "src_dej": -61.42777777777778,
+   "src_raj": 3.297,
+   "telescope_id": 6,
+   "tsamp": 18.253611008,
+   "tstart": 57958.96707175926,
+   "za_start": 0.0
+  },
+  "shape": [
+   16,
+   1,
+   250609664
+  ],
+  "chunks": [
+   1,
+   1,
+   1048576
+  ],
+  "reads": [
+   [
+    0,
+    65536,
+    "a484297669138c5fa98d8a3ca305621e9780a58abaa55b452cde0cbd7e0deeb1"
+   ]
+  ]
+ },
+ {
+  "center_freq": 3092.98046875,
+  "decl": -31.1688888889,
+  "file_type": "HDF5",
+  "id": 97868,
+  "md5sum": "690016b7f461150cbd75f103085578cf",
+  "mjd": 57783.77324074074,
+  "quality": "Ungraded",
+  "ra": 173.6229166667,
+  "size": 12144634029,
+  "target": "HIP56452_S",
+  "telescope": "Parkes",
+  "tempX": "NULL",
+  "tempY": "NULL",
+  "url": "http://blpd8.ssl.berkeley.edu/dl/Parkes_57783_66809_HIP56452_S_fine.h5",
+  "utc": "Mon, 30 Jan 2017 18:33:28 GMT",
+  "header": {
+   "DIMENSION_LABELS": [
+    "frequency",
+    "feed_id",
+    "time"
+   ],
+   "az_start": 0.0,
+   "data_type": 1,
+   "fch1": 2741.41796875,
+   "foff": 2.7939677238464355e-06,
+   "machine_id": 20,
+   "nbits": 32,
+   "nchans": 251658240,
+   "nifs": 1,
+   "source_name": "HIP56452_S",
+   "src_dej": -31.16888888888889,
+   "src_raj": 11.574861111111112,
+   "telescope_id": 6,
+   "tsamp": 18.253611008,
+   "tstart": 57783.773252314815,
+   "za_start": 0.0
+  },
+  "shape": [
+   16,
+   1,
+   251658240
+  ],
+  "chunks": [
+   1,
+   1,
+   1048576
+  ],
+  "reads": [
+   [
+    0,
+    65536,
+    "a54a673285c36cf5a00a3c4299651a97c4c0e43071049a9bf908eefabb557d70"
+   ]
+  ]
+ },
+ {
+  "center_freq": 3092.98046875,
+  "decl": 0.0,
+  "file_type": "HDF5",
+  "id": 96976,
+  "md5sum": "4bb132e7536f530b6e40ad5e87ad1253",
+  "mjd": 57738.88721064815,
+  "quality": "Ungraded",
+  "ra": 0.0,
+  "size": 12125779218,
+  "target": "HIP59780_S",
+  "telescope": "Parkes",
+  "tempX": "NULL",
+  "tempY": "NULL",
+  "url": "http://blpd8.ssl.berkeley.edu/dl/Parkes_57738_76656_HIP59780_S_fine.h5",
+  "utc": "Fri, 16 Dec 2016 21:17:35 GMT",
+  "header": {
+   "DIMENSION_LABELS": [
+    "frequency",
+    "feed_id",
+    "time"
+   ],
+   "az_start": 0.0,
+   "data_type": 1,
+   "fch1": 2741.41796875,
+   "foff": 2.7939677238464355e-06,
+   "machine_id": 20,
+   "nbits": 32,
+   "nchans": 251658240,
+   "nifs": 1,
+   "source_name": "HIP59780_S",
+   "src_dej": 0.0,
+   "src_raj": 0.0,
+   "telescope_id": 4,
+   "tsamp": 18.253611008,
+   "tstart": 57738.88722222222,
+   "za_start": 0.0
+  },
+  "shape": [
+   16,
+   1,
+   251658240
+  ],
+  "chunks": [
+   1,
+   1,
+   1048576
+  ],
+  "reads": [
+   [
+    0,
+    65536,
+    "b3c0d72e3a68a22de0fed2293e0ced0de79902a6ab29d9958443e6baf9c4dcac"
+   ]
+  ]
+ },
+ {
+  "center_freq": 3092.98046875,
+  "decl": 0.0,
+  "file_type": "HDF5",
+  "id": 96982,
+  "md5sum": "d95aa107b8655f21374db35cb68685ee",
+  "mjd": 57738.91291666667,
+  "quality": "Ungraded",
+  "ra": 0.0,
+  "size": 12118939878,
+  "target": "HIP60310_S",
+  "telescope": "Parkes",
+  "tempX": "NULL",
+  "tempY": "NULL",
+  "url": "http://blpd8.ssl.berkeley.edu/dl/Parkes_57738_78876_HIP60310_S_fine.h5",
+  "utc": "Fri, 16 Dec 2016 21:54:36 GMT",
+  "header": {
+   "DIMENSION_LABELS": [
+    "frequency",
+    "feed_id",
+    "time"
+   ],
+   "az_start": 0.0,
+   "data_type": 1,
+   "fch1": 2741.41796875,
+   "foff": 2.7939677238464355e-06,
+   "machine_id": 20,
+   "nbits": 32,
+   "nchans": 251658240,
+   "nifs": 1,
+   "source_name": "HIP60310_S",
+   "src_dej": 0.0,
+   "src_raj": 0.0,
+   "telescope_id": 4,
+   "tsamp": 18.253611008,
+   "tstart": 57738.91291666667,
+   "za_start": 0.0
+  },
+  "shape": [
+   16,
+   1,
+   251658240
+  ],
+  "chunks": [
+   1,
+   1,
+   1048576
+  ],
+  "reads": [
+   [
+    0,
+    65536,
+    "55b8f8c9adf38acf04fa78e9ee56c628358f8303088b647c4ccfadecf1c57d91"
+   ]
+  ]
+ },
+ {
+  "center_freq": 3092.98046875,
+  "decl": 0.0,
+  "file_type": "HDF5",
+  "id": 96988,
+  "md5sum": "e1812df1fb3b605ebc42087a962e1df3",
+  "mjd": 57738.93824074074,
+  "quality": "Ungraded",
+  "ra": 0.0,
+  "size": 12116027272,
+  "target": "HIP61084_S",
+  "telescope": "Parkes",
+  "tempX": "NULL",
+  "tempY": "NULL",
+  "url": "http://blpd8.ssl.berkeley.edu/dl/Parkes_57738_81064_HIP61084_S_fine.h5",
+  "utc": "Fri, 16 Dec 2016 22:31:04 GMT",
+  "header": {
+   "DIMENSION_LABELS": [
+    "frequency",
+    "feed_id",
+    "time"
+   ],
+   "az_start": 0.0,
+   "data_type": 1,
+   "fch1": 2741.41796875,
+   "foff": 2.7939677238464355e-06,
+   "machine_id": 20,
+   "nbits": 32,
+   "nchans": 251658240,
+   "nifs": 1,
+   "source_name": "HIP61084_S",
+   "src_dej": 0.0,
+   "src_raj": 0.0,
+   "telescope_id": 4,
+   "tsamp": 18.253611008,
+   "tstart": 57738.93824074074,
+   "za_start": 0.0
+  },
+  "shape": [
+   16,
+   1,
+   251658240
+  ],
+  "chunks": [
+   1,
+   1,
+   1048576
+  ],
+  "reads": [
+   [
+    0,
+    65536,
+    "3d2c60d0f424a685b2384c0d4a9ef37bf2048a5eea200139b434e25cdddbb096"
+   ]
+  ]
+ },
+ {
+  "center_freq": 3092.98046875,
+  "decl": 0.0,
+  "file_type": "HDF5",
+  "id": 96994,
+  "md5sum": "920f61dcb9af4d955640d2064e80076f",
+  "mjd": 57738.96255787037,
+  "quality": "Ungraded",
+  "ra": 0.0,
+  "size": 12119806804,
+  "target": "HIP61291_S",
+  "telescope": "Parkes",
+  "tempX": "NULL",
+  "tempY": "NULL",
+  "url": "http://blpd8.ssl.berkeley.edu/dl/Parkes_57738_83165_HIP61291_S_fine.h5",
+  "utc": "Fri, 16 Dec 2016 23:06:05 GMT",
+  "header": {
+   "DIMENSION_LABELS": [
+    "frequency",
+    "feed_id",
+    "time"
+   ],
+   "az_start": 0.0,
+   "data_type": 1,
+   "fch1": 2741.41796875,
+   "foff": 2.7939677238464355e-06,
+   "machine_id": 20,
+   "nbits": 32,
+   "nchans": 251658240,
+   "nifs": 1,
+   "source_name": "HIP61291_S",
+   "src_dej": 0.0,
+   "src_raj": 0.0,
+   "telescope_id": 4,
+   "tsamp": 18.253611008,
+   "tstart": 57738.96255787037,
+   "za_start": 0.0
+  },
+  "shape": [
+   16,
+   1,
+   251658240
+  ],
+  "chunks": [
+   1,
+   1,
+   1048576
+  ],
+  "reads": [
+   [
+    0,
+    65536,
+    "90f03ed6743906807cb9173245055d1cb83b6cddfd856b66c3b3f17511d918d0"
+   ]
+  ]
+ },
+ {
+  "center_freq": 3094.0546875,
+  "decl": -55.2588888889,
+  "file_type": "HDF5",
+  "id": 101718,
+  "md5sum": "e09b95ddf8e846edec34b91fa2934569",
+  "mjd": 57960.31185185185,
+  "quality": "Ungraded",
+  "ra": 213.30625,
+  "size": 12030286271,
+  "target": "HIP69454_S",
+  "telescope": "Parkes",
+  "tempX": "NULL",
+  "tempY": "NULL",
+  "url": "http://blpd8.ssl.berkeley.edu/dl/Parkes_57960_26944_HIP69454_S_fine.h5",
+  "utc": "Wed, 26 Jul 2017 07:29:04 GMT",
+  "header": {
+   "DIMENSION_LABELS": [
+    "frequency",
+    "feed_id",
+    "time"
+   ],
+   "az_start": 0.0,
+   "data_type": 1,
+   "fch1": 2743.95703125,
+   "foff": 2.7939677238464355e-06,
+   "machine_id": 20,
+   "nbits": 32,
+   "nchans": 250609664,
+   "nifs": 1,
+   "source_name": "HIP69454_S",
+   "src_dej": -55.25888888888889,
+   "src_raj": 14.220416666666667,
+   "telescope_id": 6,
+   "tsamp": 18.253611008,
+   "tstart": 57960.31185185185,
+   "za_start": 0.0
+  },
+  "shape": [
+   16,
+   1,
+   250609664
+  ],
+  "chunks": [
+   1,
+   1,
+   1048576
+  ],
+  "reads": [
+   [
+    0,
+    65536,
+    "99c87efb54296d237d004989c5b75a40d9e4649a52c18e2c3d4dfdeaa906aaa5"
+   ]
+  ]
+ }
+]

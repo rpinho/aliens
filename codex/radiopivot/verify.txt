@@ -1,0 +1,7 @@
+exact accepted 4096 period within 10% 4096
+noisy accepted 4096 period within 10% 1243
+shuffled accepted 2335 period within 10% 313
+local perturbation fits 4096 period quantiles [3888.353 4148.029 4484.631]
+stellar perturbation fits 1 period quantiles [172800. 172800. 172800.]
+envelope width Hz [209.6263 133.872   65.6589  10.9025  16.0591  16.0527  89.7091 160.3908
+ 232.7489 291.4387 323.4419 335.6368]

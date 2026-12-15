@@ -1,0 +1,74 @@
+{
+  "irsa_points": [
+    "https://irsa.ipac.caltech.edu/TAP/sync",
+    "SELECT DISTINCT obs_collection,instrument_name FROM ivoa.obscore WHERE 1=CONTAINS(POINT('ICRS',43.54827,5.88271),s_region)"
+  ],
+  "wise_field": [
+    "https://irsa.ipac.caltech.edu/TAP/sync",
+    "SELECT designation,ra,dec,w1mpro,w1snr,w3mpro,w3snr,w4mpro,w4snr,cc_flags,nb,ext_flg FROM allwise_p3as_psd WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',44.050796,6.057778,0.65)) AND (w3snr>=15 OR w4snr>=6)"
+  ],
+  "akari": [
+    "https://irsa.ipac.caltech.edu/TAP/sync",
+    "SELECT TOP 5 * FROM akari_irc WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',43.54827,5.88271,0.01667))"
+  ],
+  "gfield": [
+    "https://gea.esac.esa.int/tap-server/tap/sync",
+    "SELECT source_id,ra,dec,pmra,pmdec,parallax,phot_g_mean_mag,ruwe FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE(44.050796,6.057778,0.66)) AND phot_g_mean_mag<19"
+  ],
+  "gnear": [
+    "https://gea.esac.esa.int/tap-server/tap/sync",
+    "SELECT source_id,ra,dec,pmra,pmdec,parallax,phot_g_mean_mag,ruwe FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE(43.54827,5.88271,0.01))"
+  ],
+  "wise_ob": [
+    "https://irsa.ipac.caltech.edu/TAP/sync",
+    "SELECT DISTINCT obs_collection,t_min,t_max,instrument_name,em_min,em_max FROM ivoa.obscore WHERE 1=CONTAINS(POINT('ICRS',43.54827,5.88271),s_region) AND obs_collection='wise_allsky'"
+  ],
+  "miri_im": [
+    "https://sky.esa.int/esasky-tap/tap/sync",
+    "SELECT count(*) AS n FROM observations.mv_v_v_esasky_jwst_images_miri_fdw_fdw WHERE 1=CONTAINS(POINT('ICRS',ra_deg,dec_deg), CIRCLE('ICRS',43.54827,5.88271,0.3))"
+  ],
+  "miri_im_foot": [
+    "https://sky.esa.int/esasky-tap/tap/sync",
+    "SELECT count(*) AS n FROM observations.mv_v_v_esasky_jwst_images_miri_fdw_fdw WHERE 1=CONTAINS(POINT('ICRS',43.54827,5.88271),fov)"
+  ],
+  "miri_sp": [
+    "https://sky.esa.int/esasky-tap/tap/sync",
+    "SELECT count(*) AS n FROM observations.mv_v_v_esasky_jwst_spectra_miri_fdw_fdw WHERE 1=CONTAINS(POINT('ICRS',ra_deg,dec_deg), CIRCLE('ICRS',43.54827,5.88271,0.3))"
+  ],
+  "miri_sp_foot": [
+    "https://sky.esa.int/esasky-tap/tap/sync",
+    "SELECT count(*) AS n FROM observations.mv_v_v_esasky_jwst_spectra_miri_fdw_fdw WHERE 1=CONTAINS(POINT('ICRS',43.54827,5.88271),fov)"
+  ],
+  "irac": [
+    "https://sky.esa.int/esasky-tap/tap/sync",
+    "SELECT count(*) AS n FROM observations.mv_spitzer_irac_fdw WHERE 1=CONTAINS(POINT('ICRS',ra_deg,dec_deg), CIRCLE('ICRS',43.54827,5.88271,0.3))"
+  ],
+  "irac_foot": [
+    "https://sky.esa.int/esasky-tap/tap/sync",
+    "SELECT count(*) AS n FROM observations.mv_spitzer_irac_fdw WHERE 1=CONTAINS(POINT('ICRS',43.54827,5.88271),fov)"
+  ],
+  "jwst": [
+    "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync",
+    "SELECT COUNT(*) AS n FROM ivoa.obscore WHERE s_ra BETWEEN 43.3 AND 43.8 AND s_dec BETWEEN 5.63 AND 6.14 AND obs_collection='JWST'"
+  ],
+  "orion": [
+    "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync",
+    "SELECT COUNT(*) AS n FROM ivoa.obscore WHERE s_ra BETWEEN 83 AND 84 AND s_dec BETWEEN -5.8 AND -5 AND obs_collection='JWST'"
+  ],
+  "seip_fov": [
+    "https://irsa.ipac.caltech.edu/TAP/sync",
+    "SELECT count(*) AS n FROM spitzer.seip_images WHERE 1=CONTAINS(POINT('ICRS',43.54827,5.88271),poly)"
+  ],
+  "seip_near": [
+    "https://irsa.ipac.caltech.edu/TAP/sync",
+    "SELECT count(*) AS n FROM spitzer.seip_images WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',43.54827,5.88271,1))"
+  ],
+  "seip_orion": [
+    "https://irsa.ipac.caltech.edu/TAP/sync",
+    "SELECT count(*) AS n FROM spitzer.seip_images WHERE 1=CONTAINS(POINT('ICRS',83.773986,-5.418506),poly)"
+  ],
+  "seip_sources": [
+    "https://irsa.ipac.caltech.edu/TAP/sync",
+    "SELECT count(*) AS n FROM slphotdr4 WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',43.54827,5.88271,0.01667))"
+  ]
+}

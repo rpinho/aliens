@@ -1,0 +1,8 @@
+maximum 6.48163 offset 135614 scan 52
+per-scan maximum [5.98  6.244 5.674 5.812 5.648 6.063 6.154 5.925 5.495 5.863 5.985 6.107
+ 5.691 5.758 5.619 5.609 5.59  5.817 5.736 5.971 5.61  6.076 5.578 5.872
+ 5.682 5.886 6.482 5.992 5.631 5.976 5.808 5.745]
+robust score scale range [1.2549 1.2597 1.2668]
+threshold 5 cells 2046 max recurrence 2 joint 0 permuted as recurrent 3537
+threshold 6 cells 6 max recurrence 1 joint 0 permuted as recurrent 4096
+threshold 7 cells 0 max recurrence 0 joint 0 permuted as recurrent 4096

@@ -1,0 +1,3 @@
+# After loading the spectra
+
+No locked model or central search wins. Many nearby comparison blocks unexpectedly won, and block +10 wins in both groups. Diagnose systematic bias by checking full row distributions, block-level quantiles, per-channel rescaling, and RFI burden. Compare nominal 3010 controls against near-centered controls within ±256 except ±4. Check direct raw aperture sums, fractional ranks, and score normalized by local medians of 128 and 1024-channel tiles and then with time-stationary baseline removed. Artificial injections at 1, 2 and 4 standardized units on each true track and 4096 random translations in real local data. Report beam offsets. No claim of a detection or changed main criterion.

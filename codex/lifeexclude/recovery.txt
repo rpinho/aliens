@@ -1,0 +1,8 @@
+accepted 105 train test cal 38 31 35 supported target 0
+SAP 105 train test cal 38 31 35 supported target 177
+calSAP 49 train test cal 16 16 16 supported target 201
+rawSAP 49 train test cal 16 16 16 supported target 201
+pedestalSAP 49 train test cal 16 16 16 supported target 201
+calCore 49 train test cal 16 16 16 supported target 201
+rawCore 49 train test cal 16 16 16 supported target 201
+pedestalCore 49 train test cal 16 16 16 supported target 201

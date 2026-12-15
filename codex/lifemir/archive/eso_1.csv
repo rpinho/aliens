@@ -1,0 +1,5 @@
+obs_collection,instrument_name,dataproduct_type
+ELT-GSC," ",measurements
+VEXAS,VIRCAM,measurements
+VHS,VIRCAM,image
+VHS,VIRCAM,measurements

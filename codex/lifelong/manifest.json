@@ -1,0 +1,26 @@
+[
+ {
+  "filter": "NIR_J",
+  "url": "https://eas.esac.esa.int/sas-cutout/cutout?filepath=/data/euclid/repository_dr1/DR1/R2/MER/102048111/NISP/EUC_MER_BGSUB-MOSAIC-NIR-J_TILE102048111-F8A7C7_20250816T195221.016855Z_00.00.fits&collection=NISP&tileindex=102048111&POS=CIRCLE,78.44374,-25.18643,0.073",
+  "bytes": 110761920,
+  "sha256": "32a8d5fffa0ac143be800b78fdc59f9436b6b55d2cb4d394148609eaf2f2d64a"
+ },
+ {
+  "filter": "VIS",
+  "url": "https://eas.esac.esa.int/sas-cutout/cutout?filepath=/data/euclid/repository_dr1/DR1/R2/MER/102048111/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE102048111-A21576_20250816T205240.595690Z_00.00.fits&collection=VIS&tileindex=102048111&POS=CIRCLE,78.44374,-25.18643,0.073",
+  "bytes": 110761920,
+  "sha256": "f1c78e95f07e88d1d09034c64670bcb230ac90120f0ad5ab0f36df574140ae3c"
+ },
+ {
+  "filter": "NIR_Y",
+  "url": "https://eas.esac.esa.int/sas-cutout/cutout?filepath=/data/euclid/repository_dr1/DR1/R2/MER/102048111/NISP/EUC_MER_BGSUB-MOSAIC-NIR-Y_TILE102048111-67CC6D_20250816T195241.273242Z_00.00.fits&collection=NISP&tileindex=102048111&POS=CIRCLE,78.44374,-25.18643,0.073",
+  "bytes": 110761920,
+  "sha256": "5e319c64caa8fcaec6aa59a7603e6014b1dd314f374470b68b80373bab2748ea"
+ },
+ {
+  "filter": "NIR_H",
+  "url": "https://eas.esac.esa.int/sas-cutout/cutout?filepath=/data/euclid/repository_dr1/DR1/R2/MER/102048111/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE102048111-13F66C_20250816T195305.523058Z_00.00.fits&collection=NISP&tileindex=102048111&POS=CIRCLE,78.44374,-25.18643,0.073",
+  "bytes": 110761920,
+  "sha256": "d52e93b6cbc6156d9abf6258cf7237d5e1ddeae0ccb40cdf1ca96537cd33c445"
+ }
+]

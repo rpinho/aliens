@@ -1,0 +1,21 @@
+Selected W2 frames 119
+dr1 75 dates 2025-08-01 2026-02-03 coverage 75 band_contains_4.6 37 min edge 18.35243772780826
+qr3 39 dates 2026-08-01 2026-09-04 coverage 39 band_contains_4.6 19 min edge 15.914957961274304
+SIA unique rows 114
+['gauss', 1, 5000, 0, 0, np.float64(1.0)]
+['moment', 1, 5000, 0, 0, np.float64(1.0)]
+['gauss', 0.5, 5000, 0, 5000, np.float64(1.0)]
+['moment', 0.5, 5000, 0, 5000, np.float64(1.0)]
+gauss n 42 abs p90 141.84 mas observed false 0.023809523809523808 passes False
+moment n 42 abs p90 189.65 mas observed false 0.0 passes False
+{'gauss': False, 'moment': False}
+Independent controls [['gauss', 443, 67, np.float64(0.9083714306843249), np.float64(3.569257383836593), np.float64(7.7265873141819945), np.float64(16.58973551324701), np.int64(0), 1], ['moment', 443, 67, np.float64(0.8023995769308212), np.float64(3.450438209814953), np.float64(8.634200426478118), np.float64(21.851315254414242), np.int64(0), 1]]
+Independent controls [['gauss', 443, 67, np.float64(0.9083714306843249), np.float64(3.569257383836593), np.float64(7.7265873141819945), np.float64(16.58973551324701), np.int64(0), 1], ['moment', 443, 67, np.float64(0.8023995769308212), np.float64(3.450438209814953), np.float64(8.634200426478118), np.float64(21.851315254414242), np.int64(0), 1]]
+[['gauss', '5628404318169472', 11, 71, np.float64(13.951047215331975), np.float64(142.608672919), np.float64(42.41280104907644), np.float64(-94.18024142445), np.float64(103.15471066185128), np.float64(5.27913211294949), np.float64(-1.1546105268978117), np.float64(5.2791321129494975)], ['moment', '5628404318169472', 11, 71, np.float64(13.951047215331975), np.float64(142.608672919), np.float64(41.783148841719665), np.float64(-94.65498667656273), np.float64(103.36811768585306), np.float64(4.519986277987897), np.float64(-0.9412035028960284), np.float64(4.5199862779879)]]
+Control exclusions, sample coverage, signed axes, failed gates and two-source degeneracy verified.
+['gauss', 1, 5000, 0, 0, np.float64(1.0)]
+['moment', 1, 5000, 0, 0, np.float64(1.0)]
+['gauss', 0.5, 5000, 0, 5000, np.float64(1.0)]
+['moment', 0.5, 5000, 0, 5000, np.float64(1.0)]
+{'gauss': False, 'moment': False}
+Original gate failure reproduced.

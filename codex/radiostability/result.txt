@@ -1,0 +1,29 @@
+width 1 noise, recovered, shuffled 0 4096 11
+width 3 noise, recovered, shuffled 0 4096 12
+width 1 available channels 1011198 max 12457.74 candidates 2
+channel 520704 on scores [12457.74 12432.7  12646.9 ] offsets [0 0 0] recurrent True support 18
+channel 650150 on scores [53.03  1.84  1.57] offsets [ 0 12 13] recurrent False support 2
+surviving 1
+33 35 best lag 21 score per sqrt(N) 7.137 zero 5.406 minus 11 2.492
+33 37 best lag 20 score per sqrt(N) 6.747 zero 4.585 minus 11 3.463
+35 37 best lag 10 score per sqrt(N) 6.304 zero 5.646 minus 11 4.934
+width 3 available channels 1011198 max 7226.34 candidates 2
+channel 520705 on scores [7226.34 7238.51 7140.36] offsets [ 0 -1  0] recurrent True support 18
+channel 650151 on scores [83.97  2.46  1.71] offsets [  0 -15  20] recurrent False support 2
+surviving 1
+33 35 best lag 9 score per sqrt(N) 14.596 zero 13.201 minus 11 11.18
+33 37 best lag 11 score per sqrt(N) 16.64 zero 13.19 minus 11 10.803
+35 37 best lag 8 score per sqrt(N) 15.826 zero 14.053 minus 11 13.961
+true DC 70775296 520704 18/18
+width 1 above 12 top 53.034 top indices [650150 650152 650153 650151 650149 650159 650148 650147]
+width 1 above 18 top 17.276 top indices [649939 649904 649906 649903 649902 649952 649905 649940]
+other candidate scans [33 34]
+corrected 33 35 best lag 21
+corrected 33 37 best lag 20
+corrected 35 37 best lag 10
+width 3 above 15 top 83.97 top indices [650151 650150 650152 650149 650153 650148 650154 650147]
+width 3 above 36 top 26.182 top indices [649905 649903 649904 649902 649906 649940 649952 649953]
+other candidate scans [33 34]
+corrected 33 35 best lag 10
+corrected 33 37 best lag 11
+corrected 35 37 best lag 8

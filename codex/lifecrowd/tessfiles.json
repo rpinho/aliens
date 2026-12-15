@@ -1,0 +1,132 @@
+[
+ {
+  "tic": 185336364,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0001/8533/6364/tess2019226182529-s0015-0000000185336364-0151-s_lc.fits",
+  "sha": "f80cc148ebaffccf30e0b9e23121eb363357b95248b2f8154695864c88eb4479"
+ },
+ {
+  "tic": 185287020,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0001/8528/7020/tess2019226182529-s0015-0000000185287020-0151-s_lc.fits",
+  "sha": "c9dc250710b1e1c392c1b347f00a324cc163e4170ebb4d2286e0387cf61b5b4c"
+ },
+ {
+  "tic": 185286922,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0001/8528/6922/tess2019226182529-s0015-0000000185286922-0151-s_lc.fits",
+  "sha": "0520b0ee7ee9b21cdbe4be8739dcf23c3b11a33f798eb476df2d99c3f22b5080"
+ },
+ {
+  "tic": 185485580,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0001/8548/5580/tess2019226182529-s0015-0000000185485580-0151-s_lc.fits",
+  "sha": "78cdb5bfa5e5bd67450dbb74ec564a39a336bb41e5698a1dee5be327248a28c7"
+ },
+ {
+  "tic": 185058924,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0001/8505/8924/tess2019226182529-s0015-0000000185058924-0151-s_lc.fits",
+  "sha": "f66cc63189525bdc404af0c0ba67a088d1e4e7c48f81470315b5fc636c13a5ac"
+ },
+ {
+  "tic": 185059488,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0001/8505/9488/tess2019226182529-s0015-0000000185059488-0151-s_lc.fits",
+  "sha": "36012e9bcaa2783e3f4f5b6c2f837463b302852a0ad26ca3c3c0f9c40da05c4f"
+ },
+ {
+  "tic": 185109374,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0001/8510/9374/tess2019226182529-s0015-0000000185109374-0151-s_lc.fits",
+  "sha": "3e5a7c8de2fac754a2482a11d6441e4f5d32097925233fa872611c5972114514"
+ },
+ {
+  "tic": 185058177,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0001/8505/8177/tess2019226182529-s0015-0000000185058177-0151-s_lc.fits",
+  "sha": "113e7fa46c091fe91a8f0b04529b09c4933d2ebc6794a4e81a3fcac90a358f5e"
+ },
+ {
+  "tic": 185541231,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0001/8554/1231/tess2019226182529-s0015-0000000185541231-0151-s_lc.fits",
+  "sha": "12c9bb1ece5bada9e3a56df2416a4a83fe7196025a3f61e55424ec97624edbd4"
+ },
+ {
+  "tic": 185057693,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0001/8505/7693/tess2019226182529-s0015-0000000185057693-0151-s_lc.fits",
+  "sha": "dc533e7e9daa1dcbbce7847a9ad56e2a6891ad18f7998237172b0b1f50ef24e6"
+ },
+ {
+  "tic": 184947995,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0001/8494/7995/tess2019226182529-s0015-0000000184947995-0151-s_lc.fits",
+  "sha": "421a8e6c59db517b151ff2a1259429254f7c0e0f6b739af707a821dc7e778aec"
+ },
+ {
+  "tic": 185186949,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0001/8518/6949/tess2019226182529-s0015-0000000185186949-0151-s_lc.fits",
+  "sha": "8f81bd39a124e65de2ce39bae338f3daeeaf1f73eff3275df8340a9b5afc5112"
+ },
+ {
+  "tic": 240195381,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0002/4019/5381/tess2019226182529-s0015-0000000240195381-0151-s_lc.fits",
+  "sha": "3e3e97e35d3b3fce66f195c5cd758fb324f2fcf2db4bd6a2ce48bc2c6594e295"
+ },
+ {
+  "tic": 184998729,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0001/8499/8729/tess2019226182529-s0015-0000000184998729-0151-s_lc.fits",
+  "sha": "556602929cc3bc2d78fd6faa8a151adfcae65d077cbb41169c4e94d064ba2df3"
+ },
+ {
+  "tic": 185060864,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0001/8506/0864/tess2019226182529-s0015-0000000185060864-0151-s_lc.fits",
+  "sha": "e1012867ef79de0ea262d2d83b54b325147ec8dc0969650064299f36177b506a"
+ },
+ {
+  "tic": 239307361,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0002/3930/7361/tess2019226182529-s0015-0000000239307361-0151-s_lc.fits",
+  "sha": "306ae57670529a962b042a469fc1af48c97d419d1b9b769388c05c83b422362b"
+ },
+ {
+  "tic": 185060842,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0001/8506/0842/tess2019226182529-s0015-0000000185060842-0151-s_lc.fits",
+  "sha": "b16b12de86f5e264c7343a1f8205485f138423acf4f37d1562a5985a16133029"
+ },
+ {
+  "tic": 239306681,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0002/3930/6681/tess2019226182529-s0015-0000000239306681-0151-s_lc.fits",
+  "sha": "0f0b8bd11a69e6eb039c7fa66b1e6cef4dc8bf54bb69984b269880da6fe83d23"
+ },
+ {
+  "tic": 239306767,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0002/3930/6767/tess2019226182529-s0015-0000000239306767-0151-s_lc.fits",
+  "sha": "cd48b374fcfb2b16a9d63ad3b7b254e4483022f9a6a5bd7c2a50521dd5362062"
+ },
+ {
+  "tic": 239306038,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0002/3930/6038/tess2019226182529-s0015-0000000239306038-0151-s_lc.fits",
+  "sha": "c808ba9da2632ca1edd844f028079e73c5f8b63270b84557f1a63996294d3e03"
+ },
+ {
+  "tic": 185775579,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0001/8577/5579/tess2019226182529-s0015-0000000185775579-0151-s_lc.fits",
+  "sha": "316a7e34f160f3e86bd596c384b98f5d2e3137f12abf5e8861d38225b05045f0"
+ },
+ {
+  "tic": 239290461,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0002/3929/0461/tess2019226182529-s0015-0000000239290461-0151-s_lc.fits",
+  "sha": "e5af1381c2050166a4717e05ceabef6d795b2d8c31070d4e1e54b23d31dcbdd1"
+ },
+ {
+  "tic": 239291500,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0002/3929/1500/tess2019226182529-s0015-0000000239291500-0151-s_lc.fits",
+  "sha": "ba4c854c9ece96ed1ad5cfdce6a7fe25be1549f24305f5a4b827f1b071e6a194"
+ },
+ {
+  "tic": 239290086,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0002/3929/0086/tess2019226182529-s0015-0000000239290086-0151-s_lc.fits",
+  "sha": "03bd2db9493f592e66a3c9bc34aa446a485f778316293fdfbb4eac2d6015bd6b"
+ },
+ {
+  "tic": 239308404,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0002/3930/8404/tess2019226182529-s0015-0000000239308404-0151-s_lc.fits",
+  "sha": "c7cb5111f8ba00e04ce93c102945e6415b8469a49b3bdfc060c5715de81eeeca"
+ },
+ {
+  "tic": 185945976,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0001/8594/5976/tess2019226182529-s0015-0000000185945976-0151-s_lc.fits",
+  "sha": "b68e52dc601449536effdbfd59fb97f800989e4ea6fa66a93e966f5f385ecedb"
+ }
+]

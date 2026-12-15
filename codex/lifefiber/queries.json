@@ -1,0 +1,17 @@
+[
+ {
+  "query": "SELECT TOP 1000 obs_collection,obs_id,instrument_name,dataproduct_type,s_ra,s_dec,em_min,em_max FROM ivoa.obscore WHERE CONTAINS(POINT('ICRS',225.88119570,0.13643149),s_region)=1 AND (obs_collection='HST' OR obs_collection='JWST' OR obs_collection='HLA' OR obs_collection='HAP')",
+  "url": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?request=doQuery&lang=ADQL&format=votable&query=SELECT+TOP+1000+obs_collection%2Cobs_id%2Cinstrument_name%2Cdataproduct_type%2Cs_ra%2Cs_dec%2Cem_min%2Cem_max+FROM+ivoa.obscore+WHERE+CONTAINS%28POINT%28%27ICRS%27%2C225.88119570%2C0.13643149%29%2Cs_region%29%3D1+AND+%28obs_collection%3D%27HST%27+OR+obs_collection%3D%27JWST%27+OR+obs_collection%3D%27HLA%27+OR+obs_collection%3D%27HAP%27%29",
+  "sha": "54220db76baf7f3e6d0792ba93b0de386c72f8d19f0cc0f3c7dd6c33040fe5d7"
+ },
+ {
+  "query": "SELECT TOP 1000 obs_collection,obs_id,instrument_name,dataproduct_type,s_ra,s_dec,em_min,em_max FROM ivoa.obscore WHERE obs_collection IN ('HST','JWST','HLA','HAP') AND s_ra BETWEEN 225.816 AND 225.946 AND s_dec BETWEEN 0.071 AND 0.202",
+  "url": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?request=doQuery&lang=ADQL&format=votable&query=SELECT+TOP+1000+obs_collection%2Cobs_id%2Cinstrument_name%2Cdataproduct_type%2Cs_ra%2Cs_dec%2Cem_min%2Cem_max+FROM+ivoa.obscore+WHERE+obs_collection+IN+%28%27HST%27%2C%27JWST%27%2C%27HLA%27%2C%27HAP%27%29+AND+s_ra+BETWEEN+225.816+AND+225.946+AND+s_dec+BETWEEN+0.071+AND+0.202",
+  "sha": "f32a742563a1c0f6c0b86cee647fcb5c54d061cd4b79df14e1c9c846ac2ddaf1"
+ },
+ {
+  "query": "SELECT TOP 1000 obs_collection,obs_id,instrument_name,dataproduct_type,s_ra,s_dec,em_min,em_max FROM ivoa.obscore WHERE obs_collection IN ('HST','JWST') AND s_ra BETWEEN 225.681 AND 226.082 AND s_dec BETWEEN -0.064 AND 0.337",
+  "url": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?request=doQuery&lang=ADQL&format=votable&query=SELECT+TOP+1000+obs_collection%2Cobs_id%2Cinstrument_name%2Cdataproduct_type%2Cs_ra%2Cs_dec%2Cem_min%2Cem_max+FROM+ivoa.obscore+WHERE+obs_collection+IN+%28%27HST%27%2C%27JWST%27%29+AND+s_ra+BETWEEN+225.681+AND+226.082+AND+s_dec+BETWEEN+-0.064+AND+0.337",
+  "sha": "76e2c1aacef2d69cbb2028261927de33081ddc98a62fe1623a0511849fc3fd62"
+ }
+]

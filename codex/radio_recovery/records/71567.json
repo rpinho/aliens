@@ -1,0 +1,56 @@
+{
+ "center_freq": 1475.09765625,
+ "decl": -12.1330533333,
+ "file_type": "HDF5",
+ "id": 71567,
+ "md5sum": "7a31cfffb1b303177b2c4ef76aa7283f",
+ "mjd": 57529.395462962966,
+ "quality": "Ungraded",
+ "ra": 304.5137375,
+ "size": 15313987993,
+ "target": "HIP100064",
+ "telescope": "GBT",
+ "tempX": "Unknown",
+ "tempY": "Unknown",
+ "url": "https://bldata.berkeley.edu/pipeline/AGBT16A_999_197/holding/spliced_blc0001020304050607_guppi_57529_34168_HIP100064_0005.gpuspec.0000.h5",
+ "utc": "Sat, 21 May 2016 09:29:28 GMT",
+ "header": {
+  "DIMENSION_LABELS": [
+   "frequency",
+   "feed_id",
+   "time"
+  ],
+  "az_start": 0.0,
+  "data_type": 1,
+  "fch1": 1926.26953125,
+  "foff": -2.835503418452676e-06,
+  "machine_id": 20,
+  "nbits": 32,
+  "nchans": 318230528,
+  "nifs": 1,
+  "source_name": "HIP100064",
+  "src_dej": -12.133053333333333,
+  "src_raj": 20.30091583333333,
+  "telescope_id": 6,
+  "tsamp": 17.986224128,
+  "tstart": 57529.395462962966,
+  "za_start": 0.0
+ },
+ "shape": [
+  16,
+  1,
+  318230528
+ ],
+ "chunks": [
+  1,
+  1,
+  1048576
+ ],
+ "reads": [
+  [
+   0,
+   65536,
+   "58c3ffefe42aec57c7ab10ac369cab64b720959f0132920a956583a44456e4ca"
+  ]
+ ]
+}

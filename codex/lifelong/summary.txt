@@ -1,0 +1,22 @@
+NIR_H comparisons 36 masked 11
+peak -0.0002499258 36 36
+maxall 0.0004490655 36 36
+NIR_J comparisons 36 masked 13
+peak 0.0005335585 26 35
+maxall 0.0005335585 34 36
+NIR_Y comparisons 36 masked 11
+peak -0.0001228708 36 36
+maxall 6.181725e-05 36 36
+VIS comparisons 36 masked 7
+fixed 7.670116e-05 10 36
+diam 0.0001579259 8 36
+peak 0.0005333558 15 36
+maxall 0.0005333558 31 36
+1 all direct 139 0
+1 all rotated 553 2
+1 masked direct 18 0
+1 masked rotated 72 0
+0 all direct 139 0
+0 all rotated 553 2
+0 masked direct 18 0
+0 masked rotated 72 0

@@ -1,0 +1,17 @@
+detector,method,stars,p90_radius,case,n,fixed_flag,radial_flag
+5,epsf,96,0.1880004819,observed,96,0,0
+5,epsf,96,0.1880004819,direct,10000,0,0
+5,epsf,96,0.1880004819,scrambled,10000,0,0
+5,epsf,96,0.1880004819,mean_pairs,10000,0,0
+5,gaussian,96,0.3626059504,observed,96,0,0.01041666667
+5,gaussian,96,0.3626059504,direct,10000,0,0.0101
+5,gaussian,96,0.3626059504,scrambled,10000,0,0.0101
+5,gaussian,96,0.3626059504,mean_pairs,10000,0,0
+6,epsf,95,0.2374519126,observed,95,0,0
+6,epsf,95,0.2374519126,direct,10000,0,0
+6,epsf,95,0.2374519126,scrambled,10000,0,0
+6,epsf,95,0.2374519126,mean_pairs,10000,0,0
+6,gaussian,95,0.325769691,observed,95,0,0.02105263158
+6,gaussian,95,0.325769691,direct,10000,0,0.0222
+6,gaussian,95,0.325769691,scrambled,10000,0,0.0222
+6,gaussian,95,0.325769691,mean_pairs,10000,0,0.0002

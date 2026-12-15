@@ -1,0 +1,1 @@
+708a053e852b9b108c73269f42a15a2e  unwise-neo7-time_domain-healpix_k5.parquet/healpix_k0=0/healpix_k5=9/part0.snappy.parquet

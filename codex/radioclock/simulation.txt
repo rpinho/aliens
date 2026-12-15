@@ -1,0 +1,30 @@
+seed 448 N pairs 2048
+amplitude 0.8 n 453 recovered both centers 228 peak 10/50/90 [3.485 4.237 5.533] abs join error 50/90/95 [ 2.841 64.577 81.111]
+amplitude 1.5 n 547 recovered both centers 545 peak 10/50/90 [5.291 7.36  9.64 ] abs join error 50/90/95 [0.485 1.222 1.488]
+amplitude 4.0 n 548 recovered both centers 548 peak 10/50/90 [15.061 20.326 24.726] abs join error 50/90/95 [0.167 0.454 0.552]
+amplitude 12.0 n 500 recovered both centers 500 peak 10/50/90 [46.309 62.082 74.291] abs join error 50/90/95 [0.057 0.154 0.196]
+strong True step 0.0 N 276 abs mismatch >2 0
+strong True step 1.0 N 244 abs mismatch >2 0
+strong True step 2.0 N 278 abs mismatch >2 128
+strong True step 4.0 N 250 abs mismatch >2 250
+strong False step 0.0 N 254 abs mismatch >2 66
+strong False step 1.0 N 233 abs mismatch >2 58
+strong False step 2.0 N 269 abs mismatch >2 165
+strong False step 4.0 N 244 abs mismatch >2 228
+stationary, strong 208 falsely large slopes 0
+random strong pairings excluding fixed points and steps, within two bins 66 of 1047
+seed 953 N pairs 2048
+amplitude 0.8 n 504 recovered both centers 294 peak 10/50/90 [3.522 4.27  5.614] abs join error 50/90/95 [ 1.987 64.553 80.479]
+amplitude 1.5 n 534 recovered both centers 530 peak 10/50/90 [5.417 7.602 9.513] abs join error 50/90/95 [0.481 1.207 1.451]
+amplitude 4.0 n 473 recovered both centers 473 peak 10/50/90 [15.263 20.724 24.92 ] abs join error 50/90/95 [0.185 0.434 0.511]
+amplitude 12.0 n 537 recovered both centers 537 peak 10/50/90 [46.675 62.125 74.587] abs join error 50/90/95 [0.058 0.146 0.173]
+strong True step 0.0 N 242 abs mismatch >2 0
+strong True step 1.0 N 266 abs mismatch >2 0
+strong True step 2.0 N 257 abs mismatch >2 136
+strong True step 4.0 N 245 abs mismatch >2 245
+strong False step 0.0 N 265 abs mismatch >2 61
+strong False step 1.0 N 255 abs mismatch >2 84
+strong False step 2.0 N 264 abs mismatch >2 165
+strong False step 4.0 N 254 abs mismatch >2 243
+stationary, strong 231 falsely large slopes 0
+random strong pairings excluding fixed points and steps, within two bins 74 of 1010

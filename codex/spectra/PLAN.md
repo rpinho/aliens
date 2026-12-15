@@ -1,0 +1,5 @@
+# Follow-up order
+
+Read imaging and fiber reports first. Target pair near RA 225.881195, Dec +0.136432. Compare the DESI visits with other independent spectra searching both coordinates, allowing 3″ to tolerate aperture and astrometric differences. Confirm survey query sanity through wider fields. Count repeats across programs and releases by survey observation ID. Do not use photometric redshifts as confirmation.
+
+No independent spectrum in the first SDSS, ESO and Gaia checks. ESO covers the field with KiDS OmegaCAM and VIKING imaging. Before inspecting the KiDS pixels, test for an excess specifically toward the independently given DECam EXP position (+0.184″ E +1.250″ N). Use opposite-aperture asymmetry with width 0.38″, then compare all rotated orientations in similarly bright, isolated field stars. Primary KiDS band r (detection), check g and both i images where available. Test robustness to narrow and broad aperture weights, PSF asymmetry and centroid errors. A broadband excess cannot confirm which source emits a line or measure its redshift.

@@ -1,0 +1,107 @@
+[
+ {
+  "key": "miri_images_0",
+  "url": "https://sky.esa.int/esasky-tap/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+count%28%2A%29+AS+n+FROM+observations.mv_v_v_esasky_jwst_images_miri_fdw_fdw+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C78.4438324%2C-25.186575%29%2Cfov%29",
+  "sha256": "4faf10a245e3e66fcd73082bd500d87983f8ee368448e7de0b5a82c7b423fa41"
+ },
+ {
+  "key": "miri_spectra_0",
+  "url": "https://sky.esa.int/esasky-tap/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+count%28%2A%29+AS+n+FROM+observations.mv_v_v_esasky_jwst_spectra_miri_fdw_fdw+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C78.4438324%2C-25.186575%29%2Cfov%29",
+  "sha256": "4faf10a245e3e66fcd73082bd500d87983f8ee368448e7de0b5a82c7b423fa41"
+ },
+ {
+  "key": "mast_0",
+  "url": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+500+obs_collection%2Cinstrument_name%2Cobs_id+FROM+ivoa.obscore+WHERE+obs_collection%3D%27JWST%27+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2C78.4438324%2C-25.186575%29%2Cs_region%29",
+  "error": "The read operation timed out"
+ },
+ {
+  "key": "eso_0",
+  "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+DISTINCT+obs_collection%2Cinstrument_name%2Cdataproduct_type+FROM+ivoa.obscore+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C78.4438324%2C-25.186575%29%2Cs_region%29",
+  "sha256": "b18885a3dea30a38c8b513177b978922d8f867cc7d7b35c9b0123e70bd619746"
+ },
+ {
+  "key": "irsa_0",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+DISTINCT+obs_collection%2Cinstrument_name+FROM+ivoa.obscore+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C78.4438324%2C-25.186575%29%2Cs_region%29",
+  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>"
+ },
+ {
+  "key": "miri_images_1",
+  "url": "https://sky.esa.int/esasky-tap/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+count%28%2A%29+AS+n+FROM+observations.mv_v_v_esasky_jwst_images_miri_fdw_fdw+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C78.4439125%2C-25.18633888888889%29%2Cfov%29",
+  "sha256": "4faf10a245e3e66fcd73082bd500d87983f8ee368448e7de0b5a82c7b423fa41"
+ },
+ {
+  "key": "miri_spectra_1",
+  "url": "https://sky.esa.int/esasky-tap/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+count%28%2A%29+AS+n+FROM+observations.mv_v_v_esasky_jwst_spectra_miri_fdw_fdw+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C78.4439125%2C-25.18633888888889%29%2Cfov%29",
+  "sha256": "4faf10a245e3e66fcd73082bd500d87983f8ee368448e7de0b5a82c7b423fa41"
+ },
+ {
+  "key": "mast_1",
+  "url": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+500+obs_collection%2Cinstrument_name%2Cobs_id+FROM+ivoa.obscore+WHERE+obs_collection%3D%27JWST%27+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2C78.4439125%2C-25.18633888888889%29%2Cs_region%29",
+  "error": "The read operation timed out"
+ },
+ {
+  "key": "eso_1",
+  "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+DISTINCT+obs_collection%2Cinstrument_name%2Cdataproduct_type+FROM+ivoa.obscore+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C78.4439125%2C-25.18633888888889%29%2Cs_region%29",
+  "sha256": "b18885a3dea30a38c8b513177b978922d8f867cc7d7b35c9b0123e70bd619746"
+ },
+ {
+  "key": "irsa_1",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+DISTINCT+obs_collection%2Cinstrument_name+FROM+ivoa.obscore+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C78.4439125%2C-25.18633888888889%29%2Cs_region%29",
+  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>"
+ },
+ {
+  "key": "miri_images_2",
+  "url": "https://sky.esa.int/esasky-tap/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+count%28%2A%29+AS+n+FROM+observations.mv_v_v_esasky_jwst_images_miri_fdw_fdw+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C78.4443%2C-25.186491666666665%29%2Cfov%29",
+  "sha256": "4faf10a245e3e66fcd73082bd500d87983f8ee368448e7de0b5a82c7b423fa41"
+ },
+ {
+  "key": "miri_spectra_2",
+  "url": "https://sky.esa.int/esasky-tap/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+count%28%2A%29+AS+n+FROM+observations.mv_v_v_esasky_jwst_spectra_miri_fdw_fdw+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C78.4443%2C-25.186491666666665%29%2Cfov%29",
+  "sha256": "4faf10a245e3e66fcd73082bd500d87983f8ee368448e7de0b5a82c7b423fa41"
+ },
+ {
+  "key": "mast_2",
+  "url": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+500+obs_collection%2Cinstrument_name%2Cobs_id+FROM+ivoa.obscore+WHERE+obs_collection%3D%27JWST%27+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2C78.4443%2C-25.186491666666665%29%2Cs_region%29",
+  "error": "The read operation timed out"
+ },
+ {
+  "key": "eso_2",
+  "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+DISTINCT+obs_collection%2Cinstrument_name%2Cdataproduct_type+FROM+ivoa.obscore+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C78.4443%2C-25.186491666666665%29%2Cs_region%29",
+  "sha256": "b18885a3dea30a38c8b513177b978922d8f867cc7d7b35c9b0123e70bd619746"
+ },
+ {
+  "key": "irsa_2",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+DISTINCT+obs_collection%2Cinstrument_name+FROM+ivoa.obscore+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C78.4443%2C-25.186491666666665%29%2Cs_region%29",
+  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>"
+ },
+ {
+  "key": "mast_box",
+  "url": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+500+obs_collection%2Cinstrument_name%2Cobs_id+FROM+ivoa.obscore+WHERE+obs_collection%3D%27JWST%27+AND+s_ra+BETWEEN+78.243+AND+78.644+AND+s_dec+BETWEEN+-25.387+AND+-24.986",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ {
+  "key": "eso_box",
+  "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+DISTINCT+obs_collection%2Cinstrument_name+FROM+ivoa.obscore+WHERE+em_max%3E8e-6+AND+s_ra+BETWEEN+78.243+AND+78.644+AND+s_dec+BETWEEN+-25.387+AND+-24.986",
+  "sha256": "2a139cf40930d8e0bfeb460a09b2b7d44fc9766eb2fe68242c354bc566276d39"
+ },
+ {
+  "key": "akari",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+5+%2A+FROM+akari_irc+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C78.44380169%2C-25.186525%2C0.01667%29%29",
+  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>"
+ },
+ {
+  "key": "allwise",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+designation%2Cra%2Cdec%2Cw1mpro%2Cw2mpro%2Cw3mpro%2Cw4mpro%2Cw1snr%2Cw3snr%2Cw4snr%2Ccc_flags%2Cext_flg%2Cnb+FROM+allwise_p3as_psd+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C78.44380169%2C-25.186525%2C0.59%29%29+AND+%28w3snr%3E%3D5+OR+w1snr%3E%3D100%29",
+  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>"
+ },
+ {
+  "key": "gaia",
+  "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cruwe+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C78.44380169%2C-25.186525%2C0.6%29%29+AND+phot_g_mean_mag%3C19+AND+pmra+IS+NOT+NULL",
+  "error": "HTTP Error 503: 503"
+ },
+ {
+  "key": "frames",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+scan_id%2Cframe_num%2Cband%2Cscangrp%2Cmjd_obs%2Cqual_frame%2Csaa_sep%2Cmoon_sep%2Cqual_scan+FROM+allsky_4band_p1bm_frm+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2C78.44380169%2C-25.186525%29%2Cs_region%29+AND+band+in+%281%2C3%29",
+  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>"
+ }
+]

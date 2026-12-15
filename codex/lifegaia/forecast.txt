@@ -1,0 +1,14 @@
+1 angular error deg [0.1212 0.3223 0.3229]
+2 angular error deg [0.1115 0.32   0.3251]
+nominal half-width 0.3 possible center passes 82
+nominal half-width 0.35 possible center passes 98
+nominal half-width 0.4 possible center passes 114
+modeled visits 98 individual uas 27.81
+fit amplitude uas, component standard errors 0.0 [5.862 6.043]
+five nominal delta chi2 [0. 0. 0. 0. 0.] global threshold 10.715
+holdout global false alarms, correct-window detections per 4096 46 4096
+recovery vs eccentric injections 4096 4096 4096 4096 
+fit amplitude uas, component standard errors 0.0 [11.725 12.086]
+five nominal delta chi2 [0. 0. 0. 0. 0.] global threshold 10.715
+holdout global false alarms, correct-window detections per 4096 46 3515
+recovery vs eccentric injections 3369 3477 3251 3438 

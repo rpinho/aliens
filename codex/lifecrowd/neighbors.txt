@@ -1,0 +1,6 @@
+Predicted target position [5.133 5.621] nearest [5.202 5.555]
+Relative G flux within r [(4, np.float64(0.004596)), (6, np.float64(0.007151)), (10, np.float64(0.007151)), (20, np.float64(0.008619)), (40, np.float64(0.171669))]
+SAP 1.6_0 depth 0.01008 centroids baseline,difference [5.13  5.478] [5.143 5.483] delta milli-px [-0.135 -0.051]
+SAP 1.6_1 depth 0.01009 centroids baseline,difference [5.13  5.478] [5.138 5.482] delta milli-px [-0.084 -0.041]
+SAP 1.0_0 depth 0.01024 centroids baseline,difference [5.13  5.478] [5.14  5.467] delta milli-px [-0.109  0.107]
+SAP 1.0_1 depth 0.01024 centroids baseline,difference [5.129 5.478] [5.134 5.471] delta milli-px [-0.048  0.072]

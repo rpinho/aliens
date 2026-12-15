@@ -1,0 +1,7 @@
+# Independent verification of all 18 spectra
+
+Two paths decoded 288 integrations in 18 observation files. Every one of the 4,718,592 single-precision values matched between the HDF5 and independent bit-plane decoders. All 96 rows shared with the published cutout matched exactly across 4,096 channels per row. No neighboring or reversed alignment matched. The original downloads comprise 630 byte ranges, totaling 903,955,220 bytes. They do not provide a digest of any entire 15 GB file.
+
+For ten scans the catalogue timestamp trails the file header by one second. The analysis uses filename times checked against each header. Declinations and right ascensions, the latter converted from hours to degrees, agree with the catalogue within a millionth of a degree. The array shape and spectral matches establish that the channel dimension is last even though the dimension labels suggest otherwise.
+
+[HDF5 checks](RECEIPT.txt) and [independent decoding](RAW.txt) were rerun from a fresh checkout against the archived byte ranges. With the original mlc8 working directory containing cache and deliver, run `sh run.sh PATH_TO_MLC8` and `python3 -B raw.py PATH_TO_MLC8`. The HDF5 test requires sparse file support and cached Python dependencies. The independent decoder uses Homebrew liblz4 on macOS. The original sparse ranges are retained locally. The [portable 18-scan replay](../mlc8/README.md) starts from the verified numerical extracts and needs no sparse files.

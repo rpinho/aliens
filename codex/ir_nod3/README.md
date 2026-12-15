@@ -1,0 +1,9 @@
+# Does the broad excess depend on D3?
+
+**It survives removing all D3 flux measurements.** For Hestia-2, relative to the 96 comparison stars, D5/D4 is 1.635 by point-spread fitting and 1.654 by aperture photometry. D6/D4 is 2.109 and 2.105. With just the eight closest optical colors the corresponding ranges are 1.614–1.641 and 2.156–2.176. A dim D3 alone cannot generate these results. This post-hoc calculation shares images and selection with the broad analysis.
+
+Both thresholds held in all 24 combinations (two estimators, two reference groups, three seasons and three pooled temperature normalizations). No field control crossed both thresholds. No null noise draw or scrambled pair crossed them in any group of 4,096. The least sensitive test recovered 4,094/4,096 strong injections. Those trials resample the same limited field. The ratios vary by season, when the sampled wavelengths also change. Temperature here is a normalization convention.
+
+The assumed windows in microns are 2.543–3.602, 3.866–4.333 and 4.476–4.922. A factor-of-two D4 suppression would also cross both thresholds for an ordinary source, as would a sufficiently red unresolved neighbor. Stellar color is an imperfect match for spectral structure and extinction. No independent physical interpretation or temporal trend follows.
+
+Run `python3 -B stress.py` with NumPy (tested on Python 3.12.13 and NumPy 2.5.5). See PLAN.md for the frozen check. The five input tables are copied from the adjacent ir_broad directory. Gates are computed before opening object.csv. Season 0 pools all dates, seasons 1–3 split at MJD 61000 and 61200. The whole-field mode holds each control out of its own reference. The regression test for absent Gaia colors excludes unused catalog rows and requires usable colors for every analyzed star.

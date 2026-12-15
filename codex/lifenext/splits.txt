@@ -1,0 +1,3 @@
+0linear blocks 11 21 scale 2.8571764 iterations 99 threshold, held-out FP, injected recovery, reversed recovery [2.40265  0.056424 0.132122 0.110361]
+1linear blocks 11 22 scale 1.3355799 iterations 98 threshold, held-out FP, injected recovery, reversed recovery [2.061773 0.037349 0.266402 0.241809]
+2linear blocks 11 21 scale 4.0631625 iterations 99 threshold, held-out FP, injected recovery, reversed recovery [3.359554 0.055595 0.126598 0.106199]

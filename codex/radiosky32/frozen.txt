@@ -1,0 +1,16 @@
+local solutions 13 minimax [-0.34427486 -0.82158513 -0.45439265  3.14718312] horizon 11.003
+spiral 11452 visible all 11452 min altitude degrees 6.24
+minimax errors [126.789 151.654 173.932 199.102 220.547 243.294 265.705 289.337 308.723
+ 328.786 349.127 372.668 394.813] visible True
+grid visible 11452 per scan 2-bin agreement [0 0 0 0 0 0 0 0 0 0 0 0 0]
+grid jointly within two bins 0
+grid absolute maximum errors, Hz 0/50/100 [191.432 353.041 462.201]
+grid signed residual minimum [ 70.79  86.77  99.53 114.94 126.04 137.71 147.79 159.07 165.51 171.94
+ 178.06 186.74 191.43]
+grid signed residual maximum [146.9  174.74 200.19 228.57 253.41 279.76 306.15 333.75 357.26 381.64
+ 406.45 434.64 462.2 ]
+distinct scan schedules [452, 515, 584, 660, 758, 845, 940, 1053, 1134, 1242, 1336, 1440, 1576]
+minimax power -0.5565 2117 3010 0 [-2.094  1.347 -0.637  0.673  0.321 -0.518  0.926 -0.927 -0.43  -0.045
+ -0.632 -0.548  0.741]
+power passes grid, visible 0 0
+grid score 0/10/50/90/100 [-3.83   -2.0755  0.0609  1.1685  2.8188]

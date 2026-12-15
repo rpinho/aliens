@@ -1,0 +1,16 @@
+obs_collection,instrument_name
+iras_iris,IRAS
+iras_issa,IRAS
+neowiser,WISE
+spherex_dr1,SPHEREx
+spherex_dr1_cube,SPHEREx
+spherex_qr3,SPHEREx
+twomass_allsky,2MASS Survey Camera
+twomass_full,2MASS Survey Camera
+twomass_sixdeg,2MASS Survey Camera
+wise_2bandcryo,WISE
+wise_3bandcryo,WISE
+wise_allsky,WISE
+wise_allwise,WISE
+wise_prelim,WISE
+wise_prelim_2bandcryo,WISE

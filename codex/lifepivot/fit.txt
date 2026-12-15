@@ -1,0 +1,55 @@
+Z PSF wider nuisance free fixed [0.1682 0.1682]
+Z exp wider nuisance free fixed [0.2564 0.2564]
+Z blank aperture percentiles [-0.0583 -0.0267  0.0956]
+Z N 27 target PSF free/fixed and exp free/fixed [0.1585 0.1585 0.2478 0.2478] control median [0.0029 0.0029 0.0049 0.0049] control scale [0.017  0.017  0.0296 0.0296]
+Z at least as high [0 0 0 0]
+rotated 0 median bias, p90 abs err, blank and opposite false >=0.2 -0.0005 0.0312 0 0
+rotated 1 median bias, p90 abs err, blank and opposite false >=0.2 -0.0008 0.056 0 0
+Y PSF wider nuisance free fixed [0.2234 0.2234]
+Y exp wider nuisance free fixed [0.3463 0.3463]
+Y blank aperture percentiles [-0.1291 -0.0061  0.1195]
+Y N 28 target PSF free/fixed and exp free/fixed [0.2144 0.2144 0.3441 0.3441] control median [0.0002 0.0002 0.0029 0.0029] control scale [0.0079 0.0079 0.0165 0.0165]
+Y at least as high [0 0 0 0]
+rotated 0 median bias, p90 abs err, blank and opposite false >=0.2 -0.001 0.0287 0 0
+rotated 1 median bias, p90 abs err, blank and opposite false >=0.2 -0.0007 0.0593 0 0
+J PSF wider nuisance free fixed [0.3477 0.3477]
+J exp wider nuisance free fixed [0.546 0.546]
+J blank aperture percentiles [-0.1767 -0.0353  0.1402]
+J N 28 target PSF free/fixed and exp free/fixed [0.3449 0.3449 0.5545 0.5545] control median [0.0046 0.0046 0.0074 0.0074] control scale [0.0111 0.0166 0.0198 0.0316]
+J at least as high [0 0 0 0]
+rotated 0 median bias, p90 abs err, blank and opposite false >=0.2 0.0001 0.0361 0 0
+rotated 1 median bias, p90 abs err, blank and opposite false >=0.2 0.0038 0.075 0 0
+H PSF wider nuisance free fixed [0.291 0.291]
+H exp wider nuisance free fixed [0.3855 0.3855]
+H blank aperture percentiles [-0.2503 -0.0123  0.1881]
+H N 27 target PSF free/fixed and exp free/fixed [0.1749 0.2809 0.2052 0.3751] control median [-0.0005 -0.0005 -0.0044 -0.0044] control scale [0.0156 0.0156 0.03   0.03  ]
+H at least as high [0 0 0 0]
+rotated 0 median bias, p90 abs err, blank and opposite false >=0.2 -0.001 0.0401 0 0
+rotated 1 median bias, p90 abs err, blank and opposite false >=0.2 -0.0011 0.0641 0 0
+Ks PSF wider nuisance free fixed [0.5119 0.5512]
+Ks exp wider nuisance free fixed [0.7942 0.8489]
+Ks blank aperture percentiles [-0.3059 -0.0466  0.3105]
+Ks N 25 target PSF free/fixed and exp free/fixed [0.5945 0.5499 0.9594 0.8735] control median [-0.0013 -0.0013 -0.0046 -0.0046] control scale [0.0158 0.0158 0.0325 0.0325]
+Ks at least as high [0 0 0 0]
+rotated 0 median bias, p90 abs err, blank and opposite false >=0.2 0.0002 0.0442 0 0
+rotated 1 median bias, p90 abs err, blank and opposite false >=0.2 0.001 0.0746 0 0
+J1 PSF wider nuisance free fixed [0.2745 0.2745]
+J1 exp wider nuisance free fixed [0.4616 0.4616]
+J1 blank aperture percentiles [-0.0968  0.0042  0.1412]
+J1 N 28 target PSF free/fixed and exp free/fixed [0.2758 0.2758 0.4827 0.4827] control median [0.0027 0.0027 0.0014 0.0014] control scale [0.014  0.014  0.0308 0.0308]
+J1 at least as high [0 0 0 0]
+J2 PSF wider nuisance free fixed [0.1251 0.2326]
+J2 exp wider nuisance free fixed [0.1773 0.3338]
+J2 blank aperture percentiles [-0.279  -0.0611  0.2376]
+J2 N 26 target PSF free/fixed and exp free/fixed [0.0435 0.2223 0.0424 0.3174] control median [0.0063 0.0063 0.0127 0.0127] control scale [0.0192 0.0192 0.0304 0.0304]
+J2 at least as high [2 0 2 0]
+J3 PSF wider nuisance free fixed [0.3749 0.3061]
+J3 exp wider nuisance free fixed [0.665  0.5636]
+J3 blank aperture percentiles [-0.3159 -0.0955  0.2139]
+J3 N 13 target PSF free/fixed and exp free/fixed [0.4492 0.2912 0.8242 0.5493] control median [-0.005  -0.0132 -0.0022 -0.0316] control scale [0.0196 0.0233 0.0733 0.0651]
+J3 at least as high [0 0 0 0]
+J4 PSF wider nuisance free fixed [0.3946 0.3946]
+J4 exp wider nuisance free fixed [0.7108 0.5978]
+J4 blank aperture percentiles [-0.2495  0.0476  0.2382]
+J4 N 26 target PSF free/fixed and exp free/fixed [0.444  0.4015 0.7705 0.6382] control median [-0.     -0.0046 -0.0017 -0.0099] control scale [0.0207 0.0304 0.0425 0.0542]
+J4 at least as high [0 0 0 0]

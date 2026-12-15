@@ -1,0 +1,10 @@
+Z patch count, relative contrast, same-angle hits, any-angle hits 201 0.12314 0 36
+Y patch count, relative contrast, same-angle hits, any-angle hits 201 0.16026 0 44
+J patch count, relative contrast, same-angle hits, any-angle hits 201 0.32197 0 17
+H patch count, relative contrast, same-angle hits, any-angle hits 201 0.29172 0 142
+Ks patch count, relative contrast, same-angle hits, any-angle hits 201 0.55925 0 415
+joint score and control maxima 9.498 3.231 24
+angle of strongest excess relative to prediction 350
+rotations independent sets, at least as strong 1 227
+rotations independent sets, at least as strong 5 0
+stack of independently drawn patches equal or higher at specified angle, any angle 0 0

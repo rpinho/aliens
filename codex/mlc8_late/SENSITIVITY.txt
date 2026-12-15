@@ -1,0 +1,2 @@
+2048 per test, amplitudes [0.0, 0.5, 1.0, 1.5, 2.5]
+linear, quadratic offset, stationary [[0, 302, 1920, 2048, 2048], [0, 4, 133, 697, 1740], [0, 0, 0, 0, 0]]

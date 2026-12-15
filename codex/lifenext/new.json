@@ -1,0 +1,506 @@
+{
+ "count": 1,
+ "next": null,
+ "results": [
+  {
+   "id": 99970474,
+   "DATE_OBS": "2026-11-21T20:41:34.964000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99970450,
+   "DATE_OBS": "2026-11-21T20:41:34.964000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99970451,
+   "DATE_OBS": "2026-11-21T20:40:39.617000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99970433,
+   "DATE_OBS": "2026-11-21T20:40:39.617000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99970416,
+   "DATE_OBS": "2026-11-21T20:39:44.602000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99970436,
+   "DATE_OBS": "2026-11-21T20:39:44.602000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99970397,
+   "DATE_OBS": "2026-11-21T20:38:49.181000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99970418,
+   "DATE_OBS": "2026-11-21T20:38:49.181000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99970401,
+   "DATE_OBS": "2026-11-21T20:37:53.934000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99970383,
+   "DATE_OBS": "2026-11-21T20:37:53.934000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99970371,
+   "DATE_OBS": "2026-11-21T20:36:58.573000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99970385,
+   "DATE_OBS": "2026-11-21T20:36:58.573000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99970356,
+   "DATE_OBS": "2026-11-21T20:33:17.241000Z",
+   "FILTER": "B",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 200.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99970366,
+   "DATE_OBS": "2026-11-21T20:33:17.241000Z",
+   "FILTER": "B",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 200.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99970294,
+   "DATE_OBS": "2026-11-21T20:29:41.617000Z",
+   "FILTER": "B",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 200.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99970307,
+   "DATE_OBS": "2026-11-21T20:29:41.617000Z",
+   "FILTER": "B",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 200.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99970237,
+   "DATE_OBS": "2026-11-21T20:26:05.784000Z",
+   "FILTER": "B",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 200.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99970223,
+   "DATE_OBS": "2026-11-21T20:26:05.784000Z",
+   "FILTER": "B",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 200.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99970150,
+   "DATE_OBS": "2026-11-21T20:22:29.817000Z",
+   "FILTER": "B",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 200.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99970136,
+   "DATE_OBS": "2026-11-21T20:22:29.817000Z",
+   "FILTER": "B",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 200.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99970015,
+   "DATE_OBS": "2026-11-21T20:18:53.334000Z",
+   "FILTER": "B",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 200.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99970051,
+   "DATE_OBS": "2026-11-21T20:18:53.334000Z",
+   "FILTER": "B",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 200.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99969917,
+   "DATE_OBS": "2026-11-21T20:15:16.674000Z",
+   "FILTER": "B",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 200.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99969930,
+   "DATE_OBS": "2026-11-21T20:15:16.674000Z",
+   "FILTER": "B",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 200.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99734655,
+   "DATE_OBS": "2026-11-15T19:55:33.894000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99734687,
+   "DATE_OBS": "2026-11-15T19:55:33.894000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99734671,
+   "DATE_OBS": "2026-11-15T19:54:38.750000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99734614,
+   "DATE_OBS": "2026-11-15T19:54:38.750000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99734627,
+   "DATE_OBS": "2026-11-15T19:53:43.398000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99734575,
+   "DATE_OBS": "2026-11-15T19:53:43.398000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99734582,
+   "DATE_OBS": "2026-11-15T19:52:48.261000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99734532,
+   "DATE_OBS": "2026-11-15T19:52:48.261000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99734492,
+   "DATE_OBS": "2026-11-15T19:51:53.006000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99734523,
+   "DATE_OBS": "2026-11-15T19:51:53.006000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99734470,
+   "DATE_OBS": "2026-11-15T19:50:57.661000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99734442,
+   "DATE_OBS": "2026-11-15T19:50:57.661000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99734454,
+   "DATE_OBS": "2026-11-15T19:49:58.262000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99734390,
+   "DATE_OBS": "2026-11-15T19:49:58.262000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99734357,
+   "DATE_OBS": "2026-11-15T19:49:03.024000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99734393,
+   "DATE_OBS": "2026-11-15T19:49:03.024000Z",
+   "FILTER": "ip",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 50.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99734317,
+   "DATE_OBS": "2026-11-15T19:45:21.945000Z",
+   "FILTER": "B",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 200.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99734346,
+   "DATE_OBS": "2026-11-15T19:45:21.945000Z",
+   "FILTER": "B",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 200.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99734189,
+   "DATE_OBS": "2026-11-15T19:41:47.288000Z",
+   "FILTER": "B",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 200.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99734162,
+   "DATE_OBS": "2026-11-15T19:41:47.288000Z",
+   "FILTER": "B",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 200.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99733952,
+   "DATE_OBS": "2026-11-15T19:38:12.682000Z",
+   "FILTER": "B",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 200.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99734015,
+   "DATE_OBS": "2026-11-15T19:38:12.682000Z",
+   "FILTER": "B",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 200.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99733714,
+   "DATE_OBS": "2026-11-15T19:34:37.591000Z",
+   "FILTER": "B",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 200.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99733755,
+   "DATE_OBS": "2026-11-15T19:34:37.591000Z",
+   "FILTER": "B",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 200.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99733444,
+   "DATE_OBS": "2026-11-15T19:31:02.863000Z",
+   "FILTER": "B",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 91,
+   "EXPTIME": 200.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  },
+  {
+   "id": 99733412,
+   "DATE_OBS": "2026-11-15T19:31:02.863000Z",
+   "FILTER": "B",
+   "OBJECT": "kic 8462852",
+   "RLEVEL": 0,
+   "EXPTIME": 200.0,
+   "SITEID": "tfn",
+   "OBSTYPE": "EXPOSE"
+  }
+ ]
+}

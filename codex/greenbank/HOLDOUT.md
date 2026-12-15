@@ -1,0 +1,5 @@
+# Follow-up gate before fetching the remaining P24-03 OFF rows
+
+The first six evenly sampled rows suggest P24-03 OFF continuity. The three-channel fixed score is 3.81 and 1/1120 wrong-frequency controls equal or exceed. Individual scans give 1.01, 1.83 and 3.75. P24-02 has weak evidence, no further downloads planned for it.
+
+Retrieve only the previously unexamined rows 1,2,4,5,7,8,10,11,13,14 of P24-03 OFF scans 7,9,11. Use identical frequencies from diagnostics.prediction interpolated or extrapolated between the two nearest ON scan midpoints. No re-centering, sifting integrations or tuning drift on these held rows. Use sum over nearest channel ±1, median flattening width 301 and row MAD, identical 1120 wrong-frequency offsets. Primary endpoint is all 30 OFF rows together. For positive replication require score >3, at most 11 shifted controls equal or higher, and positive contributions from at least two of three scans. Secondary checks show each scan, particularly the final one, and widths 1, 5, 9 channels without changing the gate. Historical analyses used all rows, so this is a withheld sample in our reanalysis only. It is not new telescope data.

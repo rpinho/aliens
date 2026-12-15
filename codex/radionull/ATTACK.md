@@ -1,0 +1,3 @@
+# Post-test diagnostics
+
+The primary failed. The locked replacement selected first and last offsets +4 and +8 in each split. Repeat the entire replacement search in 4,096 broken-clock permutations and 4,096 independent frequency shifts, holding row noise ranks fixed. Use scalar verification of chosen and other schedules, odd and even scans, and independently test reversed or time-scrambled rows. Quantify template sensitivity at 4,096 random common displacements with and without the measured comparison profile using the identical cross-validation search. Use a direct formula for the replacement grid and lookup tables for the translated apertures. Record all outcomes. Treat these as diagnostic checks, never a primary rescue.

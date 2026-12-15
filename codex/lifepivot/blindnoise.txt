@@ -1,0 +1,25 @@
+Z peak of core-subtracted residual arcsec E,N and separation from prediction [-0.002  1.024] 0.293
+blank patches 464
+PSF target ratio, blank ratio 16 50 84, hits, positive denom 0.1585 [-0.0355  0.0005  0.0374] 232 4076
+exp target ratio, blank ratio 16 50 84, hits, positive denom 0.2478 [-0.0678  0.001   0.07  ] 311 4071
+masked S/N, contrast, angle 31.38 0.123 0
+Y peak of core-subtracted residual arcsec E,N and separation from prediction [-0.002  1.365] 0.219
+blank patches 464
+PSF target ratio, blank ratio 16 50 84, hits, positive denom 0.2144 [-0.0629  0.0009  0.0668] 236 4078
+exp target ratio, blank ratio 16 50 84, hits, positive denom 0.3441 [-0.1085  0.0004  0.1211] 303 4070
+masked S/N, contrast, angle 18.94 0.183 0
+J peak of core-subtracted residual arcsec E,N and separation from prediction [-0.002  1.365] 0.219
+blank patches 464
+PSF target ratio, blank ratio 16 50 84, hits, positive denom 0.3449 [-0.096  0.001  0.1  ] 266 4076
+exp target ratio, blank ratio 16 50 84, hits, positive denom 0.5545 [-0.184  -0.0008  0.1754] 302 4050
+masked S/N, contrast, angle 10.89 0.3184 350
+H peak of core-subtracted residual arcsec E,N and separation from prediction [-0.002  1.024] 0.292
+blank patches 464
+PSF target ratio, blank ratio 16 50 84, hits, positive denom 0.2809 [-0.11    0.0028  0.1203] 318 4019
+exp target ratio, blank ratio 16 50 84, hits, positive denom 0.3751 [-0.2182 -0.0012  0.2147] 412 4023
+masked S/N, contrast, angle 11.02 0.2882 350
+Ks peak of core-subtracted residual arcsec E,N and separation from prediction [-0.003  1.366] 0.219
+blank patches 464
+PSF target ratio, blank ratio 16 50 84, hits, positive denom 0.5499 [-0.2525  0.0134  0.2395] 266 3981
+exp target ratio, blank ratio 16 50 84, hits, positive denom 0.8735 [-0.436   0.0072  0.4199] 309 3967
+masked S/N, contrast, angle 5.31 0.5589 350

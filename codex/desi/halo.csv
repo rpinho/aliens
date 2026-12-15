@@ -1,0 +1,5 @@
+lo,hi,all_rows,all_matches,clean_tgt,clean_matches,all_tgt,tgt_matches
+0,300,27,10,10,3,13,3
+300,600,81,18,61,17,66,17
+600,1200,296,4,212,4,245,4
+1200,5000,677,0,489,0,566,0

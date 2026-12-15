@@ -1,0 +1,29 @@
+4096 injections, zero scrambled acceptances
+paired bin shifts [ 0.  6. 13. 19. 26. 33. 43. 58. 74.] [  0.  16.  33.  50.  66.  82. 108. 147. 185.]
+slice(None, 6, None) 0.5 2.45 2.5384615384615383
+slice(None, 6, None) 1.0 2.2857142857142856 2.7096774193548385
+slice(None, 6, None) 2.0 2.108108108108108 2.9655172413793105
+slope and minimum joint per-bin tolerance 1.0 12.25
+slope and minimum joint per-bin tolerance 1.2762211177014056 8.76116621660429
+slope and minimum joint per-bin tolerance 2.0 2.6666666666666665
+slope and minimum joint per-bin tolerance 2.5 0.42857142857142855
+slope and minimum joint per-bin tolerance 3.0 2.125
+slope and minimum joint per-bin tolerance 2.495739567402229 0.42056250000000023
+slice(6, 9, None) 0.5 2.375 2.6
+slice(6, 9, None) 1.0 2.272727272727273 2.7241379310344827
+slice(6, 9, None) 2.0 2.085714285714286 3.0
+slope and minimum joint per-bin tolerance 1.0 11.5
+slope and minimum joint per-bin tolerance 1.2762211177014056 8.223530012115333
+slope and minimum joint per-bin tolerance 2.0 2.5
+slope and minimum joint per-bin tolerance 2.5 0.2857142857142857
+slope and minimum joint per-bin tolerance 3.0 2.0
+slope and minimum joint per-bin tolerance 2.4826629680998615 0.2526881720430089
+slice(None, None, None) 0.5 2.4745762711864407 2.5185185185185186
+slice(None, None, None) 1.0 2.4166666666666665 2.5849056603773586
+slice(None, None, None) 2.0 2.3205128205128207 2.7
+slope and minimum joint per-bin tolerance 1.0 27.75
+slope and minimum joint per-bin tolerance 1.2762211177014056 19.892539566091397
+slope and minimum joint per-bin tolerance 2.0 6.166666666666667
+slope and minimum joint per-bin tolerance 2.5 0.42857142857142855
+slope and minimum joint per-bin tolerance 3.0 4.625
+slope and minimum joint per-bin tolerance 2.4990508380405596 0.4267888451486987

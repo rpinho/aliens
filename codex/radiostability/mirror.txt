@@ -1,0 +1,3 @@
+hypothetical image 1726201224.72878 predicted apparent rise [ -0.     107.9237 218.3188] geocentric altitude [83.05 83.17 82.34]
+max absolute error 2.6608917431508985
+gap Hz, bins, carrier ppb [32.22376002 11.36438765 18.68075843]

@@ -1,0 +1,11 @@
+spectra a92a2b834234cb73a22e2ab93d085299e64cce768ed3ea97660e40c0f3193aa4
+scalar (4, 8) mean 0.874237
+scalar (-48, 44) mean 0.559311
+scalar (0, 0) mean 0.519545
+scalar (20, -16) mean 0.553079
+random fixed trend [0.605372 0.678374 0.724787 0.761172] as good 0
+reverse fixed trend [0.606211 0.606211 0.606211 0.606211] as good 0
+broken clock replacement N 4096 win range [0.440167 0.516811 0.635023 0.725943] as good 0 at least 0.57 343
+independent N 4096 win range [0.412695 0.499778 0.54784  0.603798] as good 0 at least 0.57 6
+shared N 4096 win range [0.434789 0.49884  0.550299 0.587192] as good 0 at least 0.57 9
+planted N 4096 win range [0.636828 0.724699 0.764823 0.7888  ] as good 0 at least 0.57 4096

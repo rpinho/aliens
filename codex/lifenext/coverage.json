@@ -1,0 +1,32 @@
+[
+ {
+  "key": "tess",
+  "url": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?request=doQuery&lang=ADQL&format=csv&query=SELECT+TOP+100+%2A+FROM+ivoa.obscore+WHERE+obs_collection%3D%27TESS%27+AND+target_name%3D%27185336364%27+AND+dataproduct_type%3D%27timeseries%27",
+  "file": "tess.csv",
+  "status": 200
+ },
+ {
+  "key": "new",
+  "url": "https://archive-api.lco.global/frames/?start=2026-09-18&end=2026-11-24&covers=POINT%28301.564386+44.456886%29&limit=50",
+  "file": "new.json",
+  "status": 200
+ },
+ {
+  "key": "prior",
+  "url": "https://archive-api.lco.global/frames/?start=2019-08-01&end=2019-09-30&covers=POINT%28301.564386+44.456886%29&limit=50",
+  "file": "prior.json",
+  "status": 200
+ },
+ {
+  "key": "ztf",
+  "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+301.564386+44.456886+0.00055&FORMAT=CSV",
+  "file": "ztf.csv",
+  "status": 200
+ },
+ {
+  "key": "sector",
+  "url": "https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=301.564386&dec=44.456886",
+  "file": "sector.json",
+  "status": 200
+ }
+]

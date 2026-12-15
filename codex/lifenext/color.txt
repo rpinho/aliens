@@ -1,0 +1,2 @@
+N, cameras 324 [(np.str_('kb55'), np.int64(124)), (np.str_('kb81'), np.int64(200))]
+Event frames 40 good 40

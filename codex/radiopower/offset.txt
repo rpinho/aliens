@@ -1,0 +1,21 @@
+peaks [ 5 10 14 18] [31.674 36.129 68.453 39.518]
+fit [ 5.2855  9.6122 13.9162 18.1861] drift Hz/s 0.10644
+post fit [39.195 46.935 84.874 40.048] sum 211.054 of 46 as strong 0
+reverse trend [ 2.203 11.465 27.615  2.34 ] sum 43.623 of 46 as strong 0
+loo predictions [ 5.9577  9.4464 13.8802 18.6162]
+loo [26.017 45.153 84.874 41.593] sum 197.637 of 46 as strong 0
+permutations >= 1
+parity 0 [ 6 10 14 18]
+complementary [ 9.235 24.095 48.693 18.025] sum 100.049 of 46 as strong 0
+parity 1 [ 5 11 14 18]
+complementary [14.193 20.909 32.166 24.098] sum 91.365 of 46 as strong 0
+both [23.428 45.004 80.858 42.123] sum 191.414 of 46 as strong 0
+first pair to final pair [47.736 31.46 ] sum 79.196 of 46 as strong 0
+prior forecast [-3.0159  1.1405]
+prior [11.074 29.046] sum 40.119 of 46 as strong 0
+observed error and weakest raw [0.38781] [31.67414]
+shared True error, height, joint passes 0 0 0
+known-path recovered within aperture 4096
+shared False error, height, joint passes 0 0 0
+known-path recovered within aperture 4095
+base and residual checked, 9 direct row comparisons passed

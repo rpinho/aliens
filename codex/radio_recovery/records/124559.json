@@ -1,0 +1,56 @@
+{
+ "center_freq": 3009.09375,
+ "decl": -61.42778,
+ "file_type": "HDF5",
+ "id": 124559,
+ "md5sum": "e45ec2dbc53cc2690412ce3e990d5490",
+ "mjd": 57998.82271990741,
+ "quality": "Ungraded",
+ "ra": 49.455,
+ "size": 14973713649,
+ "target": "HIP15330_S",
+ "telescope": "Parkes",
+ "tempX": "NULL",
+ "tempY": "NULL",
+ "url": "http://blpd3.ssl.berkeley.edu/dl/Parkes_57998_71083_HIP15330_S_fine.h5",
+ "utc": "Sat, 02 Sep 2017 19:44:43 GMT",
+ "header": {
+  "DIMENSION_LABELS": [
+   "frequency",
+   "feed_id",
+   "time"
+  ],
+  "az_start": 0.0,
+  "data_type": 1,
+  "fch1": 2574.03515625,
+  "foff": 2.7939677238464355e-06,
+  "machine_id": 20,
+  "nbits": 32,
+  "nchans": 311427072,
+  "nifs": 1,
+  "source_name": "HIP15330_S",
+  "src_dej": -61.42777777777778,
+  "src_raj": 3.297,
+  "telescope_id": 6,
+  "tsamp": 18.253611008,
+  "tstart": 57998.82271990741,
+  "za_start": 0.0
+ },
+ "shape": [
+  16,
+  1,
+  311427072
+ ],
+ "chunks": [
+  1,
+  1,
+  1048576
+ ],
+ "reads": [
+  [
+   0,
+   65536,
+   "8fdb06f3fe2838f58661802ad634707e28a57c2dd134be6773ff04db55eed4a2"
+  ]
+ ]
+}

@@ -1,0 +1,3 @@
+mode,max_abs_median,p_shuffle,p_flip,q95_shuffle,q95_flip
+raw,19.977275,0.0002,0.0002,6.7239817,7.1830273
+corrected,2.6611921,0.0546,0.0614,2.687111,2.7499725

@@ -1,0 +1,4 @@
+stars 140 channels (array([53, 55, 56]), array([ 12,  23, 105])) within 1 104 same ch within 1 104
+manual deviations 0 0 target cosmic aperture flags 409
+pixel minus light curve flag disagreements 0 bit256 0
+predicted center BKJD 1161.564 event cadence [51493 51536] event samples 44

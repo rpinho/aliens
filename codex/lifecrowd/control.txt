@@ -1,0 +1,4 @@
+median usable dates 9 4 shared [np.str_('2019-09-02')] target scale 0.22475 hits 4 closer 0
+color usable dates 9 4 shared [np.str_('2019-09-02')] target scale 0.4596 hits 3 closer 0
+field usable dates 9 4 shared [np.str_('2019-09-02')] target scale 0.42142 hits 3 closer 1
+stable usable dates 9 4 shared [np.str_('2019-09-02')] target scale 0.30118 hits 4 closer 0

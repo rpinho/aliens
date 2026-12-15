@@ -1,0 +1,6 @@
+7 all 23 field matches signs 2 field closer 0 target RMS 0.00271 scale 0.8063 field scale >= target 4
+7 common 6 field matches signs 0 field closer 0 target RMS 0.00271 scale 0.8063 field scale >= target 0
+7 near 4 field matches signs 0 field closer 0 target RMS 0.00271 scale 0.8063 field scale >= target 1
+10 all 23 field matches signs 1 field closer 0 target RMS 0.001365 scale 1.1266 field scale >= target 1
+10 common 6 field matches signs 0 field closer 0 target RMS 0.001365 scale 1.1266 field scale >= target 0
+10 near 4 field matches signs 0 field closer 0 target RMS 0.001365 scale 1.1266 field scale >= target 0

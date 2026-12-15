@@ -1,0 +1,2 @@
+mask True valid 553 raw 139 ge 0 rotate 2
+mask False valid 553 raw 139 ge 0 rotate 2

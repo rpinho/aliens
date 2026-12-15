@@ -1,0 +1,1 @@
+available 8 4 target 0.96643 hits 4 closer 0 at least 10 of 32 sign recovery 0.1875

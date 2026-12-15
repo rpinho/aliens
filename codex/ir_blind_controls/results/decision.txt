@@ -1,0 +1,9 @@
+A screen=True origin=False
+  max control upper 0.00018881 (rho90_noise)
+  min injection lower 0.99987197 (dust400_700)
+  max contaminant upper 1.00000000 (shared_systematic)
+B screen=False origin=False
+  max control upper 0.00189170 (rho90_noise)
+  min injection lower 0.47774768 (dust700_1000)
+  max contaminant upper 0.65790172 (red_interloper)
+Selected screen A

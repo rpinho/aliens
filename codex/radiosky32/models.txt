@@ -1,0 +1,33 @@
+group without36 31
+sign 1 visible True worst Hz, bins 45.41782 16.0176 extremes 26 41 passes 
+anchored 33 46.88943 target unconstrained 1264.11477 relativistic worst change 0.058409
+sign 1 visible False worst Hz, bins 19.5423 6.892 extremes 50 41 passes 8
+anchored 33 22.10045 target unconstrained 1264.11477 relativistic worst change 0.067872
+sign -1 visible True worst Hz, bins 19.87483 7.0093 extremes 41 50 passes 8
+anchored 33 22.14447 target unconstrained 97.99535 relativistic worst change 0.047783
+sign -1 visible False worst Hz, bins 19.5419 6.8919 extremes 41 50 passes 8
+anchored 33 22.10001 target unconstrained 97.99535 relativistic worst change 0.047782
+group all 32
+sign 1 visible True worst Hz, bins 139.752 49.2865 extremes 26 36 passes 
+sign 1 visible False worst Hz, bins 110.32494 38.9084 extremes 33 36 passes 
+sign -1 visible True worst Hz, bins 110.30827 38.9025 extremes 36 33 passes 
+sign -1 visible False worst Hz, bins 110.30827 38.9025 extremes 36 33 passes 
+group strong 30
+sign 1 visible True worst Hz, bins 45.41782 16.0176 extremes 26 41 passes 
+sign 1 visible False worst Hz, bins 19.5423 6.892 extremes 50 41 passes 8
+sign -1 visible True worst Hz, bins 19.87483 7.0093 extremes 41 50 passes 8
+sign -1 visible False worst Hz, bins 19.5419 6.8919 extremes 41 50 passes 8
+group narrow 31
+sign 1 visible True worst Hz, bins 45.7765 16.144 extremes 26 41 passes 
+sign 1 visible False worst Hz, bins 19.43504 6.8542 extremes 50 57 passes 8
+sign -1 visible True worst Hz, bins 19.76588 6.9709 extremes 41 28 passes 8
+sign -1 visible False worst Hz, bins 19.43464 6.854 extremes 41 28 passes 8
+group late 13
+sign 1 visible True worst Hz, bins 1.6149 0.5695 extremes 52 55 passes 1 2 4 8
+sign 1 visible False worst Hz, bins 1.60806 0.5671 extremes 52 55 passes 1 2 4 8
+sign -1 visible True worst Hz, bins 1.60805 0.5671 extremes 47 52 passes 1 2 4 8
+sign -1 visible False worst Hz, bins 1.60805 0.5671 extremes 47 52 passes 1 2 4 8
+relaxed Doppler + polynomial degree 0 lower bound Hz 15.34772
+relaxed Doppler + polynomial degree 1 lower bound Hz 7.3513
+relaxed Doppler + polynomial degree 2 lower bound Hz 6.37753
+relaxed Doppler + polynomial degree 3 lower bound Hz 5.46739

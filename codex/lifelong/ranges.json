@@ -1,0 +1,225 @@
+[
+ [
+  {
+   "i": 12,
+   "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/3779/EUC_VIS_SWL-DET-003779-00-2-0000000__20250609T055417.608928Z.fits",
+   "kind": "SCI",
+   "offset": 4013470080,
+   "start": 4023038784,
+   "n": 548864,
+   "sha256": "53c5fa1d407027d6970a042496f262a898618f936677a9bcaf96b35af7cedb72"
+  },
+  {
+   "i": 12,
+   "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/3779/EUC_VIS_SWL-DET-003779-00-2-0000000__20250609T055417.608928Z.fits",
+   "kind": "DQ",
+   "offset": 4047338880,
+   "start": 4056907584,
+   "n": 548864,
+   "sha256": "c9aa11b035a59e6a8d7ce40fad0dc03a4e908b4e51949f6f56f72bd78c247b13"
+  }
+ ],
+ [
+  {
+   "i": 21,
+   "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/3779/EUC_VIS_SWL-DET-003779-01-2-0000000__20250609T055555.631973Z.fits",
+   "kind": "SCI",
+   "offset": 4013470080,
+   "start": 4013896512,
+   "n": 548864,
+   "sha256": "dfed1be1fcf71f43b2ddc01e089771bc51687015e8d4657ff1a7403b4f011dd1"
+  },
+  {
+   "i": 21,
+   "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/VIS_QUAD/3779/EUC_VIS_SWL-DET-003779-01-2-0000000__20250609T055555.631973Z.fits",
+   "kind": "DQ",
+   "offset": 4047338880,
+   "start": 4047765312,
+   "n": 548864,
+   "sha256": "e606e1019b2b50ddcb06b4bdeb5ef1c65739478cd418d1e7fdaa613ce5c9c6b9"
+  }
+ ],
+ [
+  {
+   "i": 0,
+   "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/NIR/3779/EUC_NIR_W-CAL-IMAGE_J-3779-2_20250617T132649.549814Z.fits",
+   "kind": "SCI",
+   "offset": 49970880,
+   "start": 63647520,
+   "n": 546720,
+   "sha256": "17422503846419ad962560a8a877f073277197dc2bc66c92c9533e6a737cf3a7"
+  },
+  {
+   "i": 0,
+   "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/NIR/3779/EUC_NIR_W-CAL-IMAGE_J-3779-2_20250617T132649.549814Z.fits",
+   "kind": "DQ",
+   "offset": 83278080,
+   "start": 96951840,
+   "n": 546720,
+   "sha256": "ca0d66b36e4c87bab1e724af53793f710034f52185543b9c4f4e31db21fd1828"
+  }
+ ],
+ [
+  {
+   "i": 1,
+   "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/NIR/3779/EUC_NIR_W-CAL-IMAGE_H-3779-2_20250617T132836.037765Z.fits",
+   "kind": "SCI",
+   "offset": 49970880,
+   "start": 63663840,
+   "n": 546720,
+   "sha256": "32951080b6cefc28fb54c41b68af9ccb7f85f24bc7f780349da11a5037725009"
+  },
+  {
+   "i": 1,
+   "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/NIR/3779/EUC_NIR_W-CAL-IMAGE_H-3779-2_20250617T132836.037765Z.fits",
+   "kind": "DQ",
+   "offset": 83278080,
+   "start": 96968160,
+   "n": 546720,
+   "sha256": "d71d23da5e2cd31134559aa35b9993ea774c62e74593919b4f59b9c4ce95451b"
+  }
+ ],
+ [
+  {
+   "i": 6,
+   "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/NIR/3779/EUC_NIR_W-CAL-IMAGE_J-3779-0_20250617T132649.506258Z.fits",
+   "kind": "SCI",
+   "offset": 49970880,
+   "start": 57527520,
+   "n": 546720,
+   "sha256": "5f22410bbacaa32c07dd29b672a7f2e4fc283e0bca87c93f9e0e2acdfc12d1fd"
+  },
+  {
+   "i": 6,
+   "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/NIR/3779/EUC_NIR_W-CAL-IMAGE_J-3779-0_20250617T132649.506258Z.fits",
+   "kind": "DQ",
+   "offset": 83278080,
+   "start": 90831840,
+   "n": 546720,
+   "sha256": "9712671e9b602004228d73de4cb6bf9cbea9ded233cebfeffd283fa1f46ee482"
+  }
+ ],
+ [
+  {
+   "i": 11,
+   "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/NIR/3779/EUC_NIR_W-CAL-IMAGE_Y-3779-0_20250718T105538.263340Z.fits",
+   "kind": "SCI",
+   "offset": 49970880,
+   "start": 57560160,
+   "n": 546720,
+   "sha256": "f92df4a6149092722b33684a74533d0dac84fa3843b085c4f94bb51bfb6387dc"
+  },
+  {
+   "i": 11,
+   "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/NIR/3779/EUC_NIR_W-CAL-IMAGE_Y-3779-0_20250718T105538.263340Z.fits",
+   "kind": "DQ",
+   "offset": 83278080,
+   "start": 90864480,
+   "n": 546720,
+   "sha256": "110b56356bc52305d0882b0853e56b62da4a3cc1d04d9190c5452fa5594bc82a"
+  }
+ ],
+ null,
+ [
+  {
+   "i": 14,
+   "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/NIR/3779/EUC_NIR_W-CAL-IMAGE_H-3779-1_20250617T132835.760437Z.fits",
+   "kind": "SCI",
+   "offset": 49970880,
+   "start": 60636480,
+   "n": 546720,
+   "sha256": "9bd20b1b68bdf97edca0a7c72a2f86036e9dde7cec3f24fe2a2fa1abe7635844"
+  },
+  {
+   "i": 14,
+   "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/NIR/3779/EUC_NIR_W-CAL-IMAGE_H-3779-1_20250617T132835.760437Z.fits",
+   "kind": "DQ",
+   "offset": 83278080,
+   "start": 93940800,
+   "n": 546720,
+   "sha256": "93821113a63690ffe8ca31c531f3165fa6f34a0e4d6e2989c5a58dbcff4b2151"
+  }
+ ],
+ [
+  {
+   "i": 17,
+   "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/NIR/3779/EUC_NIR_W-CAL-IMAGE_Y-3779-2_20250718T105538.201264Z.fits",
+   "kind": "SCI",
+   "offset": 49970880,
+   "start": 63680160,
+   "n": 546720,
+   "sha256": "f951186716b972184e471cc42569894541a7b07461dd8544fbb6ddccb3ea0ef0"
+  },
+  {
+   "i": 17,
+   "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/NIR/3779/EUC_NIR_W-CAL-IMAGE_Y-3779-2_20250718T105538.201264Z.fits",
+   "kind": "DQ",
+   "offset": 83278080,
+   "start": 96984480,
+   "n": 546720,
+   "sha256": "e2b3a6d3d30549de5ecbbe1a44cf4a17eb7fe92b11835c590a3c13b5b6f11b6f"
+  }
+ ],
+ [
+  {
+   "i": 18,
+   "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/NIR/3779/EUC_NIR_W-CAL-IMAGE_Y-3779-1_20250718T105538.178446Z.fits",
+   "kind": "SCI",
+   "offset": 49970880,
+   "start": 60660960,
+   "n": 546720,
+   "sha256": "2def3f1fd8b1e1e0d426cfbd472a42e05013d6c864118daecb0b77841ce7f964"
+  },
+  {
+   "i": 18,
+   "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/NIR/3779/EUC_NIR_W-CAL-IMAGE_Y-3779-1_20250718T105538.178446Z.fits",
+   "kind": "DQ",
+   "offset": 83278080,
+   "start": 93965280,
+   "n": 546720,
+   "sha256": "a5427cc9fb4850d6ab277e75c0472188f9d7e1a4b9f5f058f56ce79db66c8995"
+  }
+ ],
+ [
+  {
+   "i": 19,
+   "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/NIR/3779/EUC_NIR_W-CAL-IMAGE_H-3779-0_20250617T132835.867147Z.fits",
+   "kind": "SCI",
+   "offset": 49970880,
+   "start": 57560160,
+   "n": 546720,
+   "sha256": "9e5f747ff25e25b623cf1954ef00bfa93486c8e2de324a0e815b9437e0ce44d7"
+  },
+  {
+   "i": 19,
+   "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/NIR/3779/EUC_NIR_W-CAL-IMAGE_H-3779-0_20250617T132835.867147Z.fits",
+   "kind": "DQ",
+   "offset": 83278080,
+   "start": 90864480,
+   "n": 546720,
+   "sha256": "3351d90f5a11751c9ef2ac4ef5d429d5e9d0468fbdfaa11a96ee5c6d113100b1"
+  }
+ ],
+ [
+  {
+   "i": 15,
+   "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/NIR/3779/EUC_NIR_W-CAL-IMAGE_J-3779-1_20250617T132649.530051Z.fits",
+   "kind": "SCI",
+   "offset": 49970880,
+   "start": 60612000,
+   "n": 546720,
+   "sha256": "dc149cdaf256778d4e52e4433dd189cf139bc062bebffa6878800007c459e839"
+  },
+  {
+   "i": 15,
+   "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/NIR/3779/EUC_NIR_W-CAL-IMAGE_J-3779-1_20250617T132649.530051Z.fits",
+   "kind": "DQ",
+   "offset": 83278080,
+   "start": 93916320,
+   "n": 546720,
+   "sha256": "cfea9cb47287721184e8cf519d94f30fb1d83996e222d69aea2496b66ab4df7f"
+  }
+ ],
+ null,
+ null
+]

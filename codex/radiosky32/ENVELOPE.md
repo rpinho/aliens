@@ -1,0 +1,3 @@
+# Continuous angular check after inspecting the finite grid
+
+The finite 11,452 direction sample misses all new peak midpoints. Exclude gaps in that sample by imposing the original two-bin, scan-33 anchored inequalities over the whole sphere and adding just one future peak at a time. Compute minimum one-sided predicted minus measured recorded frequency for each future point over that feasible set under inversion. Restrict visibility only on the original nine midpoints to leave maximal flexibility. Validate against sampled envelope. A frequency error translated into a minimum change in projected speed is a kinematic scale conditional on pure Doppler, with no identified emitter. Avoid fitting speculative terrestrial trajectories.

@@ -1,0 +1,117 @@
+[
+ {
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008462852/kplr008462852-2009131105131_llc.fits",
+  "sha": "1b658b7ed631964a5bf53430c0eecee1780584a21750082401b2e0f65072c427",
+  "size": 77760
+ },
+ {
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008462852/kplr008462852-2009166043257_llc.fits",
+  "sha": "923e9a2fb0bb2811d2a9d9b1080fbaf73a2b8f6b3f29f677f066fcc33c9d97a8",
+  "size": 192960
+ },
+ {
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008462852/kplr008462852-2009259160929_llc.fits",
+  "sha": "26d64427416a415bb6f7e330279f9581cc3a02f209a93292da13e2f17fbf2957",
+  "size": 466560
+ },
+ {
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008462852/kplr008462852-2009350155506_llc.fits",
+  "sha": "97fa5c7111bfd938ebd3a747d58755fc3ce419e0c71348bcf73b2ea8daed0f0b",
+  "size": 466560
+ },
+ {
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008462852/kplr008462852-2010078095331_llc.fits",
+  "sha": "6398c6749a05ab24e848b2e96e53eb24f4c75a3f8a384fb61d2a69bd4b19f3e4",
+  "size": 469440
+ },
+ {
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008462852/kplr008462852-2010174085026_llc.fits",
+  "sha": "fa1862c8479556b465ddc40f731be0904e891f732f7dab3826240f1970b17cf5",
+  "size": 492480
+ },
+ {
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008462852/kplr008462852-2010265121752_llc.fits",
+  "sha": "b4ff1aa4fc1de8781a78d01769edfddcf22c11465870e33cb30ecce1d39ef458",
+  "size": 469440
+ },
+ {
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008462852/kplr008462852-2010355172524_llc.fits",
+  "sha": "98f99aaa683041f405198af3adfbd21adaf567feb78745db2de4734475208c72",
+  "size": 466560
+ },
+ {
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008462852/kplr008462852-2011073133259_llc.fits",
+  "sha": "7db92be90bcae41ccfd9f91d86eed24e36a32174c9b13dd36a1bf68aa82eb548",
+  "size": 357120
+ },
+ {
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008462852/kplr008462852-2011177032512_llc.fits",
+  "sha": "ec447f02702e35d30b212d57c4a7b91463fd997752b8c89ac148fe22a44a47c3",
+  "size": 506880
+ },
+ {
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008462852/kplr008462852-2011271113734_llc.fits",
+  "sha": "6d6dd5e41fa1ba5e0e94e99c64cceb707179676e0608023df629a7d711e4d19f",
+  "size": 486720
+ },
+ {
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008462852/kplr008462852-2012004120508_llc.fits",
+  "sha": "553189da82cfd38924d8b8e90bce1d7e94b2858bca6dbc6b50dc613f0bba18ca",
+  "size": 506880
+ },
+ {
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008462852/kplr008462852-2012088054726_llc.fits",
+  "sha": "0f4103a89536eec52908fab5daf5999a2d1d42d24e177e2048c355057bd7696f",
+  "size": 434880
+ },
+ {
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008462852/kplr008462852-2012179063303_llc.fits",
+  "sha": "534074b6e5606eb70dad557df1adbeb26229ae31a5a7830a44be01dbdb66f39d",
+  "size": 472320
+ },
+ {
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008462852/kplr008462852-2012277125453_llc.fits",
+  "sha": "598fd1b79fe2242c95d6589c1b9b1ed52e4366ae0b8aa7a4043603bec5068ad4",
+  "size": 506880
+ },
+ {
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008462852/kplr008462852-2013011073258_llc.fits",
+  "sha": "74d6ad379380c3cfb93759228869245093ed79dd30c245bfa87781a93d91745e",
+  "size": 506880
+ },
+ {
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008462852/kplr008462852-2013098041711_llc.fits",
+  "sha": "e3e9a9b247b0f01ec73f448e5d890905078777755c93063e78ed3ae47581c289",
+  "size": 449280
+ },
+ {
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/lightcurves/0084/008462852/kplr008462852-2013131215648_llc.fits",
+  "sha": "73988e7b2540befdfe508c8af65a971cdc8c67fedb544026016339d23566ac41",
+  "size": 187200
+ },
+ {
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0014/0000/0001/8533/6364/tess2019198215352-s0014-0000000185336364-0150-s_lc.fits",
+  "sha": "46a6ebe143d05c7c1627a591cc2062dd1ee3d65b5d8576c7347f6f7f356f8f76",
+  "size": 1964160
+ },
+ {
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0015/0000/0001/8533/6364/tess2019226182529-s0015-0000000185336364-0151-s_lc.fits",
+  "sha": "f80cc148ebaffccf30e0b9e23121eb363357b95248b2f8154695864c88eb4479",
+  "size": 1906560
+ },
+ {
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0041/0000/0001/8533/6364/tess2021204101404-s0041-0000000185336364-0212-s_lc.fits",
+  "sha": "584b007c29ebc47e3618f2cac7fb39ad3da4364b5df26d432c01db84e20c887a",
+  "size": 1944000
+ },
+ {
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0054/0000/0001/8533/6364/tess2022190063128-s0054-0000000185336364-0227-s_lc.fits",
+  "sha": "87dd1602185ed3c3bd802710fef49ee8d168f93ea2977e173e5b4a3d9dd9fb31",
+  "size": 1918080
+ },
+ {
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/tess/public/tid/s0055/0000/0001/8533/6364/tess2022217014003-s0055-0000000185336364-0242-s_lc.fits",
+  "sha": "3aff0fb742127bb01d772d38dfa6deddbd11bab2ad1741bb8d7547c926c67e29",
+  "size": 1987200
+ }
+]

@@ -1,0 +1,5 @@
+method,speed,n,missing,flagged_half,correct_rate
+gauss,1,5000,0,0,1
+moment,1,5000,0,0,1
+gauss,0.5,5000,0,5000,1
+moment,0.5,5000,0,5000,1

@@ -1,0 +1,12 @@
+early 4.7895 0 14 1
+translated, inserted +4, rotated 0 4096 1
+row shuffle >= measured 102
+last 11.07492 0 15 1
+zero 2.86152 4 12 0
+local 0.58905 835 9 0
+curve 8.23152 0 15 1
+translated, inserted +4, rotated 0 4096 0
+row shuffle >= measured 0
+HIP46304 47.08503
+HIP68634 29.71289
+minutes 190.3333

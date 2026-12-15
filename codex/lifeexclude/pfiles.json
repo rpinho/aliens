@@ -1,0 +1,242 @@
+[
+ {
+  "kepid": 8265068,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0082/008265068/kplr008265068-2012088054726_lpd-targ.fits.gz",
+  "sha": "0c6220c0effbc8b42f0f5a5994a40a3bc6677b11882ef50243c67ea615b3066c"
+ },
+ {
+  "kepid": 8396872,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0083/008396872/kplr008396872-2012088054726_lpd-targ.fits.gz",
+  "sha": "1b8554f25c74d6b77e656e3163a0515e1cba1f4f0b2c0d474f8742fe34855f6f"
+ },
+ {
+  "kepid": 8656038,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0086/008656038/kplr008656038-2012088054726_lpd-targ.fits.gz",
+  "sha": "d44cb9c5b53239147402c15e77fb1006082999af48b9e1978303f1e2c21f65e6"
+ },
+ {
+  "kepid": 8330598,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0083/008330598/kplr008330598-2012088054726_lpd-targ.fits.gz",
+  "sha": "c7b366ec4542e6ab801ce149417a6ad07f5dcb84423ae29697759e6745843694"
+ },
+ {
+  "kepid": 8265098,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0082/008265098/kplr008265098-2012088054726_lpd-targ.fits.gz",
+  "sha": "68c67f1fd10007eb3f19a2d4849d6774b859fe815d06efd2f851405501b84376"
+ },
+ {
+  "kepid": 8331704,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0083/008331704/kplr008331704-2012088054726_lpd-targ.fits.gz",
+  "sha": "989048aea43ac3e8c41bfd45e9ea4883a5dce3e2d3823b92f254ca0eb108d402"
+ },
+ {
+  "kepid": 8330744,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0083/008330744/kplr008330744-2012088054726_lpd-targ.fits.gz",
+  "sha": "945763c1e35e3188c8fd0925627c77611555bb5743fa79699b687814c16f7f9c"
+ },
+ {
+  "kepid": 8462696,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0084/008462696/kplr008462696-2012088054726_lpd-targ.fits.gz",
+  "sha": "3b58fe21d32b7ccaa5d987f314826c9c03052b3b4d16065fa14afb26d7e17988"
+ },
+ {
+  "kepid": 8396230,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0083/008396230/kplr008396230-2012088054726_lpd-targ.fits.gz",
+  "sha": "27b0d19f5ecbd1f3608f813876cd43669943941e383796d328d9ffa4ddaa6818"
+ },
+ {
+  "kepid": 8265356,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0082/008265356/kplr008265356-2012088054726_lpd-targ.fits.gz",
+  "sha": "04440607d3426c3da2035bb6284e22890e5016c35712ab3d468e051ec0113824"
+ },
+ {
+  "kepid": 8396782,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0083/008396782/kplr008396782-2012088054726_lpd-targ.fits.gz",
+  "sha": "dcb4e1661e542a1d9478720828078515859a2a9403bfc3edc18e50be69b4415a"
+ },
+ {
+  "kepid": 8398290,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0083/008398290/kplr008398290-2012088054726_lpd-targ.fits.gz",
+  "sha": "388b527f396d13ab70b5da6d9ca7506a9a3a9d8601053701182ddd5a020aaec7"
+ },
+ {
+  "kepid": 8591486,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0085/008591486/kplr008591486-2012088054726_lpd-targ.fits.gz",
+  "sha": "30b5044f0146d924bbeb2764934bba55b52c37af42c4b148ed10ef9a3baa3416"
+ },
+ {
+  "kepid": 8265156,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0082/008265156/kplr008265156-2012088054726_lpd-targ.fits.gz",
+  "sha": "1fa43e2f613bc9ba1c6435c999a66024aa08e2ce74d4a1646d35e50495761dd7"
+ },
+ {
+  "kepid": 8656328,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0086/008656328/kplr008656328-2012088054726_lpd-targ.fits.gz",
+  "sha": "f2e527c2d6cae3fc76d2af96defe483f6394e97f694a1e6bb742a407e058f651"
+ },
+ {
+  "kepid": 8395870,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0083/008395870/kplr008395870-2012088054726_lpd-targ.fits.gz",
+  "sha": "e4d6d25b3c08dd6a4b1bd6b5737aea6a8cbe57be173b2ddf4f91c390e280ef9e"
+ },
+ {
+  "kepid": 8463118,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0084/008463118/kplr008463118-2012088054726_lpd-targ.fits.gz",
+  "sha": "6feec919bdebde81e5b1cb59a6e35cd82511d00fc017cb3ce341d73620abc3c1"
+ },
+ {
+  "kepid": 8462934,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0084/008462934/kplr008462934-2012088054726_lpd-targ.fits.gz",
+  "sha": "07e2264e565825e30b3a61d96d94403ec8c0ffbc404fd93c821c393b94a7d842"
+ },
+ {
+  "kepid": 8396278,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0083/008396278/kplr008396278-2012088054726_lpd-targ.fits.gz",
+  "sha": "2656fc633671519b49e5d197f83770724f2b85c3b33c1995bd6e338800262c2b"
+ },
+ {
+  "kepid": 8265278,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0082/008265278/kplr008265278-2012088054726_lpd-targ.fits.gz",
+  "sha": "7867e44b2b6aa2fa451b1dbbe6de0a128e39fe3bdc1d17f02b544ff40b2fafd3"
+ },
+ {
+  "kepid": 8590594,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0085/008590594/kplr008590594-2012088054726_lpd-targ.fits.gz",
+  "sha": "dd60acfa3f85294e3d3ab17accbffd6b3f806e6ce20a7ca0dab287dde79efeb7"
+ },
+ {
+  "kepid": 8265516,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0082/008265516/kplr008265516-2012088054726_lpd-targ.fits.gz",
+  "sha": "24dbf0f686581018901c6e569e9b2a08e48642d9c15371d4532cd1f8776ffa0e"
+ },
+ {
+  "kepid": 8655750,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0086/008655750/kplr008655750-2012088054726_lpd-targ.fits.gz",
+  "sha": "e99430aef64bab604518e5b24fa0b9878cecef990e51a54638b8d5f4b3aa01fc"
+ },
+ {
+  "kepid": 8590978,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0085/008590978/kplr008590978-2012088054726_lpd-targ.fits.gz",
+  "sha": "b84d3d651a4e750b760e71804535f2ed0198ad041ee474d17a6f261ceca9bdc9"
+ },
+ {
+  "kepid": 8397017,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0083/008397017/kplr008397017-2012088054726_lpd-targ.fits.gz",
+  "sha": "dce8c2ca343f6562bde441f4c2228ebf73b880ec42462eea272ad68a2806a5b7"
+ },
+ {
+  "kepid": 8656375,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0086/008656375/kplr008656375-2012088054726_lpd-targ.fits.gz",
+  "sha": "fd2404f3d03b8b0752006d407f9ac5ec182a2ae7f7e12a725a81fd14dffe4b27"
+ },
+ {
+  "kepid": 8525691,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0085/008525691/kplr008525691-2012088054726_lpd-targ.fits.gz",
+  "sha": "bef781613caec804dce09b782eb646e1d7ffac19d77c5dff1a2f927ddefba4cc"
+ },
+ {
+  "kepid": 8591633,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0085/008591633/kplr008591633-2012088054726_lpd-targ.fits.gz",
+  "sha": "4f1bbcc5482ee03e14b479ddcf9ffc6cefca29bb67503ce95baeda7efb541ed9"
+ },
+ {
+  "kepid": 8461449,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0084/008461449/kplr008461449-2012088054726_lpd-targ.fits.gz",
+  "sha": "a2caeb62fd4ba0abe4aa3315aec21592896bf68e63955aafc2667a25ed29c41f"
+ },
+ {
+  "kepid": 8397319,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0083/008397319/kplr008397319-2012088054726_lpd-targ.fits.gz",
+  "sha": "5c268723c2bc5215f7a82105042461a101751b2c74efe3624ec850464b86f8d1"
+ },
+ {
+  "kepid": 8397081,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0083/008397081/kplr008397081-2012088054726_lpd-targ.fits.gz",
+  "sha": "299fdc47b6d9b91f51dc97637096dc6631edb725cffa3d31fc4197ade7d8ee2c"
+ },
+ {
+  "kepid": 8655763,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0086/008655763/kplr008655763-2012088054726_lpd-targ.fits.gz",
+  "sha": "ee054e16fe5bf5fd950b2b37a1781d9ec63b0df9685305ab6fc5ab49d23d0089"
+ },
+ {
+  "kepid": 8332279,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0083/008332279/kplr008332279-2012088054726_lpd-targ.fits.gz",
+  "sha": "8a9dba868d0f3e7b78ed81a4d72ce6ac82392fef1a69fbb37e08e53c56195f90"
+ },
+ {
+  "kepid": 8264949,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0082/008264949/kplr008264949-2012088054726_lpd-targ.fits.gz",
+  "sha": "0188997118ada7f962ef7ef0b3e7cf971d36523410ed19baacb5e8c91c08d2be"
+ },
+ {
+  "kepid": 8333019,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0083/008333019/kplr008333019-2012088054726_lpd-targ.fits.gz",
+  "sha": "b6f553aa1307520b7c66b62e27cd738d2a5a261f1052927b7dd6f349a2349be0"
+ },
+ {
+  "kepid": 8396309,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0083/008396309/kplr008396309-2012088054726_lpd-targ.fits.gz",
+  "sha": "bd9c5c727aaca1aa7d008c541463cceffbce2167e7bc563b44340d9c3f517fa6"
+ },
+ {
+  "kepid": 8590527,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0085/008590527/kplr008590527-2012088054726_lpd-targ.fits.gz",
+  "sha": "e2c7c2ef78392f036d49140e0b85e049f864bb519fa1cc15f57e1e63b8214c90"
+ },
+ {
+  "kepid": 8525359,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0085/008525359/kplr008525359-2012088054726_lpd-targ.fits.gz",
+  "sha": "2af6cd16679e877e3b31fbc999e68902716418ee3418ae6a349620d46430ccf0"
+ },
+ {
+  "kepid": 8396259,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0083/008396259/kplr008396259-2012088054726_lpd-targ.fits.gz",
+  "sha": "5069cdfffa6699c3825b384b38694ec39c18779e6098654734a94bea7da49281"
+ },
+ {
+  "kepid": 8395811,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0083/008395811/kplr008395811-2012088054726_lpd-targ.fits.gz",
+  "sha": "b82a7d5f00f4d7ef82a27cc09c768c3d44b89dbcdb1338d0ece90fceae336efc"
+ },
+ {
+  "kepid": 8656391,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0086/008656391/kplr008656391-2012088054726_lpd-targ.fits.gz",
+  "sha": "1fe98def4db211c4968476f784c443bf26a069247c422f846eac5753a266517c"
+ },
+ {
+  "kepid": 8590931,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0085/008590931/kplr008590931-2012088054726_lpd-targ.fits.gz",
+  "sha": "183f039bc1bb7645aa48c89103d3104539074f9aff2d8b248ca621abd1512eb9"
+ },
+ {
+  "kepid": 8398535,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0083/008398535/kplr008398535-2012088054726_lpd-targ.fits.gz",
+  "sha": "3263222b46b03677a6e7a3a91ef99bbd79fbfae28af056965ec98b80c0ceacc9"
+ },
+ {
+  "kepid": 8265423,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0082/008265423/kplr008265423-2012088054726_lpd-targ.fits.gz",
+  "sha": "8d3923562b9d390d7ca0c28280f9c371f1926e26e9c1d4f875ac859f34b49a1b"
+ },
+ {
+  "kepid": 8395903,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0083/008395903/kplr008395903-2012088054726_lpd-targ.fits.gz",
+  "sha": "1ceeaf14aa5db318fbad62267e92b3060d6f5b8367f1c03934aa1e4c0bffae50"
+ },
+ {
+  "kepid": 8719897,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0087/008719897/kplr008719897-2012088054726_lpd-targ.fits.gz",
+  "sha": "1ffdbad98a55980066ec26a0bff6e3dfd17218a90618dea865576d2e7f4787d2"
+ },
+ {
+  "kepid": 8461967,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0084/008461967/kplr008461967-2012088054726_lpd-targ.fits.gz",
+  "sha": "f896ef6d8466487c9f118ea6f3f7407b2c56a41b476656e08ec6ed93ca2a8c2e"
+ },
+ {
+  "kepid": 8333229,
+  "url": "https://stpubdata.s3.us-east-1.amazonaws.com/kepler/public/target_pixel_files/0083/008333229/kplr008333229-2012088054726_lpd-targ.fits.gz",
+  "sha": "19f60c00dee823b1147bca5565bcdd6fa76ce85537fe19ab6c439b693c5540b9"
+ }
+]

@@ -1,0 +1,7 @@
+scenario,hits,trials,with_orientation_check
+near_singular_star,30000,30000,0
+repeated_noise_blocks,2363,30000,2363
+relative_flux_star,12579,30000,12579
+exact_slope_null,1,30000,1
+known95_pair,2,30000,2
+miss95_pair,29895,30000,29895

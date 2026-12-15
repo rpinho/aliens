@@ -1,0 +1,17 @@
+[
+ {
+  "key": "proof0",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+COUNT%28%2A%29+AS+n+FROM+ivoa.obscore+WHERE+obs_collection%3D%27JWST%27+AND+s_ra+BETWEEN+78.243+AND+78.644+AND+s_dec+BETWEEN+-25.387+AND+-24.986+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2C78.4438324%2C-25.186575%29%2Cs_region%29",
+  "sha": "4faf10a245e3e66fcd73082bd500d87983f8ee368448e7de0b5a82c7b423fa41"
+ },
+ {
+  "key": "proof1",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+COUNT%28%2A%29+AS+n+FROM+ivoa.obscore+WHERE+obs_collection%3D%27JWST%27+AND+s_ra+BETWEEN+78.243+AND+78.644+AND+s_dec+BETWEEN+-25.387+AND+-24.986+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2C78.4439125%2C-25.18633888888889%29%2Cs_region%29",
+  "sha": "4faf10a245e3e66fcd73082bd500d87983f8ee368448e7de0b5a82c7b423fa41"
+ },
+ {
+  "key": "proof2",
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+COUNT%28%2A%29+AS+n+FROM+ivoa.obscore+WHERE+obs_collection%3D%27JWST%27+AND+s_ra+BETWEEN+78.243+AND+78.644+AND+s_dec+BETWEEN+-25.387+AND+-24.986+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2C78.4443%2C-25.186491666666665%29%2Cs_region%29",
+  "sha": "4faf10a245e3e66fcd73082bd500d87983f8ee368448e7de0b5a82c7b423fa41"
+ }
+]

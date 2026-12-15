@@ -1,0 +1,13 @@
+image
+3 translated, planted, shuffled, shuffled planted, half-turn, half-turn planted [   1 4096    3  488    1    1] shuffle overlap fraction 0.1951
+leave one out [4.445  5.4207 4.7187]
+6 translated, planted, shuffled, shuffled planted, half-turn, half-turn planted [   4 4096    1 1084    2    2] shuffle overlap fraction 0.18433
+leave one out [-1.7048 -1.7068 -1.8067 -1.3898 -1.553  -1.4133]
+without scans 39,40 (-1.623574182596542, 2848, 3010, 0)
+linear
+3 translated, planted, shuffled, shuffled planted, half-turn, half-turn planted [   4 4096    1  531    0    0] shuffle overlap fraction 0.20114
+leave one out [1.4236 2.1491 2.5392]
+6 translated, planted, shuffled, shuffled planted, half-turn, half-turn planted [   4 4096    0 1509    2    2] shuffle overlap fraction 0.20711
+leave one out [1.5566 3.3868 4.8828 5.0994 5.6171 5.5465]
+without scans 39,40 (-0.30292480474441935, 1873, 3010, 0)
+off late both 678 12 2

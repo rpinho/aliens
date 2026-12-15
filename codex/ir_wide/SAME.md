@@ -1,0 +1,3 @@
+# Same-mission comparison
+
+AllWISE W1 and W2 can include more dates than W3/W4. Test the same 0.10 and 0.20 mag limits on the earlier full cryogenic four-band All-Sky release. Select by prior WISE position within 2 arcsec, no artifact flags, one fitted component, point-like, formal quality A or B for all four. Cross-check individual frame photometry if available without discarding faint measurements. The previous 0.143 mag requirement and 0.521 mag W2 variability range are known. Use calibration checks before opening new results. This is a robustness check reusing original mission observations.

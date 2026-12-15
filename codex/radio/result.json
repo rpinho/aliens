@@ -1,0 +1,153 @@
+{
+  "separation_degrees": 138.89784327100844,
+  "delta_days": 35.29782407407038,
+  "first_UTC": "Mon, 09 May 2016 02:26:29 GMT",
+  "second_UTC": "Mon, 13 Jun 2016 09:35:21 GMT",
+  "later_OFF_separations_degrees": [
+    3.1362011095880225,
+    3.630976554737626,
+    4.320697089526713
+  ],
+  "first_to_later_offsets_Hz": [
+    -39.6970477104187,
+    -48.20355796813965,
+    -59.54557180404663,
+    -73.72308874130249,
+    -85.06510257720947,
+    -99.24261975288391
+  ],
+  "start_shift_Hz": [
+    -25720.906735753448,
+    -32685.888649746128
+  ],
+  "midpoint_shift_Hz": [
+    -25685.025683908,
+    -32717.355956164105
+  ],
+  "later_primary_detection_count": 1,
+  "early_ON_slope_Hz_s": -0.05167417037653748,
+  "later_ON_slope_Hz_s": -0.03304596724367634,
+  "later_all_slope_Hz_s": -0.03517068417922906,
+  "later_OFF_error_Hz": [
+    1.8975826336946398,
+    -0.9854605833974404,
+    -3.7693661347765044
+  ],
+  "early_OFF_error_Hz": [
+    -77.7931299686664,
+    177.34579451289852,
+    235.95652243094048
+  ],
+  "only_four_ON": {
+    "common_timestamp_shift_s": 144,
+    "final_scan_1based": 5,
+    "first_duration_s": 1646.0000000428408,
+    "second_duration_s": 1373.0000003473833,
+    "first_endpoint_slope_Hz_s": -0.051679892208381206,
+    "second_endpoint_slope_Hz_s": -0.03304301154793313,
+    "expected_own_direction_endpoint_slopes_Hz_s": [
+      -0.13200798737855393,
+      -0.1385673715818876
+    ],
+    "k_per_s": 7.501725392554653e-07,
+    "contrast_observed_Hz_s": -0.0423316722430753,
+    "contrast_max_abs_Hz_s": 0.017340135120219414,
+    "l1_weight_per_s": 0.001335865533584168,
+    "required_max_error_Hz": 18.708123306245373,
+    "required_error_channels": 6.597813701968424
+  },
+  "timestamp_sensitivity_ON_Hz": [
+    18.862985415576297,
+    18.708123306245373,
+    18.549451416935604
+  ],
+  "sensitivity_including_last_OFF_Hz": 21.856253380398705,
+  "all_sky_max_interepoch_shift_Hz": 86438.08588025827,
+  "weak_OFF": {
+    "rounded_bin_error": [
+      -1,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      -1394,
+      -323,
+      1373,
+      88
+    ],
+    "first12_closest_within_one": 12,
+    "last4_closest_within_one": 0,
+    "last4_vs_first12_median_power_ratio": 8.55324910652538,
+    "first12_fitted_Hz_s": -0.04134142140893083
+  },
+  "raw_peaks": {
+    "0": {
+      "midpoint_from_catalog_s": 143.889793024,
+      "identical_in_narrow_slice": true,
+      "first_order_midpoint_frequency_Hz": 1439067714.1009047,
+      "midpoint_minus_released_Hz": 0.177218958735466,
+      "row_fit_Hz_s": -0.04149868087586905,
+      "largest_residual_Hz": 1.5386775181573982
+    },
+    "4": {
+      "midpoint_from_catalog_s": 144.88979262911923,
+      "identical_in_narrow_slice": true,
+      "first_order_midpoint_frequency_Hz": 1439067628.8585832,
+      "midpoint_minus_released_Hz": 0.0,
+      "row_fit_Hz_s": -0.06074108624829895,
+      "largest_residual_Hz": 1.6387541865601207
+    },
+    "6": {
+      "midpoint_from_catalog_s": 143.889793024,
+      "identical_in_narrow_slice": true,
+      "first_order_midpoint_frequency_Hz": 1439067674.9355137,
+      "midpoint_minus_released_Hz": 0.7088757008314133,
+      "row_fit_Hz_s": -0.029211362416993413,
+      "largest_residual_Hz": 1.3385244716616214
+    },
+    "10": {
+      "midpoint_from_catalog_s": 143.889793024,
+      "identical_in_narrow_slice": true,
+      "first_order_midpoint_frequency_Hz": 1439067627.2636125,
+      "midpoint_minus_released_Hz": -1.5949706882238388,
+      "row_fit_Hz_s": -0.045671732747193036,
+      "largest_residual_Hz": 1.2801463870441268
+    }
+  },
+  "raw_only_bound": {
+    "common_timestamp_shift_s": null,
+    "final_scan_1based": 5,
+    "first_duration_s": 1646.99999964796,
+    "second_duration_s": 1373.0000003473833,
+    "first_endpoint_slope_Hz_s": -0.051756115090567795,
+    "second_endpoint_slope_Hz_s": -0.03472097687092829,
+    "expected_own_direction_endpoint_slopes_Hz_s": [
+      -0.13200669037660753,
+      -0.1385676356111375
+    ],
+    "k_per_s": 7.501940812296482e-07,
+    "contrast_observed_Hz_s": -0.04320916433625455,
+    "contrast_max_abs_Hz_s": 0.01734130415609848,
+    "l1_weight_per_s": 0.0013354966609827423,
+    "required_max_error_Hz": 19.369468255443543,
+    "required_error_channels": 6.831050927109582
+  },
+  "compare_raw_drifts": {
+    "endpoint_slope_change_per_second_Hz_s2": [
+      -1.1683306239552456e-05,
+      -1.1988616406434798e-05
+    ],
+    "single_slope_max_change_if_half_channel_per_row_Hz_s": 0.014837517206102536,
+    "curvature_max_change_if_half_channel_per_row_Hz_s2": [
+      1.801762866942805e-05,
+      2.1613280702619793e-05
+    ]
+  }
+}

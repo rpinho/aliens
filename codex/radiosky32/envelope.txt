@@ -1,0 +1,7 @@
+local solutions 13 minimax [-0.34427486 -0.82158513 -0.45439265  3.14718312] horizon 11.003
+spiral 11452 visible all 11452 min altitude degrees 6.24
+continuous minimum signed discrepancy Hz [ 70.039   85.8979  98.5362 113.8215 124.7791 136.3062 146.2294 157.3516
+ 163.6198 169.8817 175.8147 184.3027 188.7752]
+finite grid minus continuous minimum Hz [0.7534 0.8702 0.9948 1.1223 1.2571 1.4009 1.5606 1.7202 1.8871 2.0622
+ 2.2445 2.4346 2.6572]
+conditional Doppler scale m/s endpoints [12.1638 32.7849]

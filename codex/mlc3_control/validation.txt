@@ -1,0 +1,2 @@
+planted, shifted, noise, shuffled, six-cycle. Primary and both [[2048, 2048], [0, 0], [13, 11], [676, 592], [48, 34]]
+all twelve independent scores, ranks and both scan orderings verified

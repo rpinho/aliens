@@ -1,0 +1,28 @@
+elapsed [6602 6937 7272 7617 7963 8310] targets ['HIP102040', 'HIP101188', 'HIP102040', 'HIP101232', 'HIP102040', 'HIP101251']
+lastpair 3 score, stronger shifts, votes, clock rank, pass 1.03247 451 4 297 False
+scan scores [ 0.0908  1.0942 -0.8111  1.1168 -1.625   2.823 ]
+mean row win fraction 0.532202 displacements winning half or more 793
+injection 0.5 power screen only 296
+injection 1 power screen only 2782
+injection 2 power screen only 3010
+lastpair 1 score, stronger shifts, votes, clock rank, pass -0.04023 1548 2 606 False
+lastpair 5 score, stronger shifts, votes, clock rank, pass -0.18038 1723 2 610 False
+linear 3 score, stronger shifts, votes, clock rank, pass 0.20222 1267 3 402 False
+quadratic 3 score, stronger shifts, votes, clock rank, pass -1.12712 2604 0 611 False
+published 3 score, stronger shifts, votes, clock rank, pass -1.84206 2917 2 635 False
+minus1 3 score, stronger shifts, votes, clock rank, pass 0.25843 1192 2 543 False
+plus1 3 score, stronger shifts, votes, clock rank, pass -0.51256 2104 1 619 False
+reverse 3 score, stronger shifts, votes, clock rank, pass 1.20765 366 5 76 False
+fixed ratio 3 score, stronger shifts, votes, clock rank, pass 1.2901 269 5 720 False
+standard local score, shifts as good, total, votes 0.96871 38 248 4
+standard full score, shifts as good, total, votes 1.03247 451 3010 4
+running301 local score, shifts as good, total, votes 0.87515 42 248 4
+running301 full score, shifts as good, total, votes 1.0366 464 3010 4
+half width 4096 1.06798 256 1776 4
+half width 2048 1.15729 112 752 4
+reference bin offset and frequency Hz -5667 1412499999.6219
+reference decoys ≥ [0 0 0 0 0 0] local offsets [0 0 0 0 0 0] wins all True
+candidate distance from nearest storage edge 206581
+candidate distance from nearest FFT edge 384249
+reference distance from nearest storage edge 212001
+reference distance from nearest FFT edge 378846

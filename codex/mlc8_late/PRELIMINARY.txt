@@ -1,0 +1,19 @@
+rates and bins 0.13453670352857902 0.1438157600435807 [-113.26196751 -130.62764345 -147.94587219 -166.02325616 -184.00574572
+ -201.84589368] [-121.49255348 -140.05594784 -158.56862255 -177.89281176 -197.11556167
+ -216.1861526 ]
+2048 each planted, scrambled, noise, random paired tracks at reduced bandwidth [[2048, 2048, 2048, 2048], [1, 15, 667, 1], [1, 17, 674, 1], [1, 24, 705, 1]]
+full-size injection 0 1 True
+full-size injection 0 1 True
+2048 exact scan permutations planted, noise, reshuffled labels, stationary, gain x100 [2048, 9, 8, 0, 2048]
+2048 exact scan permutations planted, noise, reshuffled labels, stationary, gain x100 [2048, 9, 8, 0, 2048]
+fit checked 27 101 0.14 8.33846
+fit checked 28 85 0.14 100.48177
+fit checked 29 68 0.12 19.6749
+fit checked 30 51 0.14 159.04623
+fit checked 31 35 0.14 13.24751
+fit checked 32 19 0.14 111.72937
+fit checked 33 -7 0.13 20.89084
+fit checked 35 -46 0.14 39.13416
+fit checked 37 -84 0.14 41.88112
+distinct row supports 96
+Pending [39, 40, 41, 42, 43, 44]
