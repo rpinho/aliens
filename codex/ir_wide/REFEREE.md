@@ -43,4 +43,6 @@ Files added under Amendment 3 (from Codex's bundle, or its work folder where mar
 
 `SHA256SUMS`: Codex's original lines for the added files were restored (restored 1 lines); each was checked against the file.
 
+`vega.fits` (CALSPEC alpha_lyr_stis_011, 288000 bytes, sha256 60aebf5c193223f69061cd176d6309730c3210051fffad0dd6ad44475199ceaa) is left out of this repository and the Zenodo archive from 2026-12-15: its FITS header carries its author's local file path. The same file, with that hash, downloads from https://archive.stsci.edu/hlsps/reference-atlases/cdbs/calspec/alpha_lyr_stis_011.fits.
+
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-15. Not peer reviewed.

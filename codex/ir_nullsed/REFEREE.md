@@ -233,4 +233,6 @@ Files added under Amendment 3 (from Codex's bundle, or its work folder where mar
 | `raw/ckp05_9500.fits` | 69120 | c4bb681e42ea40b69e45d7fa27a3dd7e92979efebf738c7f3f990f80a57f6464 | bundle |
 | `raw/vega.fits` | 288000 | 60aebf5c193223f69061cd176d6309730c3210051fffad0dd6ad44475199ceaa | bundle |
 
+`raw/vega.fits` (CALSPEC alpha_lyr_stis_011, 288000 bytes, sha256 60aebf5c193223f69061cd176d6309730c3210051fffad0dd6ad44475199ceaa) is left out of this repository and the Zenodo archive from 2026-12-15: its FITS header carries its author's local file path. The same file, with that hash, downloads from https://archive.stsci.edu/hlsps/reference-atlases/cdbs/calspec/alpha_lyr_stis_011.fits.
+
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-15. Not peer reviewed.
