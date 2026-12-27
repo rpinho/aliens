@@ -1,3 +1,5 @@
+![rpinho/aliens: Technosignature, Biosignature & Blind Earth-Life Audits](assets/social_preview.png)
+
 # aliens: Open-Science Alien-Life, Technosignature & Biosignature Audits
 
 This repository is the central hub indexing **45 reproducible public open-science releases** — plus a transparent summary of unreleased/unrefereed local checks — across all three research harnesses (**Antigravity/Gemini**, **Claude**, and **Codex**), covering alien-life claims, technosignature searches, Solar System and exoplanet biosignature reanalyses, and blind NASA Earth-flyby positive controls.
