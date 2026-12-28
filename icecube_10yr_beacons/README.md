@@ -1,6 +1,6 @@
 # Exploratory Search for TeV Neutrino Beacons Toward Nearby Stars (< 50 pc) and the Earth Transit Zone (IceCube 10-Year Public Track Data)
 
-<!-- ZENODO_BADGE_PLACEHOLDER -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25705929.svg)](https://doi.org/10.5281/zenodo.25705929) (Concept DOI: [10.5281/zenodo.25705928](https://doi.org/10.5281/zenodo.25705928))
 
 **Author:** Ricardo Pinho (ORCID: [0009-0006-2744-2599](https://orcid.org/0009-0006-2744-2599))  
 **License:** CC-BY-4.0 / MIT  
