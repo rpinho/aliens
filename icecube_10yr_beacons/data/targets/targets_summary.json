@@ -1,0 +1,612 @@
+{
+ "run_utc": "2026-12-13T18:03:15Z",
+ "downloads": [
+  {
+   "table": "J/A+A/649/A6/table1c",
+   "urls": [
+    "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F649%2FA6%2Ftable1c&-out=GaiaEDR3%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CGmag%2CBPmag%2CRPmag%2CRUWE%2CIPDfmp%2CGCNSprob%2CWDprob%2CDist1%2CDist16%2CDist50%2CDist84&-out.max=unlimited&recno=1..20000",
+    "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F649%2FA6%2Ftable1c&-out=GaiaEDR3%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CGmag%2CBPmag%2CRPmag%2CRUWE%2CIPDfmp%2CGCNSprob%2CWDprob%2CDist1%2CDist16%2CDist50%2CDist84&-out.max=unlimited&recno=20001..40000",
+    "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F649%2FA6%2Ftable1c&-out=GaiaEDR3%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CGmag%2CBPmag%2CRPmag%2CRUWE%2CIPDfmp%2CGCNSprob%2CWDprob%2CDist1%2CDist16%2CDist50%2CDist84&-out.max=unlimited&recno=40001..60000",
+    "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F649%2FA6%2Ftable1c&-out=GaiaEDR3%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CGmag%2CBPmag%2CRPmag%2CRUWE%2CIPDfmp%2CGCNSprob%2CWDprob%2CDist1%2CDist16%2CDist50%2CDist84&-out.max=unlimited&recno=60001..80000",
+    "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F649%2FA6%2Ftable1c&-out=GaiaEDR3%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CGmag%2CBPmag%2CRPmag%2CRUWE%2CIPDfmp%2CGCNSprob%2CWDprob%2CDist1%2CDist16%2CDist50%2CDist84&-out.max=unlimited&recno=80001..100000",
+    "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F649%2FA6%2Ftable1c&-out=GaiaEDR3%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CGmag%2CBPmag%2CRPmag%2CRUWE%2CIPDfmp%2CGCNSprob%2CWDprob%2CDist1%2CDist16%2CDist50%2CDist84&-out.max=unlimited&recno=100001..120000",
+    "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F649%2FA6%2Ftable1c&-out=GaiaEDR3%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CGmag%2CBPmag%2CRPmag%2CRUWE%2CIPDfmp%2CGCNSprob%2CWDprob%2CDist1%2CDist16%2CDist50%2CDist84&-out.max=unlimited&recno=120001..140000",
+    "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F649%2FA6%2Ftable1c&-out=GaiaEDR3%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CGmag%2CBPmag%2CRPmag%2CRUWE%2CIPDfmp%2CGCNSprob%2CWDprob%2CDist1%2CDist16%2CDist50%2CDist84&-out.max=unlimited&recno=140001..160000",
+    "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F649%2FA6%2Ftable1c&-out=GaiaEDR3%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CGmag%2CBPmag%2CRPmag%2CRUWE%2CIPDfmp%2CGCNSprob%2CWDprob%2CDist1%2CDist16%2CDist50%2CDist84&-out.max=unlimited&recno=160001..180000",
+    "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F649%2FA6%2Ftable1c&-out=GaiaEDR3%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CGmag%2CBPmag%2CRPmag%2CRUWE%2CIPDfmp%2CGCNSprob%2CWDprob%2CDist1%2CDist16%2CDist50%2CDist84&-out.max=unlimited&recno=180001..200000",
+    "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F649%2FA6%2Ftable1c&-out=GaiaEDR3%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CGmag%2CBPmag%2CRPmag%2CRUWE%2CIPDfmp%2CGCNSprob%2CWDprob%2CDist1%2CDist16%2CDist50%2CDist84&-out.max=unlimited&recno=200001..220000",
+    "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F649%2FA6%2Ftable1c&-out=GaiaEDR3%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CGmag%2CBPmag%2CRPmag%2CRUWE%2CIPDfmp%2CGCNSprob%2CWDprob%2CDist1%2CDist16%2CDist50%2CDist84&-out.max=unlimited&recno=220001..240000",
+    "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F649%2FA6%2Ftable1c&-out=GaiaEDR3%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CGmag%2CBPmag%2CRPmag%2CRUWE%2CIPDfmp%2CGCNSprob%2CWDprob%2CDist1%2CDist16%2CDist50%2CDist84&-out.max=unlimited&recno=240001..260000",
+    "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F649%2FA6%2Ftable1c&-out=GaiaEDR3%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CGmag%2CBPmag%2CRPmag%2CRUWE%2CIPDfmp%2CGCNSprob%2CWDprob%2CDist1%2CDist16%2CDist50%2CDist84&-out.max=unlimited&recno=260001..280000",
+    "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F649%2FA6%2Ftable1c&-out=GaiaEDR3%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CGmag%2CBPmag%2CRPmag%2CRUWE%2CIPDfmp%2CGCNSprob%2CWDprob%2CDist1%2CDist16%2CDist50%2CDist84&-out.max=unlimited&recno=280001..300000",
+    "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F649%2FA6%2Ftable1c&-out=GaiaEDR3%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CGmag%2CBPmag%2CRPmag%2CRUWE%2CIPDfmp%2CGCNSprob%2CWDprob%2CDist1%2CDist16%2CDist50%2CDist84&-out.max=unlimited&recno=300001..320000",
+    "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F649%2FA6%2Ftable1c&-out=GaiaEDR3%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CGmag%2CBPmag%2CRPmag%2CRUWE%2CIPDfmp%2CGCNSprob%2CWDprob%2CDist1%2CDist16%2CDist50%2CDist84&-out.max=unlimited&recno=320001..340000"
+   ],
+   "file": "data/targets/raw/gcns_table1c.tsv",
+   "utc": "2026-12-13T17:31:42Z",
+   "bytes": 55001274,
+   "sha256": "4fce3cbb63b0d7279d68403047f8c84dd218076d10e26f88b2fdf0b3a79df3d2",
+   "cached": true
+  },
+  {
+   "table": "J/other/Nat/594.505/table1",
+   "urls": [
+    "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2Fother%2FNat%2F594.505%2Ftable1&-out=GaiaEDR3%2CRA_ICRS%2CDE_ICRS%2CPlx%2Ce_Plx%2CDist%2CGmag%2CRUWE%2CStart264%2Ce_Start264%2CEnd264%2Ce_End264%2CTotal264%2CWhen264%2CBoth-ETZ%3F%2CStart162%2CEnd162%2CTotal162%2CWhen132%2CTeff%2CSpType&-out.max=unlimited"
+   ],
+   "file": "data/targets/raw/kf2021_table1.tsv",
+   "utc": "2026-12-13T17:44:11Z",
+   "bytes": 369609,
+   "sha256": "ce418a49d50c840fcdfa2326be2bbee58e8a8fc6b7be5676cd5954462cace01e",
+   "cached": true
+  },
+  {
+   "table": "J/other/Nat/594.505/table2",
+   "urls": [
+    "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2Fother%2FNat%2F594.505%2Ftable2&-out=Name%2CGaiaEDR3%2CRA_ICRS%2CDE_ICRS%2CPlx%2CDist%2CStart264%2CEnd264%2CTotal264%2CStart162%2CEnd162%2CTotal162&-out.max=unlimited"
+   ],
+   "file": "data/targets/raw/kf2021_table2.tsv",
+   "utc": "2026-12-13T17:44:17Z",
+   "bytes": 3975,
+   "sha256": "aeed63462aba9244200bbd5e6a9809e4c874c4e2457e3f894dfc99b98cab3f30",
+   "cached": true
+  },
+  {
+   "table": "J/MNRAS/499/L111/table1",
+   "urls": [
+    "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F499%2FL111%2Ftable1&-out=TIC%2CGaiaDR2%2CRAJ2000%2CDEJ2000%2CDist%2Ce_Dist%2CELON%2CELAT%2CTeff%2CTmag%2CVmag%2Cplx%2C2MASS&-out.max=unlimited"
+   ],
+   "file": "data/targets/raw/kp2020_table1.tsv",
+   "utc": "2026-12-13T17:44:18Z",
+   "bytes": 161450,
+   "sha256": "b973b88c5bf8eb70488c7ccac4f6ec0e3cd7f6b8c04143d277630681f656fd62",
+   "cached": true
+  },
+  {
+   "table": "Heller & Pudritz 2016 Table 1 (PDF)",
+   "urls": [
+    "https://export.arxiv.org/e-print/1603.00776"
+   ],
+   "file": "data/targets/raw/heller_pudritz2016_arXiv1603.00776.pdf",
+   "bytes": 2345477,
+   "sha256": "79f626899a759ea9af405de9d052ea2d7901c0601b99f384fb97049ea6f3f838",
+   "utc": "2026-12-13T17:44:56Z",
+   "cached": true
+  }
+ ],
+ "outputs": {
+  "gcns_50pc.csv": {
+   "source": "GCNS table1c (J/A+A/649/A6/table1c)",
+   "cuts": "GCNSprob >= 0.38 AND Dist50*1000 <= 50 pc (Dist50 = median of distance posterior, kpc)",
+   "epoch": "ra/dec ICRS at epoch J2016.0 as given (Gaia EDR3)",
+   "rows": 40199,
+   "sha256": "b20329a04932e89a5015236a4775e00d67248a77d457947ac422cbd29e142925",
+   "dec": {
+    "n": 40199,
+    "frac_north_dec_ge_0": 0.5055,
+    "frac_south_dec_lt_0": 0.4945,
+    "frac_dec_gt_minus5": 0.5471,
+    "hist_10deg_bins_from_-90": [
+     282,
+     843,
+     1494,
+     2074,
+     2505,
+     2875,
+     3090,
+     3334,
+     3380,
+     3438,
+     3674,
+     3217,
+     2872,
+     2525,
+     1926,
+     1469,
+     901,
+     300
+    ]
+   },
+   "n_pairs_within_1arcmin": 3635,
+   "n_targets_with_partner_1arcmin": 6999
+  },
+  "gcns_50pc_dedup0.1deg.csv": {
+   "derived_from": "gcns_50pc.csv",
+   "rows": 35594,
+   "sha256": "7569924537390e90ab0b689954ac64b91c062163fd7591a7ae062307dea9f408",
+   "dec": {
+    "n": 35594,
+    "frac_north_dec_ge_0": 0.5057,
+    "frac_south_dec_lt_0": 0.4943,
+    "frac_dec_gt_minus5": 0.5474,
+    "hist_10deg_bins_from_-90": [
+     253,
+     753,
+     1332,
+     1811,
+     2197,
+     2544,
+     2722,
+     2973,
+     3008,
+     3065,
+     3260,
+     2863,
+     2539,
+     2215,
+     1689,
+     1300,
+     800,
+     270
+    ]
+   },
+   "merge": "friends-of-friends, linking 0.1 deg; representative = brightest member (min G; ties and no-G lists by distance); members = ';'-joined ids",
+   "n_groups_multi": 4271
+  },
+  "etz_geometric_gcns100pc.csv": {
+   "source": "GCNS table1c",
+   "cuts": "GCNSprob >= 0.38 AND Dist50 <= 100 pc AND |ecliptic latitude| <= 0.26645 deg (= R_sun/1 AU = 4.650467e-03 rad; J2000 mean ecliptic, positions at J2016.0)",
+   "epoch": "J2016.0",
+   "rows": 1415,
+   "sha256": "bf65723805e0c40637a6e148ad517ad77218c158c1273c19d1969b6c0d2bb4d8",
+   "dec": {
+    "n": 1415,
+    "frac_north_dec_ge_0": 0.4968,
+    "frac_south_dec_lt_0": 0.5032,
+    "frac_dec_gt_minus5": 0.5625,
+    "hist_10deg_bins_from_-90": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     252,
+     279,
+     181,
+     169,
+     260,
+     274,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "n_pairs_within_1arcmin": 94,
+   "n_targets_with_partner_1arcmin": 182
+  },
+  "etz_geometric_gcns100pc_dedup0.1deg.csv": {
+   "derived_from": "etz_geometric_gcns100pc.csv",
+   "rows": 1191,
+   "sha256": "801c55c05e099eb8c0b4c5423705e23f2249b8db110d16bbd7cec812c36a2006",
+   "dec": {
+    "n": 1191,
+    "frac_north_dec_ge_0": 0.5055,
+    "frac_south_dec_lt_0": 0.4945,
+    "frac_dec_gt_minus5": 0.5684,
+    "hist_10deg_bins_from_-90": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     218,
+     224,
+     147,
+     149,
+     216,
+     237,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "merge": "friends-of-friends, linking 0.1 deg; representative = brightest member (min G; ties and no-G lists by distance); members = ';'-joined ids",
+   "n_groups_multi": 187
+  },
+  "etz_kf2021.csv": {
+   "source": "Kaltenegger & Faherty 2021, Nature 594, 505; VizieR J/other/Nat/594.505/table1",
+   "cuts": "none (all rows); in_etz_now = Start264<=0<=End264 (years from 2016); in_etz_now_or_past = Start264<=0",
+   "epoch": "J2016.0 (Gaia EDR3); distance = 1/parallax as given",
+   "rows": 2034,
+   "sha256": "39081a89d57714778e04561fc5d39888cd5a00210058344dd158b485663aff98",
+   "dec": {
+    "n": 2034,
+    "frac_north_dec_ge_0": 0.4877,
+    "frac_south_dec_lt_0": 0.5123,
+    "frac_dec_gt_minus5": 0.5516,
+    "hist_10deg_bins_from_-90": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     377,
+     395,
+     270,
+     228,
+     384,
+     380,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "n_pairs_within_1arcmin": 143,
+   "n_targets_with_partner_1arcmin": 274
+  },
+  "etz_kf2021_dedup0.1deg.csv": {
+   "derived_from": "etz_kf2021.csv",
+   "rows": 1717,
+   "sha256": "540ff0e6b30269fde663239675d66ccd84ad5bd87668e70b961ace2f816bc55c",
+   "dec": {
+    "n": 1717,
+    "frac_north_dec_ge_0": 0.495,
+    "frac_south_dec_lt_0": 0.505,
+    "frac_dec_gt_minus5": 0.5556,
+    "hist_10deg_bins_from_-90": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     324,
+     325,
+     218,
+     204,
+     321,
+     325,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "merge": "friends-of-friends, linking 0.1 deg; representative = brightest member (min G; ties and no-G lists by distance); members = ';'-joined ids",
+   "n_groups_multi": 268
+  },
+  "etz_kf2021_now.csv": {
+   "source": "subset of etz_kf2021.csv",
+   "cuts": "in_etz_now",
+   "epoch": "J2016.0",
+   "rows": 1402,
+   "sha256": "8d5714b334864cd46d7ccfbe472143f85b5930b65e2419b46942267f7744e33f",
+   "dec": {
+    "n": 1402,
+    "frac_north_dec_ge_0": 0.4957,
+    "frac_south_dec_lt_0": 0.5043,
+    "frac_dec_gt_minus5": 0.5621,
+    "hist_10deg_bins_from_-90": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     253,
+     274,
+     180,
+     165,
+     259,
+     271,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "n_pairs_within_1arcmin": 94,
+   "n_targets_with_partner_1arcmin": 182
+  },
+  "etz_kf2021_now_dedup0.1deg.csv": {
+   "derived_from": "etz_kf2021_now.csv",
+   "rows": 1177,
+   "sha256": "1cbf7c7819fd5414ad93fec88559aeb669fcd568fff11187605501af55025105",
+   "dec": {
+    "n": 1177,
+    "frac_north_dec_ge_0": 0.5055,
+    "frac_south_dec_lt_0": 0.4945,
+    "frac_dec_gt_minus5": 0.5684,
+    "hist_10deg_bins_from_-90": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     219,
+     218,
+     145,
+     145,
+     215,
+     235,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "merge": "friends-of-friends, linking 0.1 deg; representative = brightest member (min G; ties and no-G lists by distance); members = ';'-joined ids",
+   "n_groups_multi": 189
+  },
+  "etz_kf2021_exoplanet_hosts.csv": {
+   "source": "VizieR J/other/Nat/594.505/table2 (exoplanet hosts)",
+   "epoch": "J2016.0",
+   "note": "VizieR column labels in table2 are shifted vs content for some photometry columns; only id/position/distance/ETZ timing used",
+   "rows": 7,
+   "sha256": "06401c5e2fa2076a5ab5fdfea843bce7c91ff82df7dc61e7681cdcd663ed4a41",
+   "dec": {
+    "n": 7,
+    "frac_north_dec_ge_0": 0.5714,
+    "frac_south_dec_lt_0": 0.4286,
+    "frac_dec_gt_minus5": 0.5714,
+    "hist_10deg_bins_from_-90": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "etz_kp2020.csv": {
+   "source": "Kaltenegger & Pepper 2020, MNRAS 499, L111; VizieR J/MNRAS/499/L111/table1 (restricted ETZ stars from TESS CTL, <=100 pc)",
+   "epoch": "TIC RA/Dec (J2000 equinox, epoch 2000); source_id = Gaia DR2 id (prefixed)",
+   "note": "gmag not in table (Tmag/Vmag given); de-dup representative chosen by distance",
+   "rows": 1004,
+   "sha256": "71dd73bb90945e42861afe6162ac40c18d45f7688fbe206540d2716471acd71e",
+   "dec": {
+    "n": 1004,
+    "frac_north_dec_ge_0": 0.4711,
+    "frac_south_dec_lt_0": 0.5289,
+    "frac_dec_gt_minus5": 0.5388,
+    "hist_10deg_bins_from_-90": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     182,
+     212,
+     137,
+     94,
+     170,
+     209,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "n_pairs_within_1arcmin": 35,
+   "n_targets_with_partner_1arcmin": 70
+  },
+  "etz_kp2020_dedup0.1deg.csv": {
+   "derived_from": "etz_kp2020.csv",
+   "rows": 889,
+   "sha256": "ab819b06790382563a758fe0ca33fcb92e5f2eace5607cc6d2d1f05b92cf6a11",
+   "dec": {
+    "n": 889,
+    "frac_north_dec_ge_0": 0.4769,
+    "frac_south_dec_lt_0": 0.5231,
+    "frac_dec_gt_minus5": 0.5433,
+    "hist_10deg_bins_from_-90": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     168,
+     179,
+     118,
+     82,
+     156,
+     186,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "merge": "friends-of-friends, linking 0.1 deg; representative = brightest member (min G; ties and no-G lists by distance); members = ';'-joined ids",
+   "n_groups_multi": 99
+  },
+  "etz_hp2016.csv": {
+   "source": "Heller & Pudritz 2016, Astrobiology 16, 259, Table 1, parsed from arXiv:1603.00776 PDF text (no machine-readable table exists)",
+   "epoch": "Hipparcos positions as printed in the paper (ICRS; Hipparcos epoch J1991.25 assumed, not stated per row); distance = 1000/plx",
+   "note": "82 K/G dwarfs in the restricted ETZ within 1 kpc; source_id = star name",
+   "rows": 82,
+   "sha256": "f7c01ab3fd8c920a3923e17e96cbc44ae1069dc8ce6f2349de275978053956ca",
+   "dec": {
+    "n": 82,
+    "frac_north_dec_ge_0": 0.561,
+    "frac_south_dec_lt_0": 0.439,
+    "frac_dec_gt_minus5": 0.6585,
+    "hist_10deg_bins_from_-90": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     11,
+     19,
+     11,
+     20,
+     15,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "n_pairs_within_1arcmin": 0,
+   "n_targets_with_partner_1arcmin": 0
+  },
+  "etz_hp2016_dedup0.1deg.csv": {
+   "derived_from": "etz_hp2016.csv",
+   "rows": 81,
+   "sha256": "431c9a84e8bac0e58849e3e9c6f87c813e157cd75d602592661d5cae723bfe42",
+   "dec": {
+    "n": 81,
+    "frac_north_dec_ge_0": 0.5679,
+    "frac_south_dec_lt_0": 0.4321,
+    "frac_dec_gt_minus5": 0.6543,
+    "hist_10deg_bins_from_-90": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     6,
+     11,
+     18,
+     11,
+     20,
+     15,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "merge": "friends-of-friends, linking 0.1 deg; representative = brightest member (min G; ties and no-G lists by distance); members = ';'-joined ids",
+   "n_groups_multi": 1
+  },
+  "control_gcns_50_100pc_nonetz.csv": {
+   "source": "GCNS table1c",
+   "cuts": "GCNSprob >= 0.38 AND 50 < Dist50(pc) <= 100 AND |ecl lat| > 0.26645 deg AND not in KF2021 table1 (any epoch)",
+   "epoch": "J2016.0",
+   "rows": 258739,
+   "sha256": "08aa3bfb540f004b273a6b867a2abe5a759b9beeabfcd53e09095cf7ccd3548c",
+   "dec": {
+    "n": 258739,
+    "frac_north_dec_ge_0": 0.4949,
+    "frac_south_dec_lt_0": 0.5051,
+    "frac_dec_gt_minus5": 0.5369,
+    "hist_10deg_bins_from_-90": [
+     2101,
+     6139,
+     9915,
+     13149,
+     16357,
+     19070,
+     20412,
+     21723,
+     21815,
+     21802,
+     21350,
+     19937,
+     18557,
+     15984,
+     13178,
+     9409,
+     5802,
+     2039
+    ]
+   },
+   "n_pairs_within_1arcmin": 20613,
+   "n_targets_with_partner_1arcmin": 39477
+  },
+  "control_gcns_50_100pc_nonetz_dedup0.1deg.csv": {
+   "derived_from": "control_gcns_50_100pc_nonetz.csv",
+   "rows": 216058,
+   "sha256": "56bc7f6326693084b2f6789a9ae0fc18d0129ffe35d819d511a84103afab78d9",
+   "dec": {
+    "n": 216058,
+    "frac_north_dec_ge_0": 0.495,
+    "frac_south_dec_lt_0": 0.505,
+    "frac_dec_gt_minus5": 0.5372,
+    "hist_10deg_bins_from_-90": [
+     1721,
+     5097,
+     8227,
+     11034,
+     13627,
+     15838,
+     17071,
+     18183,
+     18322,
+     18303,
+     17906,
+     16646,
+     15459,
+     13336,
+     10931,
+     7892,
+     4781,
+     1684
+    ]
+   },
+   "merge": "friends-of-friends, linking 0.1 deg; representative = brightest member (min G; ties and no-G lists by distance); members = ';'-joined ids",
+   "n_groups_multi": 35902
+  }
+ },
+ "notes": [],
+ "kf2021_table1_rows_raw": 2034,
+ "kf2021_in_etz_now": 1402,
+ "kf2021_in_etz_now_or_past": 1715,
+ "kf2021_when_counts": {
+  "Both": 1402,
+  "Future": 319,
+  "Past": 313
+ },
+ "hp2016_rows_parsed": 82,
+ "hp2016_max_abs_lat_diff_deg": 1.1688295380916924e-05,
+ "hp2016_within_100pc": 21,
+ "gcns_rows_raw": 331312,
+ "gcns_rows_missing_dist50": 0,
+ "gcns_rows_gcnsprob_lt_0.38_in_table1c": 0,
+ "gcns_rows_after_prob_cut": 331312,
+ "gcns_alt_count_plx_ge_20mas": 40234,
+ "overlap_kf2021_now_vs_geometric_ids": 1394,
+ "etz_half_width": {
+  "formula": "R_sun / 1 AU (radians)",
+  "R_sun_m": 695700000.0,
+  "AU_m": 149597870700.0,
+  "rad": 0.004650467260962157,
+  "deg": 0.26645214681689566
+ }
+}

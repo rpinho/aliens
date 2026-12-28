@@ -1,0 +1,70 @@
+# Clean-room referee report: Round 4 (Revision 4)
+
+**All Round 3 blockers are resolved, and the null result stands.** What remains is wording and disclosure in `REPORT.md`; none of it changes a conclusion.
+
+I ran everything in a copy outside the lane. Checksums (excluding `data/raw`), sizes and modification times show the lane is unchanged.
+
+| # | Round 3 blocker | Status |
+|---|---|---|
+| 1 | Smearing-band lookup | **Fixed** |
+| 2 | Upper-limit coverage and interpolator | **Fixed** |
+| 3 | Reproducibility and transcription | **Fixed** |
+| 4 | Gates, disclosure and tests | **Fixed**, with small disclosure gaps |
+
+## 1. Band lookup
+- **Mismatches:** 0 of 35,594 S50 rows and 0 of 1,717 ETZ rows. The old lookup gives 100 and 6, matching Round 3.
+- **`Gaia EDR3 3759118521793220864`:** TS is 1.8464 in Python and 1.8449 in compiled C and the CSV.
+
+## 2. Upper limits
+Fresh seeds, with the limit evaluated directly on every trial's TS:
+
+| Star | μ | Python | Compiled C |
+|---|---:|---:|---:|
+| `3603247011795346560` (−18.20°) | 10 | 4,514/5,000 = **90.3% ± 0.4%** | 4,550/5,000 = **91.0% ± 0.4%** |
+| `3294429586086462848` (+10.15°) | 14 | 4,617/5,000 = **92.3% ± 0.4%** | 4,627/5,000 = **92.5% ± 0.4%** |
+
+- **Search for a new counterexample:** I scanned 38 other declinations over a range of μ. The lowest coverage was 90.2%.
+- **Weakest spot:** higher-statistics follow-ups dipped to 89.6–89.9% ± 0.5% near −19° and −13°. A separate 12,000-trial test at `Gaia EDR3 6858354072045652352` (−19.00°, μ = 13.5) gave 89.8% ± 0.3%. That is consistent with 90% (one-sided p ≈ 0.19), so it is not a counterexample.
+- **Band edges:** +10.0° uses the northern band and −10.0° the middle band, matching `IRF.band_of`.
+- **No silent cap:** no limit sits at 250, and the largest is 35.6. Very large TS now raises an error.
+
+## 3. Reproducibility
+
+| Item | Uncached result |
+|---|---|
+| Per-star S50 and ETZ | Every field and both CSVs identical |
+| All six ETZ-size suites, `RAND_ETZ` and `C50_100_ETZ` | Every field identical |
+| `RAND_S50`, `C50_100_S50`, `S50_noGP` | Real T1, all T2 fields and global p identical; T1 scrambles not rerun |
+| Five new calibration nodes | Identical |
+| Archived coverage cases | First 3 of 13 identical; the other 10 not rerun |
+
+- **Joint result:** from the archived matrix I recompute p = **0.47695** (ETZ 0.30347, S50 0.60594).
+- **T1 rows:** all 13 nonzero S50 skies and 60 sampled nonzero ETZ skies replay correctly. So do 60 zero skies from each set.
+- **Transcription:** I found no errors in the Section 3.4, 4, 5 and 6 values I checked. The archived JSON files agree with each other.
+
+## 4. Gates, disclosure and tests
+- **Gates:** `check_gates()` reports all 15 failures. Starting from an all-pass summary, breaking any one of the 20 verdicts it reads blocks execution.
+- **Bias figures:** the stacked C2 biases for both pipelines and the `SP` failures match the archives.
+- **Global p shift:** the +4, +7 and −1 sky breakdown is arithmetically consistent.
+- **Luminosity:** Section 7 no longer treats the median limit as a population bound.
+- **Tests:** `test_ul_strict_gt.py`, `test_pipeline.py` (21/21) and both self-tests pass.
+
+## Corrections to make before release (not blocking)
+1. **C-versus-Python accuracy is overstated.** Section 2.3 says |ΔTS| < 5×10⁻³ at interior positions.
+   - Among 736 S50 stars with TS > 0, 29% exceed that, and the largest difference is 0.24 (at −5.66°).
+   - The main cause is the declination grid, not float32 rounding as the report says.
+   - Limits move by at most 3%, and the top five stars are unchanged.
+2. **Coverage wording is too strong.** Section 7 says each per-star limit is "validated for ≥ 90%" coverage, but only 13 cases were tested. "Consistent with nominal 90% at the tested positions" would be accurate.
+3. **Older results are not flagged.** The stacked limits (Section 5.2) and the A5 check predate the lookup fix. In paired injections, old and new lookups gave identical pass counts for all four stacks. I did not rerun A5.
+4. **Free-γ C2 failures are missing.** `EFREE` passes only 2/21 (`smear`) and 10/21 (`data_angerr`). The gate counts both, but the report never mentions them, although the positive controls use free γ.
+5. **`STATUS.md` is out of date.** It still says no star has been compared with any event.
+
+## Not independently rerun
+- The 12 T2 rows and the full T1 rows of the 20 × 10,000 matrix
+- SkyLLH fits, positive controls, and the `SP` and A5 scrambles
+- The fresh-clone test, which the report says is still outstanding
+
+
+VERDICT: ACCEPT
+
+**Remaining blockers:** none. The five corrections above are text edits that should go in before public release. The null result, the joint p = 0.4770 and the published limits stand.

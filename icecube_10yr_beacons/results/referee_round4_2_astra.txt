@@ -1,0 +1,42 @@
+# Independent Referee Report — Round 4.2
+
+**Scope:** The two remaining minor items specified in the request. Verification was strictly read-only. The referenced `referee_round4_1_astra.txt` was absent from the project, so the supplied criteria governed this review.
+
+## 1. Coverage benchmark wording — PASS
+
+Confirmed consistent scope in `REPORT.md` (Executive Summary and Sections 3.2, 5.1, 7), `STATUS.md`, and the R4 interpolator docstring (lines 114–116).
+
+Independent enumeration of the archived coverage experiments confirmed:
+
+| Metric | Verified |
+|---|---:|
+| Total experiments | 13 |
+| Distinct (dec, μ) combinations | 11 |
+| Distinct sky positions | 10 |
+| Python experiments | 11 |
+| Additional compiled C experiments | 2 |
+
+The Executive Summary correctly states **“first-order two-endpoint MC uncertainty propagation.”**
+
+## 2. Reproducible archive synchronization — PASS
+
+Executed the extracted `sync_consolidated_unblind_json` function entirely in memory, including reconstruction of superseded inputs and adversarial tests with reordered records and deliberately stale values.
+
+| Verification | Result |
+|---|---|
+| All three `legacy_r1_*_superseded` blocks preserved | PASS |
+| Final R4 `primary` installed | PASS |
+| R3 `stacked_upper_limits` installed | PASS |
+| R2 `A5_sun_moon_etz` installed | PASS |
+| A2 synchronization by `source_id` | PASS — 10/10 records, 20/20 values |
+| Repeated synchronization idempotent | PASS |
+| No R3 artifact overwrite paths | PASS |
+| Archived `unblind_results.json` matches synchronization output | PASS — byte-identical, 67,458 bytes |
+
+Reconstruction from superseded inputs also reproduced the archived JSON exactly at the object level.
+
+No project files were created, modified, or deleted.
+
+VERDICT: ACCEPT
+
+Both remaining minor items are resolved. No further revisions are required within the Round 4.2 review scope.

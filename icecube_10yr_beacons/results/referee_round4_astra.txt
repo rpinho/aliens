@@ -1,0 +1,465 @@
+# Clean-room scientific referee report — Round 4
+
+**Recommendation: Targeted revision.**
+
+Revision 4 resolves the principal computational defects identified by both Round 3 referees. The exploratory null result is reproducible, and the previously demonstrated upper-limit undercoverage is repaired at both specified Gaia positions.
+
+However, I independently identified a remaining numerical-validation defect, an overstatement of coverage validation, and inconsistencies in the consolidated numerical archives.
+
+I conducted this audit read-only. All regenerated quantities were evaluated in memory. No lane files were modified, created or deleted.
+
+## 1. Round 3 blocker disposition
+
+| Blocker | Round 4 finding | Status |
+|---|---|---|
+| Compiled smearing-band lookup | Zero mismatches across 37,311 positions | **Resolved** |
+| Compiled likelihood agreement | New within-band discrepancy of 0.303 TS | **Partial** |
+| Two Neyman coverage counterexamples | Fresh independent Python and C trials support nominal coverage | **Resolved at tested positions** |
+| Wilson correction, band endpoints and upper bracket | Implemented correctly | **Resolved** |
+| C4, C5 and A6 reproducibility | All ten uncached suites reproduced | **Resolved** |
+| Per-star numerical archives | Both complete catalogs reproduced exactly | **Resolved** |
+| Joint T1 calibration | All 80,000 ranks reproduced exactly | **Resolved** |
+| C1/C2 gates and bias disclosure | All 20 verdicts individually tested | **Resolved** |
+| A3 global-probability attribution | Historical decomposition recovered | **Resolved** |
+| Luminosity interpretation | Population-median correction implemented, individual coverage overstated | **Partial** |
+| Consolidated archive consistency | Legacy primary and cross-check fields remain | **Partial** |
+| Regression tests | All requested tests pass | **Pass with gaps** |
+
+## 2. Compiled likelihood and smearing-band lookup
+
+### 2.1 Response-band assignment — PASS
+
+I independently compared `IRF.band_of` evaluated at each actual source declination against the response band of the selected compiled energy-table node.
+
+| Catalog | Positions | Previous lookup mismatches | Revision 4 mismatches |
+|---|---:|---:|---:|
+| S50 | 35,594 | 100 | **0** |
+| ETZ | 1,717 | 6 | **0** |
+
+I reconstructed the previous uniform sine-declination lookup in memory and recovered both Round 3 mismatch counts.
+
+The new partitioned lookup in `scripts/fast_psllh.py:130` fixes this defect.
+
+For Gaia EDR3 `3759118521793220864`, at declination −9.9241175°:
+
+| Implementation | TS |
+|---|---:|
+| Python `psllh.py` | 1.84642618 |
+| Revision 4 compiled C | 1.84487634 |
+| Absolute difference | **0.00154984** |
+
+This agrees with Revision 4's stated tolerance of 0.0016.
+
+### 2.2 Remaining within-band numerical discrepancy — BLOCKING
+
+`REPORT.md:66` claims maximum interior disagreement below 0.005 TS.
+
+The self-test establishes that tolerance on just 20 random interior positions. I independently tested all 657 S50 positions having positive compiled TS and declinations between −8° and 0°.
+
+| Absolute Python/C discrepancy | Positions exceeding threshold |
+|---|---:|
+| 0.005 | 371 |
+| 0.030 | 144 |
+| 0.100 | 41 |
+
+Selected examples:
+
+| Gaia EDR3 ID | Dec (°) | Compiled TS | Python TS | Absolute difference |
+|---|---:|---:|---:|---:|
+| `3640722937915211776` | −6.309139 | 3.978225 | 4.280873 | **0.302648** |
+| `2440787072018743936` | −5.668012 | 2.731475 | 2.433296 | **0.298179** |
+| `2490502280542585216` | −6.891379 | 3.579150 | 3.845509 | **0.266360** |
+| `2623780059244153984` | −5.733036 | 6.420002 | 6.667136 | **0.247133** |
+| `3593710810008880768` | −5.660622 | 7.730865 | 7.490032 | **0.240833** |
+
+The leading S50 candidate also exhibits a measurable discrepancy, with compiled TS 13.330485 and Python TS 13.298657.
+
+**I isolated the principal cause.** For `3640722937915211776`, the compiled lookup assigns the energy table at −6.552390°. Substituting the source-specific energy table in memory changes compiled TS from 3.978225 to 4.302301, substantially reducing the discrepancy.
+
+The attribution of the self-test boundary discrepancy to float32 dot products is also inaccurate. At its −10.05° test position:
+
+| Calculation | Absolute TS difference from Python |
+|---|---:|
+| Production compiled table | 0.020554 |
+| Source-specific energy table in compiled C | 0.000250 |
+
+The dominant discrepancy comes from energy-table discretization.
+
+**Required correction:** Quantify the within-band approximation, correct Section 2.3, and add regression coverage for steep response gradients. Either improve the energy lookup or establish that the remaining approximation has acceptable consequences for the reported likelihood statistics and interval calibration.
+
+This finding does not overturn the exploratory null result.
+
+## 3. Poisson-rate upper limits and Neyman coverage
+
+### 3.1 Calibration implementation — PASS
+
+I inspected `load_band_aware_poisson_ul_r4()` and independently reconstructed the calibration from the numerical archives.
+
+| Calibration component | Nodes | Trials per injection count |
+|---|---:|---:|
+| Original C2 | 21 | 100 |
+| Round 3 additions | 6 | 200 |
+| Round 4 additions | 5 | 300 |
+| **Total** | **32** | |
+
+I regenerated all five Round 4 calibration nodes from their prescribed seeds. **All 16,500 simulated TS values matched exactly.**
+
+The implemented Wilson lower endpoint agrees with the independent expression
+
+\[
+p_L=\frac{k+\tfrac12-\sqrt{\tfrac14+k(n-k)/n}}{n+1}.
+\]
+
+Strict thresholding, Poisson convolution and interpolation within response bands are implemented as described.
+
+### 3.2 Exact band endpoints and upper bracket — PASS
+
+| Declination | IRF band | Compiled band | Zero-TS \(\mu_{90}\) |
+|---|---:|---:|---:|
+| −10.000001° | 0 | 0 | 5.683331 |
+| −10.000000° | 1 | 1 | 6.869100 |
+| −9.999999° | 1 | 1 | 6.869100 |
+| +9.999999° | 1 | 1 | 9.454438 |
+| +10.000000° | 2 | 2 | 11.074106 |
+| +10.000001° | 2 | 2 | 11.074106 |
+
+Exactly +10° now belongs to the northern band, consistently with `IRF.band_of`.
+
+I also exercised an unreachable crossing using an extreme observed TS. The implementation expanded the upper bracket and raised an explicit `RuntimeError` at 16,000 events. The silent 250-event cap is gone.
+
+### 3.3 Fresh independent coverage experiments — PASS
+
+I used fresh RNG seeds, Poisson signal multiplicities, the project's smearing injection model, independent RA-scrambled backgrounds and the production Revision 4 upper-limit function.
+
+For every trial I evaluated
+
+\[
+\mathbf{1}\{\mu_{90}(TS_{\rm trial},\delta)\geq\mu_{\rm true}\}.
+\]
+
+There was no TS-grid approximation. Confidence intervals below are two-sided exact 95% binomial intervals.
+
+#### Gaia EDR3 `3603247011795346560`
+
+RA 201.610540°, Dec −18.197682°, injected mean 10 events.
+
+The revised zero-TS limit is 5.790115 events.
+
+| Backend | Independent seed | Covered / trials | Coverage | 95% interval |
+|---|---:|---:|---:|---:|
+| Python | 61094731 | 4,579 / 5,000 | **91.58%** | 90.78–92.34% |
+| Compiled C | 61094733 | 4,519 / 5,000 | **90.38%** | 89.53–91.18% |
+
+Round 3 independently obtained 87.34% and 88.72%.
+
+The new experiments provide no significant evidence of undercoverage at this position. The compiled result remains close to nominal.
+
+#### Gaia EDR3 `3294429586086462848`
+
+RA 73.724051°, Dec +10.150264°, injected mean 14 events.
+
+The revised zero-TS limit is 11.074106 events.
+
+| Backend | Independent seed | Covered / trials | Coverage | 95% interval |
+|---|---:|---:|---:|---:|
+| Python | 61094732 | 4,646 / 5,000 | **92.92%** | 92.17–93.62% |
+| Compiled C | 61094734 | 2,793 / 3,000 | **93.10%** | 92.13–93.98% |
+
+The original band-edge undercoverage is repaired.
+
+### 3.4 Archived coverage validation — PASS
+
+I independently replayed all 13 archived RNG streams without checkpoint reuse.
+
+All covered counts, coverage estimates, zero-TS limits and reported Monte Carlo standard errors reproduced.
+
+| Test | Python coverage | Compiled coverage |
+|---|---:|---:|
+| −18.197682°, μ=10 | 91.27% | 90.87% |
+| +10.150264°, μ=14 | 92.40% | 92.75% |
+| +10.150264°, μ=25 | 95.00% | — |
+| −14.50°, μ=10 | 94.20% | — |
+| −21.00°, μ=10 | 92.80% | — |
+| −10.15°, μ=14 | 94.80% | — |
+| −72.003°, μ=8 | 94.10% | — |
+| −32.00°, μ=14 | 95.10% | — |
+| +0.50°, μ=10 | 96.90% | — |
+| +63.998°, μ=14 | 93.90% | — |
+| +84.00°, μ=14 | 94.60% | — |
+
+The Round 3 discrepancy between approximate and directly evaluated coverage counts is resolved.
+
+### 3.5 Scope of the coverage claim — BLOCKING
+
+The following claims exceed the evidence:
+
+- `scripts/run_referee_fixes_r4.py:113` states that the Wilson adjustment ensures at least 90% coverage across all declinations and injected means.
+- `REPORT.md:246` states that each individual per-star limit was validated for at least 90% coverage.
+- `REPORT.md:97` implies analogous direct validation for all Section 5 limits, including the stacks.
+
+The archived experiments cover 11 distinct position-and-rate combinations, of which two were also evaluated in compiled C.
+
+Even the weakest archived passing experiment, 2,726/3,000, has an exact 95% interval of **89.78–91.87%**.
+
+A one-sigma pointwise Wilson correction does not establish simultaneous coverage after interpolation over injection counts and declinations. The monotonic envelope introduces another statistical transformation.
+
+My additional declination stress checks did not establish a new significant undercoverage counterexample. That is encouraging, although it cannot establish a universal guarantee.
+
+**Required correction:** Describe these as nominal 90% upper limits with successful direct coverage checks at the specified validation points. Withdraw the claim that every individual limit has independently established coverage.
+
+The stacked limits also require separate qualification. Their archived injection crossings and propagated endpoint uncertainties do not constitute an independent stacked Neyman coverage study.
+
+## 4. Uncached computational reproducibility
+
+### 4.1 C4, C5 and A6 — PASS
+
+I regenerated all ten suites using the current implementation and prescribed seeds, with checkpoint reads and writes disabled. This included the full T1 backgrounds, T2 calibration skies and T2 background trials.
+
+All numerical fields matched their respective checkpoints, excluding runtime metadata.
+
+| Suite | Scrambles | Minimum local p | Global p | Reproduced |
+|---|---:|---:|---:|---|
+| C50_100_S50 | 1,000 | 0.2488 | 0.4815 | Yes |
+| C50_100_ETZ | 2,000 | 0.2569 | 0.4283 | Yes |
+| RAND_S50 | 1,000 | 0.0180 | 0.0480 | Yes |
+| RAND_ETZ | 2,000 | 0.3028 | 0.6017 | Yes |
+| S50_noGP | 1,000 | 0.5255 | 0.6913 | Yes |
+| ETZ_noGP | 2,000 | 0.2194 | 0.4603 | Yes |
+| ETZ_kf2021_now | 2,000 | 0.1314 | 0.3238 | Yes |
+| ETZ_kp2020 | 2,000 | 0.1009 | 0.2524 | Yes |
+| ETZ_hp2016 | 2,000 | 0.0775 | 0.2884 | Yes |
+| ETZ_geometric | 2,000 | 0.1179 | 0.3088 | Yes |
+
+The 17,000 background skies across these suites reproduce the revised values in Sections 3.4 and 6.
+
+The previously problematic `ETZ_hp2016` result now reproduces exactly at \(p=0.28835582\).
+
+`RAND_S50` remains the least null-looking negative control, at \(p=0.04795205\), which clears the frozen \(p>0.01\) threshold.
+
+### 4.2 Complete per-star catalogs — PASS
+
+I regenerated both full real-sky scans and both complete maximum-TS background calibrations using the specified deterministic seeds.
+
+| Quantity | S50 | ETZ |
+|---|---:|---:|
+| Positions | 35,594 | 1,717 |
+| Background scrambles | 100 | 2,000 |
+| Seed | 31000 | 30000 |
+| Maximum observed TS | 13.330485 | 8.310218 |
+| Background median maximum TS | 13.684047 | 8.099813 |
+| Background q90 | 17.347738 | 11.904409 |
+| Best post-trial p | **0.574257** | **0.463268** |
+| Median \(\mu_{90}\) | 9.019272 | 8.909101 |
+
+**Every numerical CSV field reproduced exactly across all 37,311 rows**, including the `mu_90_poisson` alias. Both per-star summary checkpoints also matched.
+
+I additionally reconstructed the Poisson inversion independently using Poisson survival probabilities, avoiding the production probability-mass summation implementation.
+
+| Independent check | Maximum discrepancy |
+|---|---:|
+| Real-sky TS | 0 |
+| Fitted signal count | 0 |
+| S50 upper limit | 0.00002465 events |
+| ETZ upper limit | 0.00002267 events |
+| Flux conversion | 0 |
+| Luminosity and watt conversions | \(7.8\times10^{-16}\) relative |
+
+The upper-limit differences are within the production root-finding tolerance.
+
+### 4.3 Complete primary T1 replay — PASS
+
+I regenerated all eight T1 variants on all 10,000 common skies using seed `20261227`.
+
+| Variant | ETZ positive TS | S50 positive TS | Rank mismatches |
+|---|---:|---:|---:|
+| E20_eq | 16 | 0 | 0 |
+| E20_d2 | 880 | 13 | 0 |
+| E25_eq | 98 | 0 | 0 |
+| E25_d2 | 1,886 | 10 | 0 |
+
+**All 80,000 regenerated T1 ranks agreed exactly.**
+
+The observed T1 statistics, local probabilities, nonzero fractions and quantiles also matched.
+
+I checked all 200,000 entries in the archived joint matrix for finite values and correct empirical rank distributions. The Round 3 and Round 4 matrix copies are identical.
+
+| Quantity | Independent result | Report |
+|---|---:|---:|
+| Minimum local p | 0.1219878012 | 0.1220 |
+| Joint global p | **4770/10001 = 0.4769523048** | 0.4770 |
+| ETZ global p | 3035/10001 = 0.3034696530 | 0.3035 |
+| S50 global p | 6060/10001 = 0.6059394061 | 0.6059 |
+
+The primary exploratory null result is supported.
+
+The twelve unchanged primary T2 rows were audited from the archived matrix and existing implementation. I did not rerun their full 120,000 statistics in this round.
+
+### 4.4 Numerical transcription — PASS
+
+I programmatically compared the report against the numerical archives.
+
+- All **100 numerical cells** in Section 4 match at displayed precision.
+- All **120 numerical entries** in the two top-five candidate tables match at displayed precision, including SkyLLH comparisons.
+- All 13 coverage rows reproduce.
+- All ten C4/C5/A6 reported probabilities reproduce.
+- The per-star quantiles, medians and luminosity extrema agree.
+- The 328 shared representative source IDs agree.
+
+### 4.5 Consolidated archive inconsistency — REQUIRES CORRECTION
+
+The regenerated `per_star`, `C4_negative_controls`, `C5_galactic_plane` and `A6_secondary_etz` blocks agree exactly between `referee_fixes_r4.json`, the individual checkpoints and `unblind_results.json`.
+
+However, `scripts/run_referee_fixes_r4.py:496–500` updates only those selected blocks.
+
+Consequently, `results/unblind_results.json` retains incompatible legacy results:
+
+| Quantity | Legacy `unblind_results.json` | Final R4 |
+|---|---:|---:|
+| Primary minimum local p | 0.12358764 | 0.12198780 |
+| Primary global p | **0.49865013** | **0.47695230** |
+| ETZ E20_d2 background q99 | 1.282313 | 1.472088 |
+| Leading S50 candidate own TS in A2 comparison | 13.210054 | 13.330485 |
+
+All ten stored `own_ts` values in the A2 top-five cross-check records differ from their regenerated per-star counterparts.
+
+The report correctly uses the final numerical values. The problem concerns machine-readable archive provenance.
+
+Additionally, the R4 refresh overwrites the historical Round 3 joint matrix and summary, complicating independent reconstruction of the revision history.
+
+**Required correction:** Synchronize the final primary and A2 comparison fields, or explicitly label and separate the legacy blocks. Preserve version-specific results independently.
+
+## 5. Controls, gates and protocol deviations
+
+### 5.1 Full gate enforcement — PASS
+
+I exercised `check_gates()` against the actual archives and independently constructed in-memory passing and failing summaries.
+
+| Experiment | Outcome |
+|---|---|
+| Archived controls, default invocation | Blocked with 15 failures |
+| Archived controls, exploratory override | Allowed |
+| All applicable verdicts passing | Allowed |
+| Each of 20 applicable verdicts failed individually | Blocked in all 20 cases |
+
+The gate covers:
+
+- Four own-pipeline C1 summaries.
+- Six own-pipeline single-source C2 summaries.
+- Four own-pipeline stacked C2 summaries.
+- Six SkyLLH verdicts.
+
+The R4 remediation runner invokes the gate before numerical execution.
+
+The own-pipeline C2 T2 archive provides recovery fractions without a separate Boolean acceptance verdict. I found no omitted applicable Boolean verdict there.
+
+### 5.2 Stacked and spatial-only bias disclosures — PASS
+
+I independently checked the injection summaries.
+
+| Injected events | Own E20 smear bias | SkyLLH stacked bias | Own SP smear bias |
+|---:|---:|---:|---:|
+| 5 | — | −100% | — |
+| 10 | −100% | −100% | −100% |
+| 20 | −99.1% | −69.8% | +152.3% |
+| 40 | −62.9% | −55.1% | +41.0% |
+| 80 | −46.0% | — | +81.5% |
+| 160 | −25.6% | — | +109.9% |
+
+The recorded single-source passing counts also agree.
+
+| Single-source control | Passing positions |
+|---|---:|
+| E20 smear | 13/21 |
+| E20 data_angerr | 5/21 |
+| SP smear | 7/21 |
+| SP data_angerr | 4/21 |
+
+Section 2.4 accurately communicates the substantial stacked bias and the limited role of the spatial-only robustness check.
+
+For completeness, the SP smear bias of −100% at ten injected events could also be stated explicitly.
+
+The withdrawal of confirmatory pre-registration compliance is sufficiently prominent.
+
+## 6. A3 merging and global-p attribution — PASS
+
+I independently checked all 19 merged pairs.
+
+- Spherical mean directions agree within float32 storage precision.
+- Linear-energy summation agrees within numerical rounding.
+- The smaller angular error is retained.
+- All second tracks are masked.
+- MJD ordering remains aligned.
+- The surviving T2 event count is 1,134,431.
+
+I recovered zero observed TS across all eight stacks with both merged and track-deletion representations.
+
+I also reconstructed the earlier compiled lookup in memory and regenerated its ETZ T1 background. The historical positive-TS counts and quantiles reproduce. All 13 relevant historical S50 positive skies were recovered.
+
+The revised global-probability decomposition is supported.
+
+| Stage | Qualifying background skies | Global p | Change |
+|---|---:|---:|---:|
+| Round 2 | 4,759 | 0.475952 | — |
+| A3 merging | 4,763 | 0.476352 | +4 |
+| Complete S50 T1 | 4,770 | 0.477052 | +7 |
+| R4 energy lookup | 4,769 | 0.476952 | −1 |
+
+Sections 2.4 and 6 now attribute the changes accurately.
+
+## 7. Luminosity interpretation
+
+The numerical luminosity conversions and reported catalog summaries are accurate.
+
+| Quantity | S50 | ETZ |
+|---|---:|---:|
+| Median differential flux limit | \(1.2310\times10^{-12}\) | \(7.9086\times10^{-13}\) |
+| Median luminosity limit, erg/s | \(3.5997\times10^{29}\) | \(1.0317\times10^{30}\) |
+| Minimum luminosity limit, erg/s | \(2.9581\times10^{26}\) | \(5.1904\times10^{26}\) |
+
+Section 7 correctly explains that the median of individual upper limits summarizes their distribution and does not establish a 90% confidence bound on the population median.
+
+The remaining correction concerns its claim that each individual upper limit has validated coverage, as discussed in Section 3.5 of this audit.
+
+## 8. Regression tests and reproducibility
+
+| Test | Independent execution |
+|---|---|
+| `pipeline_own/tests/test_ul_strict_gt.py` | **PASS** |
+| `pipeline_own/tests/test_pipeline.py` | **21/21 PASS** |
+| `scripts/fast_psllh.py --selftest` | **PASS** |
+| `scripts/load_icecube.py --selftest` | **PASS** |
+
+The freeze SHA-256 agrees with the final recorded hash. All 30 release-file hashes passed verification.
+
+Revision 4 adds meaningful production-invoking tests for the R4 interpolator, both catalogs' smearing-band assignments, A3 masking and gate enforcement.
+
+Remaining regression gaps include:
+
+- Within-band energy-table approximation at steep response gradients.
+- Explicit testing of unreachable upper-limit crossings.
+- A3 numerical direction and energy checks beyond event count and MJD alignment.
+- Direct statistical coverage regression at the two previously failing Gaia positions.
+
+The lane still has zero tracked files according to Git. Fresh-clone reproduction remains outstanding, as Section 2.4 explicitly discloses.
+
+I did not independently rebuild the compiled library or rerun the separate SkyLLH fits, original stacked injection campaigns or unchanged primary T2 simulation.
+
+## 9. Final scientific assessment
+
+The principal observational conclusion survives substantial independent scrutiny. The revised joint probability of **0.4769523** is correct, the regenerated controls and per-star archives reproduce, and both previously demonstrated coverage failures are repaired at their specified validation points.
+
+The strongest remaining defect is the inaccurate characterization of compiled likelihood precision. The newly measured discrepancy reaches 0.303 TS at an actual S50 position, more than sixty times the stated interior tolerance.
+
+The coverage language also requires qualification before the individual bounds can be presented responsibly.
+
+---
+
+VERDICT: REVISE
+
+**Remaining blockers:**
+
+1. Correct and quantitatively validate the within-band compiled likelihood approximation, including the newly demonstrated 0.303 TS discrepancy.
+2. Withdraw unsupported universal and per-star coverage guarantees, and distinguish stacked injection calibration from independent interval validation.
+3. Resolve or explicitly version the inconsistent legacy primary and A2 fields in `unblind_results.json`.
+
+The exploratory null result remains supported.

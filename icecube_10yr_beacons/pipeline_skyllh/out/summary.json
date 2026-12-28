@@ -1,0 +1,180 @@
+{
+ "c1": {
+  "single": {
+   "n_fits": 60000,
+   "n_skies": 1000,
+   "n_positions": 60,
+   "pooled": {
+    "empirical": {
+     "n": 60000,
+     "ks_p": 0.8236698123205599,
+     "fpr_0.01": 0.009816666666666666,
+     "fpr_0.0027": 0.0025166666666666666
+    },
+    "chi2fit": {
+     "n": 60000,
+     "ks_p": 0.024503427870784078,
+     "fpr_0.01": 0.007266666666666667,
+     "fpr_0.0027": 0.0014166666666666668
+    },
+    "wilks": {
+     "n": 60000,
+     "ks_p": 0.0,
+     "fpr_0.01": 0.0019333333333333333,
+     "fpr_0.0027": 0.0004
+    }
+   },
+   "n_dec_ks_below_0.01": {
+    "empirical": 0,
+    "chi2fit": 0,
+    "wilks": 20
+   },
+   "max_fpr_0.01_over_decs": {
+    "empirical": 0.011,
+    "chi2fit": 0.013333333333333334,
+    "wilks": 0.006666666666666667
+   },
+   "frac_ts0_range": [
+    0.74,
+    0.934
+   ],
+   "t_fit_median_s": 0.0403
+  },
+  "stack": {
+   "n": 1000,
+   "frac_ts0": 0.982,
+   "ts_median": 0.0,
+   "ts_p90": 0.0,
+   "ts_p99": 0.2648207126841622,
+   "ts_max": 1.4347840955581561,
+   "chi2_eta": 0.018,
+   "chi2_ndof": 0.7999368738936222,
+   "ts_5sigma": 17.761452484516987,
+   "ns_median": 0.0,
+   "t_trial_median_s": 1.3242500000000001,
+   "empirical": {
+    "n": 1000,
+    "ks_p": 0.9910718280765369,
+    "fpr_0.01": 0.01,
+    "fpr_0.0027": 0.008
+   },
+   "chi2fit": {
+    "n": 1000,
+    "ks_p": 0.6006327566571064,
+    "fpr_0.01": 0.009,
+    "fpr_0.0027": 0.0
+   },
+   "wilks": {
+    "n": 1000,
+    "ks_p": 2.4048956069830296e-214,
+    "fpr_0.01": 0.0,
+    "fpr_0.0027": 0.0
+   }
+  }
+ },
+ "c2": {
+  "single": {
+   "n_trials": 10000,
+   "max_abs_bias_ninj_ge10": 0.3027144521393378,
+   "n_cells_bias_gt_15pct": 15,
+   "n_cells_ninj_ge10": 60,
+   "sens_flux_poisson_range": [
+    4.007629962357195e-13,
+    9.360394726908945e-12
+   ],
+   "dp5_flux_poisson_range": [
+    4.775051977253799e-13,
+    1.430891690929782e-11
+   ],
+   "sens_ns_poisson_range": [
+    5.630464156377998,
+    14.016772047793573
+   ],
+   "dp5_ns_poisson_range": [
+    6.198773733196082,
+    26.765162217396583
+   ],
+   "n_dec_dp5_not_reached": 0,
+   "t_trial_median_s": 0.0769
+  },
+  "stack": {
+   "bkg_ts_median": 0.0,
+   "ts_5sigma": 17.761452484516987,
+   "flux_per_ns_TeVcm2s": 1.152200811259505e-13,
+   "sens_ns_fixed": NaN,
+   "sens_ns_poisson": NaN,
+   "dp5_ns_fixed": NaN,
+   "dp5_ns_poisson": NaN,
+   "table": [
+    {
+     "n_inj": 0,
+     "n_trials": 100,
+     "ns_median": 0.0,
+     "ns_mean": 0.15564323028316193,
+     "ns_bias_median": NaN,
+     "gamma_median": 2.0,
+     "frac_above_bkg_median": 0.03,
+     "frac_above_5sigma": 0.0,
+     "t_trial_median_s": 1.52915
+    },
+    {
+     "n_inj": 5,
+     "n_trials": 100,
+     "ns_median": 0.0,
+     "ns_mean": 1.1356670245023,
+     "ns_bias_median": -1.0,
+     "gamma_median": 2.0,
+     "frac_above_bkg_median": 0.15,
+     "frac_above_5sigma": 0.0,
+     "t_trial_median_s": 1.8404
+    },
+    {
+     "n_inj": 10,
+     "n_trials": 100,
+     "ns_median": 0.0,
+     "ns_mean": 3.7480649834127244,
+     "ns_bias_median": -1.0,
+     "gamma_median": 2.0,
+     "frac_above_bkg_median": 0.46,
+     "frac_above_5sigma": 0.03,
+     "t_trial_median_s": 1.7314500000000002
+    },
+    {
+     "n_inj": 20,
+     "n_trials": 100,
+     "ns_median": 6.042081481289326,
+     "ns_mean": 6.393977839727797,
+     "ns_bias_median": -0.6978959259355337,
+     "gamma_median": 2.0,
+     "frac_above_bkg_median": 0.59,
+     "frac_above_5sigma": 0.05,
+     "t_trial_median_s": 1.7680500000000001
+    },
+    {
+     "n_inj": 40,
+     "n_trials": 100,
+     "ns_median": 17.973528183166952,
+     "ns_mean": 18.973427272274265,
+     "ns_bias_median": -0.5506617954208262,
+     "gamma_median": 2.0,
+     "frac_above_bkg_median": 0.84,
+     "frac_above_5sigma": 0.44,
+     "t_trial_median_s": 2.0951500000000003
+    }
+   ],
+   "sens_flux_fixed": NaN,
+   "sens_flux_poisson": NaN,
+   "dp5_flux_fixed": NaN,
+   "dp5_flux_poisson": NaN,
+   "max_abs_bias_ninj_ge10": 1.0
+  }
+ },
+ "verdicts": {
+  "C1_single_empirical": true,
+  "C1_single_chi2fit": true,
+  "C1_stack_empirical": true,
+  "C1_stack_chi2fit": true,
+  "C2_single_bias": false,
+  "C2_stack_bias": false
+ }
+}
