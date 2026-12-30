@@ -1,3 +1,5 @@
+> **Consolidated into [`rpinho/space/aliens`](https://github.com/rpinho/space/tree/main/aliens).** This repository remains live so existing Zenodo DOIs and citations never break; all future SETI / technosignature audits live under `rpinho/space/aliens/`.
+
 ![rpinho/aliens: Technosignature, Biosignature & Blind Earth-Life Audits](assets/social_preview.png)
 
 # aliens: Open-Science Alien-Life, Technosignature & Biosignature Audits
