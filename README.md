@@ -1,14 +1,14 @@
-> **Consolidated into [`rpinho/space/aliens`](https://github.com/rpinho/space/tree/main/aliens).** This repository remains live so existing Zenodo DOIs and citations never break; all future SETI / technosignature audits live under `rpinho/space/aliens/`.
+> **Consolidated into [`rpinho/space/aliens`](https://github.com/rpinho/space/tree/main/aliens).** This repository remains live so existing Zenodo DOIs and citations never break; all active and future SETI, technosignature, and biosignature audits live under `rpinho/space/aliens/`.
 
 ![rpinho/aliens: Technosignature, Biosignature & Blind Earth-Life Audits](assets/social_preview.png)
 
 # aliens: Open-Science Alien-Life, Technosignature & Biosignature Audits
 
-This repository is the central hub indexing **45 reproducible public open-science releases** — plus a transparent summary of unreleased/unrefereed local checks — across all three research harnesses (**Antigravity/Gemini**, **Claude**, and **Codex**), covering alien-life claims, technosignature searches, Solar System and exoplanet biosignature reanalyses, and blind NASA Earth-flyby positive controls.
+This archived index collects our public open-science releases (plus a transparent summary of unreleased/unrefereed local checks) across all three research harnesses (**Antigravity/Gemini**, **Claude**, and **Codex**), covering alien-life claims, technosignature searches, Solar System and exoplanet biosignature reanalyses, and blind NASA Earth-flyby positive controls.
 
-It also holds **112 Codex studies in [`codex/`](codex/INDEX.md)**, each refereed blind before release: all 112 are archived as doi:[10.5281/zenodo.25259899](https://doi.org/10.5281/zenodo.25259899) (version 1.2). The first version, doi:10.5281/zenodo.25218656, had 80; 32 more (Hestia-2 and Tabby's Star) were added on 15 December after an audit found them missing.
+It also holds the archived Codex studies in [`codex/`](codex/INDEX.md), each refereed blind before release (Zenodo doi:[10.5281/zenodo.25259899](https://doi.org/10.5281/zenodo.25259899)).
 
-Existing standalone public repositories stay live at their original URLs so published links and Zenodo DOIs remain intact. Going forward, new alien-life and SETI studies will be added as subfolders inside this hub repository.
+Existing standalone public repositories stay live at their original URLs so published links and Zenodo DOIs remain intact. New alien-life and SETI studies are added under [`rpinho/space/aliens/`](https://github.com/rpinho/space/tree/main/aliens).
 
 ---
 
